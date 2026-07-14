@@ -1,0 +1,136 @@
+.pitch-board-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.pitch {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(180deg, #2f9e44 0%, #37b24d 50%, #2f9e44 100%);
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.pitch-center-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.pitch-center-circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 90px;
+  height: 90px;
+  margin-left: -45px;
+  margin-top: -45px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+.pitch-slot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pitch-slot.drag-over .player-token,
+.pitch-slot.drag-over .slot-placeholder {
+  outline: 2px dashed #fff;
+  outline-offset: 2px;
+}
+
+.slot-placeholder {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px dashed rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.player-token {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #1a1a2e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  font-size: 0.6rem;
+  text-align: center;
+  line-height: 1.1;
+  padding: 2px;
+}
+
+.player-token .token-number {
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.player-token .token-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 52px;
+}
+
+.player-token.compact {
+  width: auto;
+  height: auto;
+  flex-direction: row;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.4rem 0.7rem;
+}
+
+.player-token.compact .token-name {
+  max-width: none;
+}
+
+.bench-pool {
+  width: 100%;
+  max-width: 480px;
+  border: 2px dashed #ccc;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  background: #fafafa;
+}
+
+.bench-pool h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.bench-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.bench-empty {
+  font-size: 0.8rem;
+  color: #999;
+}

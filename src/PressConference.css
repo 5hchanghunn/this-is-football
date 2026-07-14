@@ -1,0 +1,38 @@
+.press-conference {
+  border: 1px solid #e2e2e2;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fff;
+  max-width: 480px;
+}
+
+.press-conference h3 {
+  margin: 0 0 0.5rem;
+}
+
+.press-question {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.press-answer-preview {
+  color: #3b82f6;
+  font-style: italic;
+}
+
+.press-answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.press-progress {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: #999;
+}
+
+.press-done {
+  font-weight: 600;
+  color: #3b82f6;
+}

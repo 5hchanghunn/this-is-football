@@ -1,0 +1,66 @@
+.match-sim {
+  border: 1px solid #e2e2e2;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fafafa;
+  max-width: 480px;
+}
+
+.match-scoreboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.match-scoreboard .score {
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+
+.match-clock {
+  text-align: center;
+  color: #888;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0.75rem;
+}
+
+.match-log {
+  max-height: 220px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+}
+
+.match-log-item {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  border: 1px solid #eee;
+}
+
+.match-log-item.goal.home {
+  border-color: #3b82f6;
+  background: #eaf2ff;
+  font-weight: 600;
+}
+
+.match-log-item.goal.away {
+  border-color: #ef4444;
+  background: #fdecec;
+}
+
+.log-minute {
+  color: #999;
+  font-size: 0.75rem;
+  margin-right: 0.35rem;
+}
+
+.match-final {
+  text-align: center;
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
