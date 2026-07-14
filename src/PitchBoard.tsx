@@ -78,6 +78,8 @@ export default function PitchBoard({ formation, lineup, bench, onChange }: Pitch
       <div className="pitch">
         <div className="pitch-center-line" />
         <div className="pitch-center-circle" />
+        <div className="pitch-goal pitch-goal-top" />
+        <div className="pitch-goal pitch-goal-bottom" />
         {coords.map((slot, i) => {
           const player = lineup[i]
           return (

@@ -1,13 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Player, MatchOutcome } from './types'
 import { simulateMatch, type MatchEvent } from './matchEngine'
+import MatchPitchAnimation from './MatchPitchAnimation'
 import './MatchSimulator.css'
 
 interface MatchSimulatorProps {
   homeLineup: Player[]
   bench: Player[]
+  homeFormation: string
   awayTeamName: string
   awayLineup: Player[]
+  awayFormation: string
   formationModifier?: number
   varianceRange?: number
   onMatchEnd: (outcome: MatchOutcome, homeGoals: number, awayGoals: number) => void
@@ -19,15 +22,19 @@ const MAX_SUBS = 3
 export default function MatchSimulator({
   homeLineup,
   bench,
+  homeFormation,
   awayTeamName,
   awayLineup,
+  awayFormation,
   formationModifier = 0,
   varianceRange = 0,
   onMatchEnd,
 }: MatchSimulatorProps) {
   const [phase, setPhase] = useState<'idle' | 'playing' | 'finished'>('idle')
+  const [overlayOpen, setOverlayOpen] = useState(false)
   const [minute, setMinute] = useState(0)
   const [log, setLog] = useState<MatchEvent[]>([])
+  const [lastEvent, setLastEvent] = useState<MatchEvent | null>(null)
   const [homeGoals, setHomeGoals] = useState(0)
   const [awayGoals, setAwayGoals] = useState(0)
   const [activeLineup, setActiveLineup] = useState<Player[]>(homeLineup)
@@ -58,6 +65,7 @@ export default function MatchSimulator({
     eventsRef.current = result.events
     revealedRef.current = 0
     setLog([])
+    setLastEvent(null)
     setHomeGoals(0)
     setAwayGoals(0)
     setMinute(0)
@@ -66,6 +74,7 @@ export default function MatchSimulator({
     setActiveBench(bench)
     setSubsUsed(0)
     setPhase('playing')
+    setOverlayOpen(true)
 
     intervalRef.current = window.setInterval(() => {
       setMinute((m) => {
@@ -81,6 +90,7 @@ export default function MatchSimulator({
         }
         if (newlyRevealed.length > 0) {
           setLog((prev) => [...prev, ...newlyRevealed])
+          setLastEvent(newlyRevealed[newlyRevealed.length - 1])
           for (const ev of newlyRevealed) {
             if (ev.type === 'goal') {
               if (ev.team === 'home') setHomeGoals((g) => g + 1)
@@ -116,6 +126,7 @@ export default function MatchSimulator({
     eventsRef.current = eventsRef.current.slice(0, revealedRef.current).concat([subEvent], continuation.events)
     revealedRef.current += 1
     setLog((prev) => [...prev, subEvent])
+    setLastEvent(subEvent)
     setActiveLineup(newLineup)
     setActiveBench(newBench)
     setSubsUsed((s) => s + 1)
@@ -132,6 +143,42 @@ export default function MatchSimulator({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase])
 
+  const subControls = phase === 'playing' && (
+    <div className="sub-controls">
+      <button
+        type="button"
+        className="pill"
+        disabled={subsUsed >= MAX_SUBS}
+        onClick={() => setSubPanelOpen((v) => !v)}
+      >
+        선수 교체 ({MAX_SUBS - subsUsed}회 남음)
+      </button>
+      {subPanelOpen && (
+        <div className="sub-panel">
+          <select value={outId} onChange={(e) => setOutId(e.target.value)}>
+            <option value="">아웃 선수 선택</option>
+            {activeLineup.map((p) => (
+              <option key={p.id} value={p.id}>
+                {p.position} {p.name}
+              </option>
+            ))}
+          </select>
+          <select value={inId} onChange={(e) => setInId(e.target.value)}>
+            <option value="">인 선수 선택</option>
+            {activeBench.map((p) => (
+              <option key={p.id} value={p.id}>
+                {p.position} {p.name}
+              </option>
+            ))}
+          </select>
+          <button type="button" className="pill active" disabled={!outId || !inId} onClick={confirmSub}>
+            교체 확정
+          </button>
+        </div>
+      )}
+    </div>
+  )
+
   return (
     <div className="match-sim">
       <div className="match-scoreboard">
@@ -146,42 +193,6 @@ export default function MatchSimulator({
           <button type="button" className="pill active" onClick={start}>
             경기 시작
           </button>
-        </div>
-      )}
-
-      {phase === 'playing' && (
-        <div className="sub-controls">
-          <button
-            type="button"
-            className="pill"
-            disabled={subsUsed >= MAX_SUBS}
-            onClick={() => setSubPanelOpen((v) => !v)}
-          >
-            선수 교체 ({MAX_SUBS - subsUsed}회 남음)
-          </button>
-          {subPanelOpen && (
-            <div className="sub-panel">
-              <select value={outId} onChange={(e) => setOutId(e.target.value)}>
-                <option value="">아웃 선수 선택</option>
-                {activeLineup.map((p) => (
-                  <option key={p.id} value={p.id}>
-                    {p.position} {p.name}
-                  </option>
-                ))}
-              </select>
-              <select value={inId} onChange={(e) => setInId(e.target.value)}>
-                <option value="">인 선수 선택</option>
-                {activeBench.map((p) => (
-                  <option key={p.id} value={p.id}>
-                    {p.position} {p.name}
-                  </option>
-                ))}
-              </select>
-              <button type="button" className="pill active" disabled={!outId || !inId} onClick={confirmSub}>
-                교체 확정
-              </button>
-            </div>
-          )}
         </div>
       )}
 
@@ -203,6 +214,52 @@ export default function MatchSimulator({
         <p className="match-final">
           경기 종료! {homeGoals > awayGoals ? '승리했습니다 🎉' : homeGoals < awayGoals ? '패배했습니다' : '무승부입니다'}
         </p>
+      )}
+
+      {overlayOpen && (
+        <div className="match-overlay">
+          <div className="match-overlay-inner">
+            <div className="match-scoreboard">
+              <span>우리 팀</span>
+              <span className="score">{homeGoals} : {awayGoals}</span>
+              <span>{awayTeamName}</span>
+            </div>
+            <div className="match-clock">{minute}'</div>
+
+            <MatchPitchAnimation
+              homeLineup={activeLineup}
+              awayLineup={awayLineup}
+              homeFormation={homeFormation}
+              awayFormation={awayFormation}
+              lastEvent={lastEvent}
+            />
+
+            <div className="match-ticker">
+              {log
+                .filter((e) => e.type !== 'chance')
+                .slice(-3)
+                .reverse()
+                .map((e, i) => (
+                  <div key={i} className={`match-log-item ${e.type} ${e.team}`}>
+                    <span className="log-minute">{e.minute}'</span> {e.text}
+                  </div>
+                ))}
+            </div>
+
+            {subControls}
+
+            {phase === 'finished' && (
+              <>
+                <p className="match-final">
+                  경기 종료! {homeGoals > awayGoals ? '승리했습니다 🎉' : homeGoals < awayGoals ? '패배했습니다' : '무승부입니다'}
+                </p>
+                <button type="button" className="pill active" onClick={() => setOverlayOpen(false)}>
+                  결과 자세히 보기
+                </button>
+              </>
+            )}
+          </div>
+        </div>
       )}
     </div>
   )

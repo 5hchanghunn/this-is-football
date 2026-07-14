@@ -19,9 +19,9 @@
       transparent 22.22%
     ),
     linear-gradient(180deg, var(--pitch-bright) 0%, var(--pitch) 100%);
-  border: 2px solid rgba(255, 255, 255, 0.8);
-  border-radius: 0.5rem;
+  border-radius: 1.25rem;
   overflow: hidden;
+  box-shadow: var(--shadow);
 }
 
 .pitch-center-line {
@@ -45,6 +45,27 @@
   border-radius: 50%;
 }
 
+.pitch-goal {
+  position: absolute;
+  left: 50%;
+  width: 46%;
+  height: 12%;
+  transform: translateX(-50%);
+  border: 2px solid rgba(255, 255, 255, 0.65);
+}
+
+.pitch-goal-top {
+  top: 0;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+}
+
+.pitch-goal-bottom {
+  bottom: 0;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+}
+
 .pitch-slot {
   position: absolute;
   transform: translate(-50%, -50%);
@@ -57,7 +78,7 @@
 
 .pitch-slot.drag-over .player-token,
 .pitch-slot.drag-over .slot-placeholder {
-  outline: 2px dashed var(--gold);
+  outline: 2px dashed #fff;
   outline-offset: 2px;
 }
 
@@ -78,15 +99,15 @@
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #12201a;
+  background: #0f172a;
   color: #fff;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   cursor: grab;
-  border: 2px solid var(--gold);
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
   font-family: var(--sans);
   font-size: 0.6rem;
   text-align: center;
@@ -124,20 +145,21 @@
 .bench-pool {
   width: 100%;
   max-width: 480px;
-  border: 2px dashed var(--border);
-  border-radius: 0.75rem;
-  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 0.85rem;
   background: var(--surface);
+  box-shadow: var(--shadow);
 }
 
 .bench-pool h3 {
   margin: 0 0 0.5rem;
-  font-family: var(--heading);
-  font-size: 0.8rem;
-  font-weight: 600;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--text);
+  letter-spacing: 0.05em;
+  color: var(--accent);
 }
 
 .bench-list {

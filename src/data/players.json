@@ -937,16 +937,6 @@
       "interviewStyle": "limited"
     },
     {
-      "id": "silent",
-      "name": "언론침묵형",
-      "description": "인터뷰에서 최소한의 정보만 제공한다",
-      "effects": {
-        "mediaRelationDecayPerMatch": 3,
-        "squadMoraleBonus": 2
-      },
-      "interviewStyle": "limited"
-    },
-    {
       "id": "stubborn",
       "name": "전술고집형",
       "description": "선호 포메이션을 쓰면 보너스, 다른 포메이션은 페널티",

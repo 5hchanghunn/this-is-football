@@ -10,6 +10,24 @@ import './App.css'
 
 const data = gameData as GameData
 
+const MANAGER_ICONS: Record<string, string> = {
+  remote: '💻',
+  stubborn: '📌',
+  improviser: '🎲',
+  analyst: '📊',
+}
+
+const STEP_LABELS = ['대표팀', '감독 유형', '전술 보드', '경기']
+
+function SectionHeading({ eyebrow, title }: { eyebrow: string; title: string }) {
+  return (
+    <div className="section-heading">
+      <p className="eyebrow">{eyebrow}</p>
+      <h2>{title}</h2>
+    </div>
+  )
+}
+
 function StatBar({ label, value }: { label: string; value: number }) {
   return (
     <div className="stat-bar">
@@ -40,7 +58,28 @@ function PlayerCard({ player }: { player: Player }) {
   )
 }
 
+const RULES = [
+  {
+    title: '대표팀과 감독 유형을 고르세요',
+    desc: '감독 유형에 따라 인터뷰 스타일과 경기 중 능력치 보너스/페널티가 달라집니다.',
+  },
+  {
+    title: '포메이션을 배치하세요',
+    desc: '드래그앤드롭으로 선수를 필드와 벤치 사이에서 자유롭게 옮기고, 5가지 포메이션 중 골라보세요.',
+  },
+  {
+    title: '경기를 지휘하세요',
+    desc: '90분이 압축 재생되는 동안 최대 3번까지 선수 교체를 할 수 있고, 교체 시점 이후 결과가 실제로 바뀝니다.',
+  },
+  {
+    title: '기자회견에 답하세요',
+    desc: '답변 톤에 따라 팬 지지율 · 미디어 친밀도 · 선수단 사기가 바뀌고, 팬 지지율이 10 이하로 떨어지면 경질됩니다.',
+  },
+]
+
 function App() {
+  const [started, setStarted] = useState(false)
+  const [step, setStep] = useState(1)
   const [selectedTeamId, setSelectedTeamId] = useState(data.teams[0].id)
   const [selectedManagerId, setSelectedManagerId] = useState(data.managers[0].id)
   const [lineup, setLineup] = useState<(Player | null)[]>([])
@@ -101,153 +140,279 @@ function App() {
     setMatchKey((k) => k + 1)
   }
 
+  function beginGame() {
+    setStarted(true)
+    setStep(1)
+  }
+
+  const canAdvanceFromSquad = filledLineup.length === 11
+
   return (
     <div className="app">
-      <header className="app-header">
-        <h1>내가 축구 감독이라면</h1>
-        <p>월드컵 전술 시뮬레이터 · 프로토타입</p>
+      <header className="hero">
+        <p className="hero-eyebrow">🏆 2026 FIFA 월드컵 · 데이커 해커톤</p>
+        <h1>
+          내가 <span className="highlight">축구 감독</span>이라면
+        </h1>
+        <p className="hero-sub">
+          월드컵 데이터로 전술을 짜고, 경기를 지휘하고, 기자회견까지 — 감독의 90분을 직접 플레이하세요.
+        </p>
+        <div className="hero-stats">
+          <div className="hero-stat">
+            <strong>{data.teams.length}</strong>
+            <span>참가국</span>
+          </div>
+          <div className="hero-stat">
+            <strong>{data.managers.length}</strong>
+            <span>감독 유형</span>
+          </div>
+          <div className="hero-stat">
+            <strong>{AVAILABLE_FORMATIONS.length}</strong>
+            <span>포메이션</span>
+          </div>
+          <div className="hero-stat">
+            <strong>3</strong>
+            <span>교체 기회</span>
+          </div>
+        </div>
+        {!started && (
+          <button type="button" className="hero-cta" onClick={beginGame}>
+            시작하기
+          </button>
+        )}
       </header>
 
-      <section className="manager-meter">
-        <div className="meter">
-          <span>팬 지지율</span>
-          <div className="meter-track"><div className="meter-fill fan" style={{ width: `${managerStats.fanSupport}%` }} /></div>
-          <span>{managerStats.fanSupport}</span>
-        </div>
-        <div className="meter">
-          <span>미디어 친밀도</span>
-          <div className="meter-track"><div className="meter-fill media" style={{ width: `${managerStats.mediaRelation}%` }} /></div>
-          <span>{managerStats.mediaRelation}</span>
-        </div>
-        <div className="meter">
-          <span>선수단 사기</span>
-          <div className="meter-track"><div className="meter-fill morale" style={{ width: `${managerStats.squadMorale}%` }} /></div>
-          <span>{managerStats.squadMorale}</span>
-        </div>
-        {fired && <p className="fired-banner">팬 지지율이 바닥났습니다. 경질 위기입니다.</p>}
-      </section>
+      {!started && (
+        <section className="rules-card">
+          <SectionHeading eyebrow="HOW TO PLAY" title="게임 진행 방식" />
+          <ol className="rules-list">
+            {RULES.map((rule, i) => (
+              <li key={rule.title} className="rule-item">
+                <span className="rule-number">{i + 1}</span>
+                <div>
+                  <div className="rule-title">{rule.title}</div>
+                  <p className="rule-desc">{rule.desc}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <button type="button" className="pill active rules-start" onClick={beginGame}>
+            시작하기
+          </button>
+        </section>
+      )}
 
-      <section className="team-select">
-        <h2>대표팀 선택</h2>
-        <div className="pill-row">
-          {data.teams.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              className={`pill ${t.id === selectedTeamId ? 'active' : ''}`}
-              onClick={() => setSelectedTeamId(t.id)}
-            >
-              {t.name} ({t.formation})
-            </button>
-          ))}
-        </div>
-      </section>
+      {started && (
+        <>
+          <section className="manager-meter">
+            <div className="meter">
+              <span>팬 지지율</span>
+              <div className="meter-track"><div className="meter-fill fan" style={{ width: `${managerStats.fanSupport}%` }} /></div>
+              <span>{managerStats.fanSupport}</span>
+            </div>
+            <div className="meter">
+              <span>미디어 친밀도</span>
+              <div className="meter-track"><div className="meter-fill media" style={{ width: `${managerStats.mediaRelation}%` }} /></div>
+              <span>{managerStats.mediaRelation}</span>
+            </div>
+            <div className="meter">
+              <span>선수단 사기</span>
+              <div className="meter-track"><div className="meter-fill morale" style={{ width: `${managerStats.squadMorale}%` }} /></div>
+              <span>{managerStats.squadMorale}</span>
+            </div>
+            {fired && <p className="fired-banner">팬 지지율이 바닥났습니다. 경질 위기입니다.</p>}
+          </section>
 
-      <section className="manager-select">
-        <h2>감독 유형 선택</h2>
-        <div className="manager-grid">
-          {data.managers.map((m) => (
-            <button
-              key={m.id}
-              type="button"
-              className={`manager-card ${m.id === selectedManagerId ? 'active' : ''}`}
-              onClick={() => setSelectedManagerId(m.id)}
-            >
-              <div className="manager-name">{m.name}</div>
-              <div className="manager-desc">{m.description}</div>
-            </button>
-          ))}
-        </div>
-        <p className="manager-hint">
-          인터뷰 스타일: <strong>{manager.interviewStyle}</strong> (
-          {data.interviewStyleOptions[manager.interviewStyle].join(', ')})
-        </p>
-      </section>
-
-      <section className="squad">
-        <h2>{team.name} 전술 보드</h2>
-        <div className="pill-row">
-          {AVAILABLE_FORMATIONS.map((f) => (
-            <button
-              key={f}
-              type="button"
-              className={`pill ${f === selectedFormation ? 'active' : ''}`}
-              onClick={() => setSelectedFormation(f)}
-            >
-              {f}
-              {f === team.formation ? ' (선호)' : ''}
-            </button>
-          ))}
-        </div>
-        <p className="squad-hint">선수를 드래그해서 포지션을 바꾸거나 벤치와 교체하세요.</p>
-        {lineup.length > 0 && (
-          <PitchBoard
-            formation={selectedFormation}
-            lineup={lineup}
-            bench={bench}
-            onChange={(nextLineup, nextBench) => {
-              setLineup(nextLineup)
-              setBench(nextBench)
-            }}
-          />
-        )}
-
-        <h2>선수 스탯</h2>
-        <div className="player-grid">
-          {allSquadPlayers.map((p) => (
-            <PlayerCard key={p.id} player={p} />
-          ))}
-        </div>
-      </section>
-
-      <section className="match-section">
-        <h2>경기 시뮬레이션 vs {opponent.name}</h2>
-        {manager.effects.scoutingUnlocked && (
-          <p className="squad-hint">
-            [스카우팅 리포트] {opponent.name} 공격력 {opponentRating.attack.toFixed(0)} · 수비력{' '}
-            {opponentRating.defense.toFixed(0)}
-          </p>
-        )}
-        {filledLineup.length < 11 ? (
-          <p className="squad-hint">경기를 시작하려면 필드에 11명을 모두 배치하세요. (현재 {filledLineup.length}명)</p>
-        ) : (
-          <>
-            <MatchSimulator
-              key={matchKey}
-              homeLineup={filledLineup}
-              bench={bench}
-              awayTeamName={opponent.name}
-              awayLineup={opponent.players.slice(0, 11)}
-              formationModifier={formationModifier}
-              varianceRange={varianceRange}
-              onMatchEnd={handleMatchEnd}
-            />
-            {manager.id === 'stubborn' && (
-              <p className="squad-hint">
-                {isPreferredFormation
-                  ? `선호 포메이션(${team.formation}) 사용 중 — 능력치 보너스 적용`
-                  : `선호 포메이션(${team.formation})이 아님 — 능력치 페널티 적용`}
-              </p>
-            )}
-            {manager.id === 'improviser' && (
-              <p className="squad-hint">즉흥땜빵형 감독 — 경기마다 능력치에 랜덤 변수(±{varianceRange})가 적용됩니다.</p>
-            )}
-            {matchOutcome && (
-              <>
-                <PressConference
-                  key={matchKey}
-                  manager={manager}
-                  outcome={matchOutcome}
-                  onComplete={handlePressComplete}
-                />
-                <button type="button" className="pill" onClick={playAgain} style={{ marginTop: '0.75rem' }}>
-                  다음 경기
+          <nav className="step-nav">
+            {STEP_LABELS.map((label, i) => {
+              const n = i + 1
+              return (
+                <button
+                  key={label}
+                  type="button"
+                  className={`step-dot ${step === n ? 'active' : ''} ${step > n ? 'done' : ''}`}
+                  onClick={() => setStep(n)}
+                >
+                  <span className="step-dot-num">{n}</span>
+                  <span className="step-dot-label">{label}</span>
                 </button>
-              </>
-            )}
-          </>
-        )}
-      </section>
+              )
+            })}
+          </nav>
+
+          {step === 1 && (
+            <section className="team-select">
+              <SectionHeading eyebrow="STEP 1" title="대표팀 선택" />
+              <div className="pill-row">
+                {data.teams.map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    className={`pill ${t.id === selectedTeamId ? 'active' : ''}`}
+                    onClick={() => setSelectedTeamId(t.id)}
+                  >
+                    {t.name} ({t.formation})
+                  </button>
+                ))}
+              </div>
+              <div className="step-footer">
+                <span />
+                <button type="button" className="pill active" onClick={() => setStep(2)}>
+                  다음
+                </button>
+              </div>
+            </section>
+          )}
+
+          {step === 2 && (
+            <section className="manager-select">
+              <SectionHeading eyebrow="STEP 2" title="감독 유형 선택" />
+              <div className="manager-grid">
+                {data.managers.map((m) => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    className={`manager-card ${m.id === selectedManagerId ? 'active' : ''}`}
+                    onClick={() => setSelectedManagerId(m.id)}
+                  >
+                    <span className="icon-badge">{MANAGER_ICONS[m.id]}</span>
+                    <div className="manager-name">{m.name}</div>
+                    <div className="manager-desc">{m.description}</div>
+                  </button>
+                ))}
+              </div>
+              <p className="manager-hint">
+                인터뷰 스타일: <strong>{manager.interviewStyle}</strong> (
+                {data.interviewStyleOptions[manager.interviewStyle].join(', ')})
+              </p>
+              <div className="step-footer">
+                <button type="button" className="pill" onClick={() => setStep(1)}>
+                  이전
+                </button>
+                <button type="button" className="pill active" onClick={() => setStep(3)}>
+                  다음
+                </button>
+              </div>
+            </section>
+          )}
+
+          {step === 3 && (
+            <section className="squad">
+              <SectionHeading eyebrow="STEP 3" title={`${team.name} 전술 보드`} />
+              <div className="squad-layout">
+                <div className="squad-board">
+                  <div className="pill-row">
+                    {AVAILABLE_FORMATIONS.map((f) => (
+                      <button
+                        key={f}
+                        type="button"
+                        className={`pill ${f === selectedFormation ? 'active' : ''}`}
+                        onClick={() => setSelectedFormation(f)}
+                      >
+                        {f}
+                        {f === team.formation ? ' (선호)' : ''}
+                      </button>
+                    ))}
+                  </div>
+                  <p className="squad-hint">선수를 드래그해서 포지션을 바꾸거나 벤치와 교체하세요.</p>
+                  {lineup.length > 0 && (
+                    <PitchBoard
+                      formation={selectedFormation}
+                      lineup={lineup}
+                      bench={bench}
+                      onChange={(nextLineup, nextBench) => {
+                        setLineup(nextLineup)
+                        setBench(nextBench)
+                      }}
+                    />
+                  )}
+                </div>
+
+                <div className="squad-stats">
+                  <h2 className="sub-heading">선수 스탯</h2>
+                  <div className="player-grid">
+                    {allSquadPlayers.map((p) => (
+                      <PlayerCard key={p.id} player={p} />
+                    ))}
+                  </div>
+                </div>
+              </div>
+              <div className="step-footer">
+                <button type="button" className="pill" onClick={() => setStep(2)}>
+                  이전
+                </button>
+                <div className="step-footer-end">
+                  {!canAdvanceFromSquad && (
+                    <span className="squad-hint">필드에 11명을 모두 배치해야 다음으로 갈 수 있어요.</span>
+                  )}
+                  <button type="button" className="pill active" disabled={!canAdvanceFromSquad} onClick={() => setStep(4)}>
+                    다음
+                  </button>
+                </div>
+              </div>
+            </section>
+          )}
+
+          {step === 4 && (
+            <section className="match-section">
+              <SectionHeading eyebrow="STEP 4" title={`경기 시뮬레이션 vs ${opponent.name}`} />
+              {manager.effects.scoutingUnlocked && (
+                <p className="squad-hint">
+                  [스카우팅 리포트] {opponent.name} 공격력 {opponentRating.attack.toFixed(0)} · 수비력{' '}
+                  {opponentRating.defense.toFixed(0)}
+                </p>
+              )}
+              {filledLineup.length < 11 ? (
+                <p className="squad-hint">경기를 시작하려면 필드에 11명을 모두 배치하세요. (현재 {filledLineup.length}명)</p>
+              ) : (
+                <>
+                  <MatchSimulator
+                    key={matchKey}
+                    homeLineup={filledLineup}
+                    bench={bench}
+                    homeFormation={selectedFormation}
+                    awayTeamName={opponent.name}
+                    awayLineup={opponent.players.slice(0, 11)}
+                    awayFormation={opponent.formation}
+                    formationModifier={formationModifier}
+                    varianceRange={varianceRange}
+                    onMatchEnd={handleMatchEnd}
+                  />
+                  {manager.id === 'stubborn' && (
+                    <p className="squad-hint">
+                      {isPreferredFormation
+                        ? `선호 포메이션(${team.formation}) 사용 중 — 능력치 보너스 적용`
+                        : `선호 포메이션(${team.formation})이 아님 — 능력치 페널티 적용`}
+                    </p>
+                  )}
+                  {manager.id === 'improviser' && (
+                    <p className="squad-hint">즉흥땜빵형 감독 — 경기마다 능력치에 랜덤 변수(±{varianceRange})가 적용됩니다.</p>
+                  )}
+                  {matchOutcome && (
+                    <>
+                      <PressConference
+                        key={matchKey}
+                        manager={manager}
+                        outcome={matchOutcome}
+                        onComplete={handlePressComplete}
+                      />
+                      <button type="button" className="pill" onClick={playAgain} style={{ marginTop: '0.75rem' }}>
+                        다음 경기
+                      </button>
+                    </>
+                  )}
+                </>
+              )}
+              <div className="step-footer">
+                <button type="button" className="pill" onClick={() => setStep(3)}>
+                  이전
+                </button>
+                <span />
+              </div>
+            </section>
+          )}
+        </>
+      )}
     </div>
   )
 }
