@@ -23,16 +23,16 @@
             "caption": "경복궁 (서울)"
           },
           {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jeju_Island.jpg/960px-Jeju_Island.jpg",
-            "caption": "제주도"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Seongsan_Ilchulbong_from_the_air.jpg/960px-Seongsan_Ilchulbong_from_the_air.jpg",
+            "caption": "성산일출봉 (제주도)"
           },
           {
             "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Haeundae_Beach_May_2024.jpg/960px-Haeundae_Beach_May_2024.jpg",
             "caption": "부산 해운대"
           },
           {
-            "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/NamsanTower_%28Cropped%29.jpeg",
-            "caption": "N서울타워 (남산)"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
+            "caption": "북촌한옥마을 (서울)"
           },
           {
             "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/960px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg",
@@ -553,9 +553,8 @@
         "tmi": "월드컵 최다 우승국(5회)이자, 역대 모든 월드컵 본선에 출전한 유일한 국가.",
         "photos": [
           {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg",
-            "caption": "거대 예수상 (리우데자네이루)",
-            "focus": "50% 20%"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/960px-Cidade_Maravilhosa.jpg",
+            "caption": "거대 예수상과 리우데자네이루 전경"
           },
           {
             "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Iguazu_Cataratas2.jpg/960px-Iguazu_Cataratas2.jpg",

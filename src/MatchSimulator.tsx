@@ -13,13 +13,13 @@ interface MatchSimulatorProps {
   awayFormation: string
   formationModifier?: number
   varianceRange?: number
-  onMatchEnd: (outcome: MatchOutcome, homeGoals: number, awayGoals: number) => void
+  onMatchEnd: (outcome: MatchOutcome, homeGoals: number, awayGoals: number, log: MatchEvent[]) => void
 }
 
 const TICK_MS = 70
 const MAX_SUBS = 3
 
-function MatchReport({
+export function MatchReport({
   log,
   homeGoals,
   awayGoals,
@@ -208,7 +208,7 @@ export default function MatchSimulator({
   useEffect(() => {
     if (phase === 'finished') {
       const outcome: MatchOutcome = homeGoals > awayGoals ? 'win' : homeGoals < awayGoals ? 'loss' : 'draw'
-      onMatchEnd(outcome, homeGoals, awayGoals)
+      onMatchEnd(outcome, homeGoals, awayGoals, log)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase])

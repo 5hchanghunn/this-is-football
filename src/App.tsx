@@ -2,14 +2,19 @@ import { useEffect, useId, useState } from 'react'
 import gameData from './data/players.json'
 import type { AnswerTone, GameData, InterviewStyle, MatchOutcome, Player } from './types'
 import PitchBoard from './PitchBoard'
-import MatchSimulator from './MatchSimulator'
+import MatchSimulator, { MatchReport } from './MatchSimulator'
 import PressConference from './PressConference'
 import ManagerIcon from './ManagerIcon'
-import { computeRating } from './matchEngine'
+import { computeRating, type MatchEvent } from './matchEngine'
 import { AVAILABLE_FORMATIONS } from './formations'
 import './App.css'
 
 const data = gameData as GameData
+
+function pickRandomOpponentId(excludeTeamId: string) {
+  const candidates = data.teams.filter((t) => t.id !== excludeTeamId)
+  return candidates[Math.floor(Math.random() * candidates.length)].id
+}
 
 const STEP_LABELS = ['대표팀', '감독 유형', '전술 보드', '경기']
 
@@ -127,16 +132,22 @@ function App() {
   const [matchOutcome, setMatchOutcome] = useState<MatchOutcome | null>(null)
   const [matchKey, setMatchKey] = useState(0)
   const [fired, setFired] = useState(false)
+  const [matchHistory, setMatchHistory] = useState<
+    { opponent: string; homeGoals: number; awayGoals: number; outcome: MatchOutcome; log: MatchEvent[] }[]
+  >([])
+  const [expandedHistoryIndex, setExpandedHistoryIndex] = useState<number | null>(null)
 
   const team = data.teams.find((t) => t.id === selectedTeamId)!
   const manager = data.managers.find((m) => m.id === selectedManagerId)!
 
   const [photoIndex, setPhotoIndex] = useState(0)
+  const [opponentId, setOpponentId] = useState(() => pickRandomOpponentId(data.teams[0].id))
 
   useEffect(() => {
     setLineup(team.players.slice(0, 11))
     setBench(team.players.slice(11))
     setSelectedFormation(team.formation)
+    setOpponentId(pickRandomOpponentId(selectedTeamId))
   }, [selectedTeamId])
 
   useEffect(() => {
@@ -150,8 +161,7 @@ function App() {
 
   const filledLineup = lineup.filter((p): p is Player => p !== null)
 
-  const opponentIndex = (data.teams.findIndex((t) => t.id === selectedTeamId) + 1) % data.teams.length
-  const opponent = data.teams[opponentIndex]
+  const opponent = data.teams.find((t) => t.id === opponentId) ?? data.teams[0]
 
   const isPreferredFormation = selectedFormation === team.formation
   const formationModifier =
@@ -164,8 +174,9 @@ function App() {
 
   const opponentRating = computeRating(opponent.players.slice(0, 11))
 
-  function handleMatchEnd(outcome: MatchOutcome) {
+  function handleMatchEnd(outcome: MatchOutcome, homeGoals: number, awayGoals: number, log: MatchEvent[]) {
     setMatchOutcome(outcome)
+    setMatchHistory((prev) => [...prev, { opponent: opponent.name, homeGoals, awayGoals, outcome, log }])
   }
 
   function handlePressComplete(delta: { fanSupport: number; mediaRelation: number; squadMorale: number }) {
@@ -185,14 +196,13 @@ function App() {
   function playAgain() {
     setMatchOutcome(null)
     setMatchKey((k) => k + 1)
+    setOpponentId(pickRandomOpponentId(selectedTeamId))
   }
 
   function beginGame() {
     setStarted(true)
     setStep(1)
   }
-
-  const canAdvanceFromSquad = filledLineup.length === 11
 
   return (
     <div className="app">
@@ -340,13 +350,6 @@ function App() {
                   </div>
                 </div>
               </div>
-
-              <div className="step-footer">
-                <span />
-                <button type="button" className="pill active" onClick={() => setStep(2)}>
-                  다음
-                </button>
-              </div>
             </section>
           )}
 
@@ -386,14 +389,6 @@ function App() {
                     </span>
                   ))}
                 </div>
-              </div>
-              <div className="step-footer">
-                <button type="button" className="pill" onClick={() => setStep(1)}>
-                  이전
-                </button>
-                <button type="button" className="pill active" onClick={() => setStep(3)}>
-                  다음
-                </button>
               </div>
             </section>
           )}
@@ -446,25 +441,53 @@ function App() {
                   </div>
                 </div>
               </div>
-              <div className="step-footer">
-                <button type="button" className="pill" onClick={() => setStep(2)}>
-                  이전
-                </button>
-                <div className="step-footer-end">
-                  {!canAdvanceFromSquad && (
-                    <span className="squad-hint">필드에 11명을 모두 배치해야 다음으로 갈 수 있어요.</span>
-                  )}
-                  <button type="button" className="pill active" disabled={!canAdvanceFromSquad} onClick={() => setStep(4)}>
-                    다음
-                  </button>
-                </div>
-              </div>
             </section>
           )}
 
           {step === 4 && (
             <section className="match-section">
               <SectionHeading eyebrow="STEP 4" title={`경기 시뮬레이션 vs ${opponent.name}`} />
+              <div className="match-section-inner">
+              {matchHistory.length > 0 && (
+                <div className="match-history">
+                  <h3>지난 경기 기록</h3>
+                  <div className="match-history-list">
+                    {matchHistory
+                      .slice()
+                      .reverse()
+                      .map((m, revIdx) => {
+                        const originalIdx = matchHistory.length - 1 - revIdx
+                        const isExpanded = expandedHistoryIndex === originalIdx
+                        return (
+                          <div key={originalIdx} className="match-history-entry">
+                            <button
+                              type="button"
+                              className={`match-history-item ${m.outcome} ${isExpanded ? 'expanded' : ''}`}
+                              onClick={() => setExpandedHistoryIndex(isExpanded ? null : originalIdx)}
+                            >
+                              <span className="mh-result">
+                                {m.outcome === 'win' ? '승' : m.outcome === 'loss' ? '패' : '무'}
+                              </span>
+                              <span className="mh-score">
+                                {m.homeGoals} : {m.awayGoals}
+                              </span>
+                              <span className="mh-opponent">vs {m.opponent}</span>
+                              <span className="mh-chevron">{isExpanded ? '▲' : '▼'}</span>
+                            </button>
+                            {isExpanded && (
+                              <MatchReport
+                                log={m.log}
+                                homeGoals={m.homeGoals}
+                                awayGoals={m.awayGoals}
+                                awayTeamName={m.opponent}
+                              />
+                            )}
+                          </div>
+                        )
+                      })}
+                  </div>
+                </div>
+              )}
               {manager.effects.scoutingUnlocked && (
                 <p className="squad-hint">
                   [스카우팅 리포트] {opponent.name} 공격력 {opponentRating.attack.toFixed(0)} · 수비력{' '}
@@ -512,11 +535,6 @@ function App() {
                   )}
                 </>
               )}
-              <div className="step-footer">
-                <button type="button" className="pill" onClick={() => setStep(3)}>
-                  이전
-                </button>
-                <span />
               </div>
             </section>
           )}
