@@ -305,6 +305,8 @@ export default function MatchSimulator({
               homeFormation={homeFormation}
               awayFormation={awayFormation}
               lastEvent={lastEvent}
+              finished={phase === 'finished'}
+              finalScoreText={`${homeGoals} : ${awayGoals}`}
             />
 
             <div className="match-ticker">

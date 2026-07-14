@@ -15,13 +15,18 @@ export interface Player {
   condition: number;
 }
 
+export interface TeamPhoto {
+  url: string;
+  caption: string;
+  focus?: string;
+}
+
 export interface TeamTrivia {
   flag: string;
   food: string[];
   attractions: string[];
   tmi: string;
-  photo: string;
-  photoCaption: string;
+  photos: TeamPhoto[];
 }
 
 export interface Team {

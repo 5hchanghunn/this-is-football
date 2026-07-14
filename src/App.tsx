@@ -4,18 +4,12 @@ import type { AnswerTone, GameData, InterviewStyle, MatchOutcome, Player } from 
 import PitchBoard from './PitchBoard'
 import MatchSimulator from './MatchSimulator'
 import PressConference from './PressConference'
+import ManagerIcon from './ManagerIcon'
 import { computeRating } from './matchEngine'
 import { AVAILABLE_FORMATIONS } from './formations'
 import './App.css'
 
 const data = gameData as GameData
-
-const MANAGER_ICONS: Record<string, string> = {
-  remote: '💻',
-  stubborn: '📌',
-  improviser: '🎲',
-  analyst: '📊',
-}
 
 const STEP_LABELS = ['대표팀', '감독 유형', '전술 보드', '경기']
 
@@ -137,11 +131,22 @@ function App() {
   const team = data.teams.find((t) => t.id === selectedTeamId)!
   const manager = data.managers.find((m) => m.id === selectedManagerId)!
 
+  const [photoIndex, setPhotoIndex] = useState(0)
+
   useEffect(() => {
     setLineup(team.players.slice(0, 11))
     setBench(team.players.slice(11))
     setSelectedFormation(team.formation)
   }, [selectedTeamId])
+
+  useEffect(() => {
+    if (step === 1) {
+      setPhotoIndex(Math.floor(Math.random() * team.trivia.photos.length))
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [step, selectedTeamId])
+
+  const trivPhoto = team.trivia.photos[photoIndex] ?? team.trivia.photos[0]
 
   const filledLineup = lineup.filter((p): p is Player => p !== null)
 
@@ -308,9 +313,16 @@ function App() {
 
               <div className="trivia-card">
                 <div className="trivia-photo-wrap">
-                  <img src={team.trivia.photo} alt={team.trivia.photoCaption} className="trivia-photo" loading="lazy" />
+                  <img
+                    key={trivPhoto.url}
+                    src={trivPhoto.url}
+                    alt={trivPhoto.caption}
+                    className="trivia-photo"
+                    style={{ objectPosition: trivPhoto.focus ?? 'center' }}
+                    loading="lazy"
+                  />
                   <span className="trivia-photo-caption">
-                    {team.trivia.flag} {team.trivia.photoCaption}
+                    {team.trivia.flag} {trivPhoto.caption}
                   </span>
                 </div>
                 <div className="trivia-body">
@@ -349,7 +361,9 @@ function App() {
                     className={`manager-card ${m.id === selectedManagerId ? 'active' : ''}`}
                     onClick={() => setSelectedManagerId(m.id)}
                   >
-                    <span className="icon-badge">{MANAGER_ICONS[m.id]}</span>
+                    <span className="icon-badge">
+                      <ManagerIcon id={m.id} size={24} />
+                    </span>
                     <div className="manager-name">{m.name}</div>
                     <div className="manager-desc">{m.description}</div>
                   </button>

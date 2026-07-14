@@ -17,8 +17,28 @@
           "부산 해운대"
         ],
         "tmi": "대표팀 애칭은 '태극전사'. 유니폼의 호랑이 엠블럼은 한국의 상징 동물에서 따왔다.",
-        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
-        "photoCaption": "경복궁 (서울)"
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+            "caption": "경복궁 (서울)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jeju_Island.jpg/960px-Jeju_Island.jpg",
+            "caption": "제주도"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Haeundae_Beach_May_2024.jpg/960px-Haeundae_Beach_May_2024.jpg",
+            "caption": "부산 해운대"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/NamsanTower_%28Cropped%29.jpeg",
+            "caption": "N서울타워 (남산)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/960px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg",
+            "caption": "불국사 (경주)"
+          }
+        ]
       },
       "players": [
         {
@@ -264,8 +284,28 @@
           "오사카성"
         ],
         "tmi": "대표팀 애칭은 '사무라이 블루'. 유니폼 컬러인 파랑은 일본 전통 염료 '쪽빛'에서 유래했다.",
-        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
-        "photoCaption": "후지산"
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+            "caption": "후지산"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+            "caption": "후시미 이나리 신사 (교토)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg",
+            "caption": "오사카성"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg",
+            "caption": "도쿄타워"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Arashiyama_013.jpg",
+            "caption": "아라시야마 대나무숲 (교토)"
+          }
+        ]
       },
       "players": [
         {
@@ -511,8 +551,29 @@
           "코파카바나 해변"
         ],
         "tmi": "월드컵 최다 우승국(5회)이자, 역대 모든 월드컵 본선에 출전한 유일한 국가.",
-        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg",
-        "photoCaption": "거대 예수상 (리우데자네이루)"
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+            "caption": "거대 예수상 (리우데자네이루)",
+            "focus": "50% 20%"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Iguazu_Cataratas2.jpg/960px-Iguazu_Cataratas2.jpg",
+            "caption": "이과수 폭포"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Praia_de_Copacabana_-_Rio_de_Janeiro%2C_Brasil.jpg/960px-Praia_de_Copacabana_-_Rio_de_Janeiro%2C_Brasil.jpg",
+            "caption": "코파카바나 해변 (리우데자네이루)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Marginal_Pinheiros_e_Jockey_Club.jpg/960px-Marginal_Pinheiros_e_Jockey_Club.jpg",
+            "caption": "상파울루"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Amazon17_%285641020319%29.jpg/960px-Amazon17_%285641020319%29.jpg",
+            "caption": "아마존 열대우림"
+          }
+        ]
       },
       "players": [
         {
@@ -758,8 +819,28 @@
           "쾰른 대성당"
         ],
         "tmi": "대표팀 애칭은 '전차군단(Die Mannschaft)'. 월드컵 4회 우승 기록을 보유하고 있다.",
-        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss_Neuschwanstein_2013.jpg/960px-Schloss_Neuschwanstein_2013.jpg",
-        "photoCaption": "노이슈반슈타인 성"
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss_Neuschwanstein_2013.jpg/960px-Schloss_Neuschwanstein_2013.jpg",
+            "caption": "노이슈반슈타인 성"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg",
+            "caption": "브란덴부르크 문 (베를린)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/960px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+            "caption": "쾰른 대성당"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Heidelberg-2726936.jpg/960px-Heidelberg-2726936.jpg",
+            "caption": "하이델베르크 성"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Zugspitze_2.JPG/960px-Zugspitze_2.JPG",
+            "caption": "추크슈피체 (독일 최고봉)"
+          }
+        ]
       },
       "players": [
         {

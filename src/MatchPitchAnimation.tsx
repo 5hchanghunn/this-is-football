@@ -10,6 +10,8 @@ interface MatchPitchAnimationProps {
   homeFormation: string
   awayFormation: string
   lastEvent: MatchEvent | null
+  finished?: boolean
+  finalScoreText?: string
 }
 
 interface Pos {
@@ -38,6 +40,8 @@ export default function MatchPitchAnimation({
   homeFormation,
   awayFormation,
   lastEvent,
+  finished = false,
+  finalScoreText = '',
 }: MatchPitchAnimationProps) {
   const homeSlots = useMemo(() => FORMATION_COORDS[homeFormation] ?? FORMATION_COORDS['4-3-3'], [homeFormation])
   const awaySlots = useMemo(() => {
@@ -72,6 +76,7 @@ export default function MatchPitchAnimation({
   }, [awaySlots])
 
   useEffect(() => {
+    if (finished) return
     wanderTimerRef.current = window.setInterval(() => {
       const nextHome = homeSlots.map(jitterFrom)
       const nextAway = awaySlots.map(jitterFrom)
@@ -100,7 +105,17 @@ export default function MatchPitchAnimation({
       if (wanderTimerRef.current) window.clearInterval(wanderTimerRef.current)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [homeSlots, awaySlots])
+  }, [homeSlots, awaySlots, finished])
+
+  useEffect(() => {
+    if (finished) {
+      clearScheduledTimers()
+      eventAnimatingRef.current = true
+      setGoalFlash(null)
+      setBall(CENTER)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [finished])
 
   useEffect(() => {
     if (!lastEvent) return
@@ -188,10 +203,18 @@ export default function MatchPitchAnimation({
 
       <div className={`anim-ball ${goalFlash ? 'scored' : ''}`} style={{ left: `${ball.x}%`, top: `${ball.y}%` }} />
 
-      {goalFlash && (
+      {goalFlash && !finished && (
         <div className={`goal-flash goal-flash-${goalFlash.team}`}>
           <span className="goal-flash-title">GOAL</span>
           <span className="goal-flash-sub">{goalFlash.text}</span>
+        </div>
+      )}
+
+      {finished && (
+        <div className="fulltime-flash">
+          <span className="fulltime-whistle">🔚</span>
+          <span className="fulltime-title">FULL TIME</span>
+          <span className="fulltime-sub">{finalScoreText}</span>
         </div>
       )}
     </div>
