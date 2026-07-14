@@ -1,6 +1,6 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import gameData from './data/players.json'
-import type { AnswerTone, GameData, Manager, MatchOutcome } from './types'
+import type { AnswerTone, GameData, Manager, MatchOutcome, PressQuestion } from './types'
 import './PressConference.css'
 
 const data = gameData as GameData
@@ -18,27 +18,36 @@ const TONE_LABELS: Record<AnswerTone, string> = {
   humorous: '유머로 넘긴다',
 }
 
+const QUESTIONS_PER_CONFERENCE = 2
+const FREE_TEXT_EFFECT = { fanSupport: 2, mediaRelation: 2, squadMorale: 1 }
+
+function pickRandomQuestions(pool: PressQuestion[], count: number): PressQuestion[] {
+  const shuffled = [...pool].sort(() => Math.random() - 0.5)
+  return shuffled.slice(0, Math.min(count, shuffled.length))
+}
+
 export default function PressConference({ manager, outcome, onComplete }: PressConferenceProps) {
-  const questions = data.pressQuestions[outcome]
+  const questions = useMemo(
+    () => pickRandomQuestions(data.pressQuestions[outcome], QUESTIONS_PER_CONFERENCE),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [outcome],
+  )
   const availableTones = data.interviewStyleOptions[manager.interviewStyle]
 
   const [qIndex, setQIndex] = useState(0)
   const [chosenText, setChosenText] = useState<string | null>(null)
   const [totals, setTotals] = useState({ fanSupport: 0, mediaRelation: 0, squadMorale: 0 })
   const [done, setDone] = useState(false)
+  const [freeText, setFreeText] = useState('')
+  const [freeTextMode, setFreeTextMode] = useState(false)
 
   const question = questions[qIndex]
 
-  function handleAnswer(tone: AnswerTone) {
-    const answer = question.answers[tone]
-    if (!answer) return
-    const next = {
-      fanSupport: totals.fanSupport + answer.fanSupport,
-      mediaRelation: totals.mediaRelation + answer.mediaRelation,
-      squadMorale: totals.squadMorale + answer.squadMorale,
-    }
+  function advance(next: { fanSupport: number; mediaRelation: number; squadMorale: number }, text: string) {
     setTotals(next)
-    setChosenText(answer.text)
+    setChosenText(text)
+    setFreeTextMode(false)
+    setFreeText('')
 
     window.setTimeout(() => {
       setChosenText(null)
@@ -51,6 +60,32 @@ export default function PressConference({ manager, outcome, onComplete }: PressC
     }, 900)
   }
 
+  function handleAnswer(tone: AnswerTone) {
+    const answer = question.answers[tone]
+    if (!answer) return
+    advance(
+      {
+        fanSupport: totals.fanSupport + answer.fanSupport,
+        mediaRelation: totals.mediaRelation + answer.mediaRelation,
+        squadMorale: totals.squadMorale + answer.squadMorale,
+      },
+      answer.text,
+    )
+  }
+
+  function handleFreeTextSubmit() {
+    const text = freeText.trim()
+    if (!text) return
+    advance(
+      {
+        fanSupport: totals.fanSupport + FREE_TEXT_EFFECT.fanSupport,
+        mediaRelation: totals.mediaRelation + FREE_TEXT_EFFECT.mediaRelation,
+        squadMorale: totals.squadMorale + FREE_TEXT_EFFECT.squadMorale,
+      },
+      text,
+    )
+  }
+
   return (
     <div className="press-conference">
       <h3>기자회견</h3>
@@ -59,6 +94,26 @@ export default function PressConference({ manager, outcome, onComplete }: PressC
           <p className="press-question">"{question.question}"</p>
           {chosenText ? (
             <p className="press-answer-preview">감독: "{chosenText}"</p>
+          ) : freeTextMode ? (
+            <div className="press-freetext">
+              <textarea
+                className="press-freetext-input"
+                value={freeText}
+                onChange={(e) => setFreeText(e.target.value)}
+                placeholder="직접 답변을 입력해보세요..."
+                rows={3}
+                maxLength={140}
+                autoFocus
+              />
+              <div className="press-freetext-actions">
+                <button type="button" className="pill" onClick={() => setFreeTextMode(false)}>
+                  취소
+                </button>
+                <button type="button" className="pill active" disabled={!freeText.trim()} onClick={handleFreeTextSubmit}>
+                  답변 제출
+                </button>
+              </div>
+            </div>
           ) : (
             <div className="press-answers">
               {availableTones.map((tone) =>
@@ -68,6 +123,9 @@ export default function PressConference({ manager, outcome, onComplete }: PressC
                   </button>
                 ) : null
               )}
+              <button type="button" className="pill freetext-toggle" onClick={() => setFreeTextMode(true)}>
+                ✏️ 직접 답변하기
+              </button>
             </div>
           )}
           <p className="press-progress">

@@ -53,8 +53,8 @@ export function simulateMatch(
   let homeGoals = 0
   let awayGoals = 0
 
-  const homeGoalProb = clamp(0.008 + (home.attack - away.defense) * 0.00045, 0.002, 0.035)
-  const awayGoalProb = clamp(0.008 + (away.attack - home.defense) * 0.00045, 0.002, 0.035)
+  const homeGoalProb = clamp(0.016 + (home.attack - away.defense) * 0.0007, 0.005, 0.05)
+  const awayGoalProb = clamp(0.016 + (away.attack - home.defense) * 0.0007, 0.005, 0.05)
 
   for (let minute = startMinute; minute <= endMinute; minute++) {
     if (Math.random() < homeGoalProb) {

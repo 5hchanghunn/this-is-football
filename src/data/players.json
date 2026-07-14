@@ -1186,6 +1186,66 @@
             "squadMorale": 0
           }
         }
+      },
+      {
+        "id": "win-3",
+        "question": "이번 승리로 팬들의 기대가 커지고 있습니다. 부담되지 않으십니까?",
+        "answers": {
+          "defensive": {
+            "text": "부담보다는 감사한 마음입니다.",
+            "fanSupport": 1,
+            "mediaRelation": 0,
+            "squadMorale": 1
+          },
+          "honest": {
+            "text": "당연히 부담됩니다. 하지만 즐기겠습니다.",
+            "fanSupport": 2,
+            "mediaRelation": 2,
+            "squadMorale": 1
+          },
+          "provocative": {
+            "text": "부담은 상대팀이 느껴야죠.",
+            "fanSupport": 2,
+            "mediaRelation": -2,
+            "squadMorale": 1
+          },
+          "humorous": {
+            "text": "기대해주시는 만큼 회식 자리도 늘려주십쇼.",
+            "fanSupport": 2,
+            "mediaRelation": 1,
+            "squadMorale": 2
+          }
+        }
+      },
+      {
+        "id": "win-4",
+        "question": "오늘 경기에서 특별히 칭찬하고 싶은 선수가 있습니까?",
+        "answers": {
+          "defensive": {
+            "text": "특정 선수를 언급하긴 어렵습니다, 팀 전체의 승리입니다.",
+            "fanSupport": 0,
+            "mediaRelation": 0,
+            "squadMorale": 1
+          },
+          "honest": {
+            "text": "오늘만큼은 모든 선수가 다 잘했습니다.",
+            "fanSupport": 1,
+            "mediaRelation": 1,
+            "squadMorale": 2
+          },
+          "provocative": {
+            "text": "언급하면 다른 선수들이 서운해할 것 같아 패스하겠습니다.",
+            "fanSupport": 0,
+            "mediaRelation": -1,
+            "squadMorale": 0
+          },
+          "humorous": {
+            "text": "다 잘했는데 굳이 뽑자면... 저요, 감독이 잘 짰잖아요.",
+            "fanSupport": 2,
+            "mediaRelation": 1,
+            "squadMorale": -1
+          }
+        }
       }
     ],
     "loss": [
@@ -1248,6 +1308,66 @@
             "squadMorale": 2
           }
         }
+      },
+      {
+        "id": "loss-3",
+        "question": "선수 기용에 대한 비판이 있습니다. 교체 타이밍이 늦었다는 지적, 어떻게 보십니까?",
+        "answers": {
+          "defensive": {
+            "text": "그 순간에는 최선의 판단이었습니다.",
+            "fanSupport": -1,
+            "mediaRelation": -1,
+            "squadMorale": 1
+          },
+          "honest": {
+            "text": "돌이켜보면 조금 더 빨랐어야 했습니다.",
+            "fanSupport": 1,
+            "mediaRelation": 1,
+            "squadMorale": -1
+          },
+          "provocative": {
+            "text": "결과론적인 비판이라고 생각합니다.",
+            "fanSupport": -2,
+            "mediaRelation": -3,
+            "squadMorale": 0
+          },
+          "humorous": {
+            "text": "타임머신이 있었다면 좋았겠네요.",
+            "fanSupport": 0,
+            "mediaRelation": 0,
+            "squadMorale": 1
+          }
+        }
+      },
+      {
+        "id": "loss-4",
+        "question": "다음 경기에서는 어떤 변화를 주실 계획입니까?",
+        "answers": {
+          "defensive": {
+            "text": "내부적으로 검토해보겠습니다.",
+            "fanSupport": 0,
+            "mediaRelation": -1,
+            "squadMorale": 0
+          },
+          "honest": {
+            "text": "포메이션에 변화를 줄 생각입니다.",
+            "fanSupport": 1,
+            "mediaRelation": 1,
+            "squadMorale": 0
+          },
+          "provocative": {
+            "text": "왜 그걸 미리 말씀드려야 하죠?",
+            "fanSupport": -1,
+            "mediaRelation": -2,
+            "squadMorale": 0
+          },
+          "humorous": {
+            "text": "일단 오늘은 좀 쉬고 생각해보겠습니다.",
+            "fanSupport": 1,
+            "mediaRelation": 0,
+            "squadMorale": 1
+          }
+        }
       }
     ],
     "draw": [
@@ -1278,6 +1398,66 @@
             "fanSupport": 1,
             "mediaRelation": 1,
             "squadMorale": 1
+          }
+        }
+      },
+      {
+        "id": "draw-2",
+        "question": "상대팀의 전력이 예상보다 강했다고 보십니까?",
+        "answers": {
+          "defensive": {
+            "text": "예상 범위 안이었습니다.",
+            "fanSupport": 0,
+            "mediaRelation": 0,
+            "squadMorale": 0
+          },
+          "honest": {
+            "text": "생각보다 만만치 않은 상대였습니다.",
+            "fanSupport": 1,
+            "mediaRelation": 1,
+            "squadMorale": 0
+          },
+          "provocative": {
+            "text": "저희가 부진했을 뿐입니다.",
+            "fanSupport": -1,
+            "mediaRelation": -2,
+            "squadMorale": 0
+          },
+          "humorous": {
+            "text": "상대팀도 열심히 준비했더라고요, 인정합니다.",
+            "fanSupport": 1,
+            "mediaRelation": 1,
+            "squadMorale": 1
+          }
+        }
+      },
+      {
+        "id": "draw-3",
+        "question": "무승부로 팀 분위기는 어떻습니까?",
+        "answers": {
+          "defensive": {
+            "text": "나쁘지 않습니다.",
+            "fanSupport": 0,
+            "mediaRelation": 0,
+            "squadMorale": 1
+          },
+          "honest": {
+            "text": "아쉬움은 있지만 다음을 준비하겠습니다.",
+            "fanSupport": 1,
+            "mediaRelation": 1,
+            "squadMorale": 1
+          },
+          "provocative": {
+            "text": "분위기는 저희가 알아서 챙기겠습니다.",
+            "fanSupport": -1,
+            "mediaRelation": -2,
+            "squadMorale": 0
+          },
+          "humorous": {
+            "text": "무승부라 회식은 반반 부담입니다.",
+            "fanSupport": 2,
+            "mediaRelation": 1,
+            "squadMorale": 2
           }
         }
       }
