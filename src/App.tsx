@@ -215,6 +215,7 @@ function App() {
             <MatchSimulator
               key={matchKey}
               homeLineup={filledLineup}
+              bench={bench}
               awayTeamName={opponent.name}
               awayLineup={opponent.players.slice(0, 11)}
               formationModifier={formationModifier}

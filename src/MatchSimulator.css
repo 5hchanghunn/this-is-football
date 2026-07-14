@@ -25,6 +25,31 @@
   margin: 0.25rem 0 0.75rem;
 }
 
+.sub-controls {
+  margin-top: 0.5rem;
+}
+
+.sub-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  align-items: center;
+}
+
+.sub-panel select {
+  padding: 0.4rem 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-size: 0.8rem;
+}
+
+.match-log-item.sub {
+  border-color: #f59e0b;
+  background: #fff7e6;
+  font-weight: 600;
+}
+
 .match-log {
   max-height: 220px;
   overflow-y: auto;

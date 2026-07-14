@@ -5,6 +5,7 @@ import './MatchSimulator.css'
 
 interface MatchSimulatorProps {
   homeLineup: Player[]
+  bench: Player[]
   awayTeamName: string
   awayLineup: Player[]
   formationModifier?: number
@@ -13,9 +14,11 @@ interface MatchSimulatorProps {
 }
 
 const TICK_MS = 70
+const MAX_SUBS = 3
 
 export default function MatchSimulator({
   homeLineup,
+  bench,
   awayTeamName,
   awayLineup,
   formationModifier = 0,
@@ -27,9 +30,18 @@ export default function MatchSimulator({
   const [log, setLog] = useState<MatchEvent[]>([])
   const [homeGoals, setHomeGoals] = useState(0)
   const [awayGoals, setAwayGoals] = useState(0)
+  const [activeLineup, setActiveLineup] = useState<Player[]>(homeLineup)
+  const [activeBench, setActiveBench] = useState<Player[]>(bench)
+  const [subsUsed, setSubsUsed] = useState(0)
+  const [subPanelOpen, setSubPanelOpen] = useState(false)
+  const [outId, setOutId] = useState('')
+  const [inId, setInId] = useState('')
+
   const eventsRef = useRef<MatchEvent[]>([])
   const revealedRef = useRef(0)
   const intervalRef = useRef<number | null>(null)
+  const modifierRef = useRef(0)
+  const minuteRef = useRef(0)
 
   useEffect(() => {
     return () => {
@@ -40,18 +52,25 @@ export default function MatchSimulator({
   function start() {
     if (homeLineup.length < 11) return
     const randomVariance = varianceRange > 0 ? (Math.random() * 2 - 1) * varianceRange : 0
-    const result = simulateMatch(homeLineup, awayLineup, formationModifier + randomVariance)
+    modifierRef.current = formationModifier + randomVariance
+
+    const result = simulateMatch(homeLineup, awayLineup, modifierRef.current)
     eventsRef.current = result.events
     revealedRef.current = 0
     setLog([])
     setHomeGoals(0)
     setAwayGoals(0)
     setMinute(0)
+    minuteRef.current = 0
+    setActiveLineup(homeLineup)
+    setActiveBench(bench)
+    setSubsUsed(0)
     setPhase('playing')
 
     intervalRef.current = window.setInterval(() => {
       setMinute((m) => {
         const next = m + 1
+        minuteRef.current = next
         const newlyRevealed: MatchEvent[] = []
         while (
           revealedRef.current < eventsRef.current.length &&
@@ -78,6 +97,33 @@ export default function MatchSimulator({
     }, TICK_MS)
   }
 
+  function confirmSub() {
+    const outPlayer = activeLineup.find((p) => p.id === outId)
+    const inPlayer = activeBench.find((p) => p.id === inId)
+    if (!outPlayer || !inPlayer || subsUsed >= MAX_SUBS) return
+
+    const newLineup = activeLineup.map((p) => (p.id === outPlayer.id ? inPlayer : p))
+    const newBench = activeBench.filter((p) => p.id !== inPlayer.id).concat([outPlayer])
+
+    const continuation = simulateMatch(newLineup, awayLineup, modifierRef.current, minuteRef.current + 1, 90)
+    const subEvent: MatchEvent = {
+      minute: minuteRef.current,
+      type: 'sub',
+      team: 'home',
+      text: `🔄 교체: ${outPlayer.name} → ${inPlayer.name}`,
+    }
+
+    eventsRef.current = eventsRef.current.slice(0, revealedRef.current).concat([subEvent], continuation.events)
+    revealedRef.current += 1
+    setLog((prev) => [...prev, subEvent])
+    setActiveLineup(newLineup)
+    setActiveBench(newBench)
+    setSubsUsed((s) => s + 1)
+    setSubPanelOpen(false)
+    setOutId('')
+    setInId('')
+  }
+
   useEffect(() => {
     if (phase === 'finished') {
       const outcome: MatchOutcome = homeGoals > awayGoals ? 'win' : homeGoals < awayGoals ? 'loss' : 'draw'
@@ -99,6 +145,42 @@ export default function MatchSimulator({
         <button type="button" className="pill active" onClick={start}>
           경기 시작
         </button>
+      )}
+
+      {phase === 'playing' && (
+        <div className="sub-controls">
+          <button
+            type="button"
+            className="pill"
+            disabled={subsUsed >= MAX_SUBS}
+            onClick={() => setSubPanelOpen((v) => !v)}
+          >
+            선수 교체 ({MAX_SUBS - subsUsed}회 남음)
+          </button>
+          {subPanelOpen && (
+            <div className="sub-panel">
+              <select value={outId} onChange={(e) => setOutId(e.target.value)}>
+                <option value="">아웃 선수 선택</option>
+                {activeLineup.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.position} {p.name}
+                  </option>
+                ))}
+              </select>
+              <select value={inId} onChange={(e) => setInId(e.target.value)}>
+                <option value="">인 선수 선택</option>
+                {activeBench.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.position} {p.name}
+                  </option>
+                ))}
+              </select>
+              <button type="button" className="pill active" disabled={!outId || !inId} onClick={confirmSub}>
+                교체 확정
+              </button>
+            </div>
+          )}
+        </div>
       )}
 
       {phase !== 'idle' && (

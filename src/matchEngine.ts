@@ -2,7 +2,7 @@ import type { Player } from './types'
 
 export interface MatchEvent {
   minute: number
-  type: 'goal' | 'chance' | 'yellow'
+  type: 'goal' | 'chance' | 'yellow' | 'sub'
   team: 'home' | 'away'
   text: string
 }
@@ -37,7 +37,13 @@ function pickAttacker(lineup: Player[]): Player {
 
 const CHANCE_TEXTS = ['좋은 기회를 만들었지만 빗나갔습니다', '슈팅이 골키퍼 선방에 막혔습니다', '크로스가 걷혔습니다']
 
-export function simulateMatch(homeLineup: Player[], awayLineup: Player[], homeModifier = 0): MatchResult {
+export function simulateMatch(
+  homeLineup: Player[],
+  awayLineup: Player[],
+  homeModifier = 0,
+  startMinute = 1,
+  endMinute = 90,
+): MatchResult {
   const home = computeRating(homeLineup)
   home.attack += homeModifier
   home.defense += homeModifier
@@ -50,7 +56,7 @@ export function simulateMatch(homeLineup: Player[], awayLineup: Player[], homeMo
   const homeGoalProb = clamp(0.008 + (home.attack - away.defense) * 0.00045, 0.002, 0.035)
   const awayGoalProb = clamp(0.008 + (away.attack - home.defense) * 0.00045, 0.002, 0.035)
 
-  for (let minute = 1; minute <= 90; minute++) {
+  for (let minute = startMinute; minute <= endMinute; minute++) {
     if (Math.random() < homeGoalProb) {
       const scorer = pickAttacker(homeLineup)
       homeGoals++
