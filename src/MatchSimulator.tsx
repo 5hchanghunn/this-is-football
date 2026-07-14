@@ -7,13 +7,21 @@ interface MatchSimulatorProps {
   homeLineup: Player[]
   awayTeamName: string
   awayLineup: Player[]
-  homeModifier?: number
+  formationModifier?: number
+  varianceRange?: number
   onMatchEnd: (outcome: MatchOutcome, homeGoals: number, awayGoals: number) => void
 }
 
 const TICK_MS = 70
 
-export default function MatchSimulator({ homeLineup, awayTeamName, awayLineup, homeModifier = 0, onMatchEnd }: MatchSimulatorProps) {
+export default function MatchSimulator({
+  homeLineup,
+  awayTeamName,
+  awayLineup,
+  formationModifier = 0,
+  varianceRange = 0,
+  onMatchEnd,
+}: MatchSimulatorProps) {
   const [phase, setPhase] = useState<'idle' | 'playing' | 'finished'>('idle')
   const [minute, setMinute] = useState(0)
   const [log, setLog] = useState<MatchEvent[]>([])
@@ -31,7 +39,8 @@ export default function MatchSimulator({ homeLineup, awayTeamName, awayLineup, h
 
   function start() {
     if (homeLineup.length < 11) return
-    const result = simulateMatch(homeLineup, awayLineup, homeModifier)
+    const randomVariance = varianceRange > 0 ? (Math.random() * 2 - 1) * varianceRange : 0
+    const result = simulateMatch(homeLineup, awayLineup, formationModifier + randomVariance)
     eventsRef.current = result.events
     revealedRef.current = 0
     setLog([])

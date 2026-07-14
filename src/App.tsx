@@ -4,6 +4,7 @@ import type { GameData, MatchOutcome, Player } from './types'
 import PitchBoard from './PitchBoard'
 import MatchSimulator from './MatchSimulator'
 import PressConference from './PressConference'
+import { computeRating } from './matchEngine'
 import { AVAILABLE_FORMATIONS } from './formations'
 import './App.css'
 
@@ -67,23 +68,28 @@ function App() {
   const opponent = data.teams[opponentIndex]
 
   const isPreferredFormation = selectedFormation === team.formation
-  const homeModifier =
+  const formationModifier =
     manager.id === 'stubborn'
       ? isPreferredFormation
         ? manager.effects.preferredFormationBonus ?? 0
         : -(manager.effects.otherFormationPenalty ?? 0)
       : 0
+  const varianceRange = manager.id === 'improviser' ? manager.effects.lineupVariance ?? 0 : 0
+
+  const opponentRating = computeRating(opponent.players.slice(0, 11))
 
   function handleMatchEnd(outcome: MatchOutcome) {
     setMatchOutcome(outcome)
   }
 
   function handlePressComplete(delta: { fanSupport: number; mediaRelation: number; squadMorale: number }) {
+    const passiveFanDecay = manager.effects.fanSupportDecayPerMatch ?? 0
+    const passiveMediaDecay = manager.effects.mediaRelationDecayPerMatch ?? 0
     setManagerStats((prev) => {
       const next = {
-        fanSupport: clamp(prev.fanSupport + delta.fanSupport),
-        mediaRelation: clamp(prev.mediaRelation + delta.mediaRelation),
-        squadMorale: clamp(prev.squadMorale + delta.squadMorale),
+        fanSupport: clamp(prev.fanSupport + delta.fanSupport - passiveFanDecay),
+        mediaRelation: clamp(prev.mediaRelation + delta.mediaRelation - passiveMediaDecay),
+        squadMorale: clamp(prev.squadMorale + delta.squadMorale + (manager.effects.squadMoraleBonus ?? 0)),
       }
       if (next.fanSupport <= 10) setFired(true)
       return next
@@ -196,6 +202,12 @@ function App() {
 
       <section className="match-section">
         <h2>경기 시뮬레이션 vs {opponent.name}</h2>
+        {manager.effects.scoutingUnlocked && (
+          <p className="squad-hint">
+            [스카우팅 리포트] {opponent.name} 공격력 {opponentRating.attack.toFixed(0)} · 수비력{' '}
+            {opponentRating.defense.toFixed(0)}
+          </p>
+        )}
         {filledLineup.length < 11 ? (
           <p className="squad-hint">경기를 시작하려면 필드에 11명을 모두 배치하세요. (현재 {filledLineup.length}명)</p>
         ) : (
@@ -205,7 +217,8 @@ function App() {
               homeLineup={filledLineup}
               awayTeamName={opponent.name}
               awayLineup={opponent.players.slice(0, 11)}
-              homeModifier={homeModifier}
+              formationModifier={formationModifier}
+              varianceRange={varianceRange}
               onMatchEnd={handleMatchEnd}
             />
             {manager.id === 'stubborn' && (
@@ -214,6 +227,9 @@ function App() {
                   ? `선호 포메이션(${team.formation}) 사용 중 — 능력치 보너스 적용`
                   : `선호 포메이션(${team.formation})이 아님 — 능력치 페널티 적용`}
               </p>
+            )}
+            {manager.id === 'improviser' && (
+              <p className="squad-hint">즉흥땜빵형 감독 — 경기마다 능력치에 랜덤 변수(±{varianceRange})가 적용됩니다.</p>
             )}
             {matchOutcome && (
               <>

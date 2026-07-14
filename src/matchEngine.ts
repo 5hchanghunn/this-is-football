@@ -16,7 +16,7 @@ export interface MatchResult {
 const ATTACK_POSITIONS = new Set(['ST', 'LW', 'RW', 'CAM', 'CM'])
 const DEFENSE_POSITIONS = new Set(['GK', 'CB', 'LB', 'RB', 'CDM'])
 
-function computeRating(lineup: Player[]) {
+export function computeRating(lineup: Player[]) {
   const attackers = lineup.filter((p) => ATTACK_POSITIONS.has(p.position))
   const defenders = lineup.filter((p) => DEFENSE_POSITIONS.has(p.position))
 
