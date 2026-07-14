@@ -1,19 +1,33 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  /* matchday palette */
+  --pitch: #1b5e3a;
+  --pitch-bright: #3fa34d;
+  --chalk: #f6f3ea;
+  --chalk-line: #d8d2c2;
+  --ink: #12201a;
+  --ink-soft: #4b5a52;
+  --gold: #d79a1f;
+  --card-yellow: #c9971a;
+  --card-red: #c53a3f;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
+  --text: var(--ink-soft);
+  --text-h: var(--ink);
+  --bg: var(--chalk);
+  --surface: #ffffff;
+  --surface-2: #efe9da;
+  --border: var(--chalk-line);
+  --code-bg: #efe9da;
+  --accent: var(--pitch);
+  --accent-bg: rgba(27, 94, 58, 0.1);
+  --accent-border: rgba(27, 94, 58, 0.45);
+  --social-bg: rgba(216, 210, 194, 0.5);
+  --shadow:
+    rgba(18, 32, 26, 0.12) 0 10px 15px -3px, rgba(18, 32, 26, 0.06) 0 4px 6px -2px;
+
+  --display: 'Oswald', system-ui, 'Segoe UI', sans-serif;
+  --sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Oswald', system-ui, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
@@ -32,15 +46,26 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
+    --ink: #eef2ee;
+    --ink-soft: #a9b6ac;
+    --chalk: #0d1512;
+    --chalk-line: #26352c;
+    --gold: #e8b93f;
+    --card-yellow: #e8b93f;
+    --card-red: #e5484d;
+    --pitch-bright: #3fa34d;
+
+    --text: var(--ink-soft);
+    --text-h: var(--ink);
+    --bg: var(--chalk);
+    --surface: #16211a;
+    --surface-2: #1c2921;
+    --border: var(--chalk-line);
+    --code-bg: #1c2921;
+    --accent: #2f8f52;
+    --accent-bg: rgba(76, 183, 104, 0.15);
+    --accent-border: rgba(76, 183, 104, 0.5);
+    --social-bg: rgba(38, 53, 44, 0.5);
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   }
@@ -48,6 +73,50 @@
   #social .button-icon {
     filter: invert(1) brightness(2);
   }
+}
+
+:root[data-theme='dark'] {
+  --ink: #eef2ee;
+  --ink-soft: #a9b6ac;
+  --chalk: #0d1512;
+  --chalk-line: #26352c;
+  --gold: #e8b93f;
+  --card-yellow: #e8b93f;
+  --card-red: #e5484d;
+
+  --text: var(--ink-soft);
+  --text-h: var(--ink);
+  --bg: var(--chalk);
+  --surface: #16211a;
+  --surface-2: #1c2921;
+  --border: var(--chalk-line);
+  --code-bg: #1c2921;
+  --accent: #4cb768;
+  --accent-bg: rgba(76, 183, 104, 0.15);
+  --accent-border: rgba(76, 183, 104, 0.5);
+  --social-bg: rgba(38, 53, 44, 0.5);
+}
+
+:root[data-theme='light'] {
+  --ink: #12201a;
+  --ink-soft: #4b5a52;
+  --chalk: #f6f3ea;
+  --chalk-line: #d8d2c2;
+  --gold: #d79a1f;
+  --card-yellow: #c9971a;
+  --card-red: #c53a3f;
+
+  --text: var(--ink-soft);
+  --text-h: var(--ink);
+  --bg: var(--chalk);
+  --surface: #ffffff;
+  --surface-2: #efe9da;
+  --border: var(--chalk-line);
+  --code-bg: #efe9da;
+  --accent: var(--pitch);
+  --accent-bg: rgba(27, 94, 58, 0.1);
+  --accent-border: rgba(27, 94, 58, 0.45);
+  --social-bg: rgba(216, 210, 194, 0.5);
 }
 
 #root {

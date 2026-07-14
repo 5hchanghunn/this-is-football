@@ -142,9 +142,11 @@ export default function MatchSimulator({
       <div className="match-clock">{minute}'</div>
 
       {phase === 'idle' && (
-        <button type="button" className="pill active" onClick={start}>
-          경기 시작
-        </button>
+        <div className="sub-controls">
+          <button type="button" className="pill active" onClick={start}>
+            경기 시작
+          </button>
+        </div>
       )}
 
       {phase === 'playing' && (

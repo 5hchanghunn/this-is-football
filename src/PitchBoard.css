@@ -10,8 +10,16 @@
   width: 100%;
   max-width: 480px;
   aspect-ratio: 3 / 4;
-  background: linear-gradient(180deg, #2f9e44 0%, #37b24d 50%, #2f9e44 100%);
-  border: 2px solid rgba(255, 255, 255, 0.7);
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.05) 0,
+      rgba(255, 255, 255, 0.05) 11.11%,
+      transparent 11.11%,
+      transparent 22.22%
+    ),
+    linear-gradient(180deg, var(--pitch-bright) 0%, var(--pitch) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.8);
   border-radius: 0.5rem;
   overflow: hidden;
 }
@@ -22,7 +30,7 @@
   right: 0;
   top: 50%;
   height: 2px;
-  background: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.55);
 }
 
 .pitch-center-circle {
@@ -33,7 +41,7 @@
   height: 90px;
   margin-left: -45px;
   margin-top: -45px;
-  border: 2px solid rgba(255, 255, 255, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.55);
   border-radius: 50%;
 }
 
@@ -49,7 +57,7 @@
 
 .pitch-slot.drag-over .player-token,
 .pitch-slot.drag-over .slot-placeholder {
-  outline: 2px dashed #fff;
+  outline: 2px dashed var(--gold);
   outline-offset: 2px;
 }
 
@@ -57,9 +65,10 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  border: 2px dashed rgba(255, 255, 255, 0.6);
-  color: rgba(255, 255, 255, 0.8);
-  font-size: 0.65rem;
+  border: 2px dashed rgba(255, 255, 255, 0.65);
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--mono);
+  font-size: 0.62rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -69,15 +78,16 @@
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #1a1a2e;
+  background: #12201a;
   color: #fff;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   cursor: grab;
-  border: 2px solid #fff;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  border: 2px solid var(--gold);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+  font-family: var(--sans);
   font-size: 0.6rem;
   text-align: center;
   line-height: 1.1;
@@ -85,8 +95,10 @@
 }
 
 .player-token .token-number {
+  font-family: var(--mono);
   font-weight: 700;
   font-size: 0.75rem;
+  color: var(--gold);
 }
 
 .player-token .token-name {
@@ -112,16 +124,20 @@
 .bench-pool {
   width: 100%;
   max-width: 480px;
-  border: 2px dashed #ccc;
+  border: 2px dashed var(--border);
   border-radius: 0.75rem;
   padding: 0.75rem;
-  background: #fafafa;
+  background: var(--surface);
 }
 
 .bench-pool h3 {
   margin: 0 0 0.5rem;
-  font-size: 0.85rem;
-  color: #555;
+  font-family: var(--heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text);
 }
 
 .bench-list {
@@ -132,5 +148,27 @@
 
 .bench-empty {
   font-size: 0.8rem;
-  color: #999;
+  color: var(--text);
+}
+
+@media (max-width: 380px) {
+  .pitch-slot {
+    width: 52px;
+    height: 52px;
+  }
+
+  .player-token {
+    width: 46px;
+    height: 46px;
+    font-size: 0.52rem;
+  }
+
+  .player-token .token-number {
+    font-size: 0.65rem;
+  }
+
+  .slot-placeholder {
+    width: 36px;
+    height: 36px;
+  }
 }
