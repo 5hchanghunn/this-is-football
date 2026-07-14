@@ -18,10 +18,12 @@ interface Pos {
 }
 
 type Owner = { team: 'home' | 'away'; index: number }
+type GoalFlash = { team: 'home' | 'away'; text: string }
 
 const WANDER_MS = 1100
 const RADIUS_X = 9
 const RADIUS_Y = 7
+const CENTER: Pos = { x: 50, y: 50 }
 
 function jitterFrom(slot: SlotCoord): Pos {
   return {
@@ -45,19 +47,21 @@ export default function MatchPitchAnimation({
 
   const [homePos, setHomePos] = useState<Pos[]>(() => homeSlots.map(jitterFrom))
   const [awayPos, setAwayPos] = useState<Pos[]>(() => awaySlots.map(jitterFrom))
-  const [ball, setBall] = useState<Pos>({ x: 50, y: 50 })
+  const [ball, setBall] = useState<Pos>(CENTER)
   const [owner, setOwner] = useState<Owner>({ team: 'home', index: 5 })
+  const [goalFlash, setGoalFlash] = useState<GoalFlash | null>(null)
 
-  const homePosRef = useRef(homePos)
-  const awayPosRef = useRef(awayPos)
   const ownerRef = useRef(owner)
   const eventAnimatingRef = useRef(false)
-  const resetTimerRef = useRef<number | null>(null)
+  const timersRef = useRef<number[]>([])
   const wanderTimerRef = useRef<number | null>(null)
 
-  homePosRef.current = homePos
-  awayPosRef.current = awayPos
   ownerRef.current = owner
+
+  function clearScheduledTimers() {
+    timersRef.current.forEach((id) => window.clearTimeout(id))
+    timersRef.current = []
+  }
 
   // reset formations when the team/formation changes (e.g. new match)
   useEffect(() => {
@@ -100,19 +104,50 @@ export default function MatchPitchAnimation({
 
   useEffect(() => {
     if (!lastEvent) return
-    if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current)
+    clearScheduledTimers()
 
-    if (lastEvent.type === 'goal' || lastEvent.type === 'chance') {
+    if (lastEvent.type === 'goal') {
       eventAnimatingRef.current = true
-      const depth = lastEvent.type === 'goal' ? 8 : 18
-      const target = lastEvent.team === 'home' ? { x: 50, y: depth } : { x: 50, y: 100 - depth }
+      const target = lastEvent.team === 'home' ? { x: 50, y: 6 } : { x: 50, y: 94 }
       setBall(target)
-      const holdMs = lastEvent.type === 'goal' ? 900 : 700
-      resetTimerRef.current = window.setTimeout(() => {
-        eventAnimatingRef.current = false
-      }, holdMs)
+
+      // ball arrives in the net, then the goal celebration takes over
+      timersRef.current.push(
+        window.setTimeout(() => {
+          setGoalFlash({ team: lastEvent.team, text: lastEvent.text })
+        }, 550),
+      )
+      // celebration ends, ball returns to center for kickoff
+      timersRef.current.push(
+        window.setTimeout(() => {
+          setGoalFlash(null)
+          setBall(CENTER)
+        }, 2100),
+      )
+      // resume normal play once the ball has glided back to center
+      timersRef.current.push(
+        window.setTimeout(() => {
+          eventAnimatingRef.current = false
+        }, 2500),
+      )
+    } else if (lastEvent.type === 'chance') {
+      eventAnimatingRef.current = true
+      const target = lastEvent.team === 'home' ? { x: 50, y: 16 } : { x: 50, y: 84 }
+      setBall(target)
+      timersRef.current.push(
+        window.setTimeout(() => {
+          setBall(CENTER)
+        }, 750),
+      )
+      timersRef.current.push(
+        window.setTimeout(() => {
+          eventAnimatingRef.current = false
+        }, 1150),
+      )
     }
   }, [lastEvent])
+
+  useEffect(() => clearScheduledTimers, [])
 
   return (
     <div className="anim-pitch">
@@ -151,7 +186,14 @@ export default function MatchPitchAnimation({
         )
       })}
 
-      <div className="anim-ball" style={{ left: `${ball.x}%`, top: `${ball.y}%` }} />
+      <div className={`anim-ball ${goalFlash ? 'scored' : ''}`} style={{ left: `${ball.x}%`, top: `${ball.y}%` }} />
+
+      {goalFlash && (
+        <div className={`goal-flash goal-flash-${goalFlash.team}`}>
+          <span className="goal-flash-title">GOAL</span>
+          <span className="goal-flash-sub">{goalFlash.text}</span>
+        </div>
+      )}
     </div>
   )
 }
