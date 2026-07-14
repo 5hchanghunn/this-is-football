@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useId, useState } from 'react'
 import gameData from './data/players.json'
-import type { GameData, MatchOutcome, Player } from './types'
+import type { AnswerTone, GameData, InterviewStyle, MatchOutcome, Player } from './types'
 import PitchBoard from './PitchBoard'
 import MatchSimulator from './MatchSimulator'
 import PressConference from './PressConference'
@@ -19,13 +19,44 @@ const MANAGER_ICONS: Record<string, string> = {
 
 const STEP_LABELS = ['대표팀', '감독 유형', '전술 보드', '경기']
 
+const INTERVIEW_STYLE_LABELS: Record<InterviewStyle, string> = {
+  limited: '제한적',
+  standard: '보통',
+  friendly: '자유로운',
+}
+
+const TONE_LABELS: Record<AnswerTone, string> = {
+  defensive: '방어적',
+  honest: '솔직',
+  provocative: '도발적',
+  humorous: '유머',
+}
+
 function Logo({ size = 28 }: { size?: number }) {
+  const gradientId = useId()
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <rect width="64" height="64" rx="16" fill="#3182f6" />
-      <circle cx="32" cy="34" r="13" stroke="#ffffff" strokeWidth="3" />
-      <line x1="8" y1="34" x2="56" y2="34" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
-      <circle cx="40" cy="27" r="4" fill="#ffffff" />
+      <defs>
+        <linearGradient id={gradientId} x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor="#5aa4fd" />
+          <stop offset="1" stopColor="#1b64da" />
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" rx="16" fill={`url(#${gradientId})`} />
+      <circle cx="32" cy="32" r="21" fill="#ffffff" />
+      <g stroke="#12213f" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <polygon points="32,25 38.66,29.84 36.12,37.66 27.88,37.66 25.34,29.84" fill="#12213f" />
+        <line x1="32" y1="25" x2="32" y2="15.5" />
+        <line x1="38.66" y1="29.84" x2="47.2" y2="27.06" />
+        <line x1="36.12" y1="37.66" x2="41.4" y2="44.94" />
+        <line x1="27.88" y1="37.66" x2="22.6" y2="44.94" />
+        <line x1="25.34" y1="29.84" x2="16.8" y2="27.06" />
+        <circle cx="32" cy="15.5" r="1.6" fill="#12213f" stroke="none" />
+        <circle cx="47.2" cy="27.06" r="1.6" fill="#12213f" stroke="none" />
+        <circle cx="41.4" cy="44.94" r="1.6" fill="#12213f" stroke="none" />
+        <circle cx="22.6" cy="44.94" r="1.6" fill="#12213f" stroke="none" />
+        <circle cx="16.8" cy="27.06" r="1.6" fill="#12213f" stroke="none" />
+      </g>
     </svg>
   )
 }
@@ -163,6 +194,9 @@ function App() {
       {!started ? (
         <>
           <header className="hero">
+            <div className="hero-logo">
+              <Logo size={48} />
+            </div>
             <p className="hero-eyebrow">🏆 2026 FIFA 월드컵 · 데이커 해커톤</p>
             <h1 className="game-title">
               THIS IS <span className="highlight">FOOTBALL</span>
@@ -267,23 +301,31 @@ function App() {
                     className={`pill ${t.id === selectedTeamId ? 'active' : ''}`}
                     onClick={() => setSelectedTeamId(t.id)}
                   >
-                    {t.name} ({t.formation})
+                    <span className="pill-flag">{t.trivia.flag}</span> {t.name} ({t.formation})
                   </button>
                 ))}
               </div>
 
               <div className="trivia-card">
-                <div className="trivia-row">
-                  <span className="trivia-label">🍽️ 대표 음식</span>
-                  <span className="trivia-value">{team.trivia.food.join(' · ')}</span>
+                <div className="trivia-photo-wrap">
+                  <img src={team.trivia.photo} alt={team.trivia.photoCaption} className="trivia-photo" loading="lazy" />
+                  <span className="trivia-photo-caption">
+                    {team.trivia.flag} {team.trivia.photoCaption}
+                  </span>
                 </div>
-                <div className="trivia-row">
-                  <span className="trivia-label">📍 가볼 만한 곳</span>
-                  <span className="trivia-value">{team.trivia.attractions.join(' · ')}</span>
-                </div>
-                <div className="trivia-row">
-                  <span className="trivia-label">💡 TMI</span>
-                  <span className="trivia-value">{team.trivia.tmi}</span>
+                <div className="trivia-body">
+                  <div className="trivia-row">
+                    <span className="trivia-label">🍽️ 대표 음식</span>
+                    <span className="trivia-value">{team.trivia.food.join(' · ')}</span>
+                  </div>
+                  <div className="trivia-row">
+                    <span className="trivia-label">📍 가볼 만한 곳</span>
+                    <span className="trivia-value">{team.trivia.attractions.join(' · ')}</span>
+                  </div>
+                  <div className="trivia-row">
+                    <span className="trivia-label">💡 TMI</span>
+                    <span className="trivia-value">{team.trivia.tmi}</span>
+                  </div>
                 </div>
               </div>
 
@@ -313,10 +355,24 @@ function App() {
                   </button>
                 ))}
               </div>
-              <p className="manager-hint">
-                인터뷰 스타일: <strong>{manager.interviewStyle}</strong> (
-                {data.interviewStyleOptions[manager.interviewStyle].join(', ')})
-              </p>
+              <div className="interview-style-card">
+                <div className="interview-style-head">
+                  <span className="interview-style-icon">🎙️</span>
+                  <div>
+                    <p className="interview-style-title">
+                      인터뷰 스타일 · <span className="interview-style-name">{INTERVIEW_STYLE_LABELS[manager.interviewStyle]}</span>
+                    </p>
+                    <p className="interview-style-desc">기자회견에서 이 감독이 고를 수 있는 답변 톤이에요.</p>
+                  </div>
+                </div>
+                <div className="interview-tone-row">
+                  {data.interviewStyleOptions[manager.interviewStyle].map((tone) => (
+                    <span key={tone} className="tone-chip">
+                      {TONE_LABELS[tone]}
+                    </span>
+                  ))}
+                </div>
+              </div>
               <div className="step-footer">
                 <button type="button" className="pill" onClick={() => setStep(1)}>
                   이전

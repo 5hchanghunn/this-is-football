@@ -5,6 +5,7 @@
       "name": "대한민국",
       "formation": "4-3-3",
       "trivia": {
+        "flag": "🇰🇷",
         "food": [
           "비빔밥",
           "삼겹살",
@@ -15,7 +16,9 @@
           "제주도",
           "부산 해운대"
         ],
-        "tmi": "대표팀 애칭은 '태극전사'. 유니폼의 호랑이 엠블럼은 한국의 상징 동물에서 따왔다."
+        "tmi": "대표팀 애칭은 '태극전사'. 유니폼의 호랑이 엠블럼은 한국의 상징 동물에서 따왔다.",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+        "photoCaption": "경복궁 (서울)"
       },
       "players": [
         {
@@ -249,6 +252,7 @@
       "name": "일본",
       "formation": "4-2-3-1",
       "trivia": {
+        "flag": "🇯🇵",
         "food": [
           "스시",
           "라멘",
@@ -259,7 +263,9 @@
           "교토 사찰 거리",
           "오사카성"
         ],
-        "tmi": "대표팀 애칭은 '사무라이 블루'. 유니폼 컬러인 파랑은 일본 전통 염료 '쪽빛'에서 유래했다."
+        "tmi": "대표팀 애칭은 '사무라이 블루'. 유니폼 컬러인 파랑은 일본 전통 염료 '쪽빛'에서 유래했다.",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+        "photoCaption": "후지산"
       },
       "players": [
         {
@@ -493,6 +499,7 @@
       "name": "브라질",
       "formation": "4-3-3",
       "trivia": {
+        "flag": "🇧🇷",
         "food": [
           "페이조아다",
           "슈하스코",
@@ -503,7 +510,9 @@
           "이과수 폭포",
           "코파카바나 해변"
         ],
-        "tmi": "월드컵 최다 우승국(5회)이자, 역대 모든 월드컵 본선에 출전한 유일한 국가."
+        "tmi": "월드컵 최다 우승국(5회)이자, 역대 모든 월드컵 본선에 출전한 유일한 국가.",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+        "photoCaption": "거대 예수상 (리우데자네이루)"
       },
       "players": [
         {
@@ -737,6 +746,7 @@
       "name": "독일",
       "formation": "4-2-3-1",
       "trivia": {
+        "flag": "🇩🇪",
         "food": [
           "브라트부어스트(소시지)",
           "슈니첼",
@@ -747,7 +757,9 @@
           "브란덴부르크 문",
           "쾰른 대성당"
         ],
-        "tmi": "대표팀 애칭은 '전차군단(Die Mannschaft)'. 월드컵 4회 우승 기록을 보유하고 있다."
+        "tmi": "대표팀 애칭은 '전차군단(Die Mannschaft)'. 월드컵 4회 우승 기록을 보유하고 있다.",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss_Neuschwanstein_2013.jpg/960px-Schloss_Neuschwanstein_2013.jpg",
+        "photoCaption": "노이슈반슈타인 성"
       },
       "players": [
         {

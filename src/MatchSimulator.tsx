@@ -19,6 +19,76 @@ interface MatchSimulatorProps {
 const TICK_MS = 70
 const MAX_SUBS = 3
 
+function MatchReport({
+  log,
+  homeGoals,
+  awayGoals,
+  awayTeamName,
+}: {
+  log: MatchEvent[]
+  homeGoals: number
+  awayGoals: number
+  awayTeamName: string
+}) {
+  const goals = log.filter((e) => e.type === 'goal')
+  const cards = log.filter((e) => e.type === 'yellow')
+  const subs = log.filter((e) => e.type === 'sub')
+
+  return (
+    <div className="match-report">
+      <h3>매치 리포트</h3>
+      <div className="report-score">
+        우리 팀 <strong>{homeGoals}</strong> : <strong>{awayGoals}</strong> {awayTeamName}
+      </div>
+
+      <div className="report-section">
+        <span className="report-label">⚽ 득점</span>
+        <div className="report-items">
+          {goals.length === 0 ? (
+            <span className="report-empty">득점 없음</span>
+          ) : (
+            goals.map((e, i) => (
+              <span key={i} className={`report-chip ${e.team}`}>
+                {e.minute}' {e.text.replace('⚽ ', '')}
+              </span>
+            ))
+          )}
+        </div>
+      </div>
+
+      <div className="report-section">
+        <span className="report-label">🟨 경고</span>
+        <div className="report-items">
+          {cards.length === 0 ? (
+            <span className="report-empty">없음</span>
+          ) : (
+            cards.map((e, i) => (
+              <span key={i} className={`report-chip ${e.team}`}>
+                {e.minute}' {e.text}
+              </span>
+            ))
+          )}
+        </div>
+      </div>
+
+      <div className="report-section">
+        <span className="report-label">🔄 교체</span>
+        <div className="report-items">
+          {subs.length === 0 ? (
+            <span className="report-empty">없음</span>
+          ) : (
+            subs.map((e, i) => (
+              <span key={i} className="report-chip home">
+                {e.minute}' {e.text.replace('🔄 교체: ', '')}
+              </span>
+            ))
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export default function MatchSimulator({
   homeLineup,
   bench,
@@ -211,9 +281,12 @@ export default function MatchSimulator({
       )}
 
       {phase === 'finished' && (
-        <p className="match-final">
-          경기 종료! {homeGoals > awayGoals ? '승리했습니다 🎉' : homeGoals < awayGoals ? '패배했습니다' : '무승부입니다'}
-        </p>
+        <>
+          <p className="match-final">
+            경기 종료! {homeGoals > awayGoals ? '승리했습니다 🎉' : homeGoals < awayGoals ? '패배했습니다' : '무승부입니다'}
+          </p>
+          <MatchReport log={log} homeGoals={homeGoals} awayGoals={awayGoals} awayTeamName={awayTeamName} />
+        </>
       )}
 
       {overlayOpen && (

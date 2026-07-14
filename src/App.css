@@ -28,6 +28,13 @@
   background: var(--accent-strong);
 }
 
+.hero-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.25));
+}
+
 .hero-eyebrow {
   display: inline-block;
   font-family: var(--sans);
@@ -300,13 +307,47 @@
 
 .trivia-card {
   margin-top: 1rem;
-  padding: 0.9rem 1rem;
   border: 1px solid var(--border);
   border-radius: 0.85rem;
   background: var(--accent-bg);
+  overflow: hidden;
+}
+
+.trivia-photo-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  background: var(--surface-2);
+}
+
+.trivia-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.trivia-photo-caption {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.5rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.65);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.trivia-body {
+  padding: 0.9rem 1rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+}
+
+.pill-flag {
+  font-size: 1rem;
 }
 
 .trivia-row {
@@ -414,6 +455,65 @@
 .manager-hint {
   font-size: 0.78rem;
   color: var(--text);
+}
+
+.interview-style-card {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  background: var(--surface);
+}
+
+.interview-style-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.interview-style-icon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.6rem;
+  background: var(--accent-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+}
+
+.interview-style-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--text-h);
+}
+
+.interview-style-name {
+  color: var(--accent);
+}
+
+.interview-style-desc {
+  margin: 0.15rem 0 0;
+  font-size: 0.76rem;
+  color: var(--text);
+}
+
+.interview-tone-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+
+.tone-chip {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: var(--accent);
 }
 
 /* ---------- manager meter ---------- */

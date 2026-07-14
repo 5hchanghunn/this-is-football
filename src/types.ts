@@ -16,9 +16,12 @@ export interface Player {
 }
 
 export interface TeamTrivia {
+  flag: string;
   food: string[];
   attractions: string[];
   tmi: string;
+  photo: string;
+  photoCaption: string;
 }
 
 export interface Team {
