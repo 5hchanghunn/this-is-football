@@ -119,7 +119,14 @@
   font-family: var(--mono);
   font-weight: 700;
   font-size: 0.75rem;
-  color: var(--gold);
+  color: #ffffff;
+}
+
+.player-token .token-badge {
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .player-token .token-name {
@@ -133,13 +140,28 @@
   width: auto;
   height: auto;
   flex-direction: row;
-  gap: 0.35rem;
+  gap: 0.4rem;
   border-radius: 999px;
-  padding: 0.4rem 0.7rem;
+  padding: 0.4rem 0.7rem 0.4rem 0.5rem;
+  background: var(--surface);
+  color: var(--text-h);
+  border: 2px solid var(--border);
+  box-shadow: none;
+}
+
+.player-token.compact .token-number {
+  color: var(--accent);
 }
 
 .player-token.compact .token-name {
   max-width: none;
+}
+
+.player-token.compact .token-badge {
+  color: var(--text);
+  background: var(--surface-2);
+  border-radius: 999px;
+  padding: 0.1rem 0.4rem;
 }
 
 .bench-pool {

@@ -19,6 +19,17 @@ const MANAGER_ICONS: Record<string, string> = {
 
 const STEP_LABELS = ['대표팀', '감독 유형', '전술 보드', '경기']
 
+function Logo({ size = 28 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <rect width="64" height="64" rx="16" fill="#3182f6" />
+      <circle cx="32" cy="34" r="13" stroke="#ffffff" strokeWidth="3" />
+      <line x1="8" y1="34" x2="56" y2="34" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="40" cy="27" r="4" fill="#ffffff" />
+    </svg>
+  )
+}
+
 function SectionHeading({ eyebrow, title }: { eyebrow: string; title: string }) {
   return (
     <div className="section-heading">
@@ -40,11 +51,12 @@ function StatBar({ label, value }: { label: string; value: number }) {
   )
 }
 
-function PlayerCard({ player }: { player: Player }) {
+function PlayerCard({ player, badge }: { player: Player; badge: '선발' | '후보' }) {
   return (
     <div className="player-card">
       <div className="player-card-header">
         <span className="player-position">{player.position}</span>
+        <span className={`player-badge ${badge === '선발' ? 'starter' : 'bench'}`}>{badge}</span>
         <span className="player-number">#{player.number}</span>
       </div>
       <div className="player-name">{player.name}</div>
@@ -100,7 +112,6 @@ function App() {
     setSelectedFormation(team.formation)
   }, [selectedTeamId])
 
-  const allSquadPlayers = [...lineup.filter((p): p is Player => p !== null), ...bench]
   const filledLineup = lineup.filter((p): p is Player => p !== null)
 
   const opponentIndex = (data.teams.findIndex((t) => t.id === selectedTeamId) + 1) % data.teams.length
@@ -149,57 +160,62 @@ function App() {
 
   return (
     <div className="app">
-      <header className="hero">
-        <p className="hero-eyebrow">🏆 2026 FIFA 월드컵 · 데이커 해커톤</p>
-        <h1>
-          내가 <span className="highlight">축구 감독</span>이라면
-        </h1>
-        <p className="hero-sub">
-          월드컵 데이터로 전술을 짜고, 경기를 지휘하고, 기자회견까지 — 감독의 90분을 직접 플레이하세요.
-        </p>
-        <div className="hero-stats">
-          <div className="hero-stat">
-            <strong>{data.teams.length}</strong>
-            <span>참가국</span>
-          </div>
-          <div className="hero-stat">
-            <strong>{data.managers.length}</strong>
-            <span>감독 유형</span>
-          </div>
-          <div className="hero-stat">
-            <strong>{AVAILABLE_FORMATIONS.length}</strong>
-            <span>포메이션</span>
-          </div>
-          <div className="hero-stat">
-            <strong>3</strong>
-            <span>교체 기회</span>
-          </div>
-        </div>
-        {!started && (
-          <button type="button" className="hero-cta" onClick={beginGame}>
-            시작하기
-          </button>
-        )}
-      </header>
+      {!started ? (
+        <>
+          <header className="hero">
+            <p className="hero-eyebrow">🏆 2026 FIFA 월드컵 · 데이커 해커톤</p>
+            <h1 className="game-title">
+              THIS IS <span className="highlight">FOOTBALL</span>
+            </h1>
+            <p className="hero-tagline">나만의 전술로 승부하는 축구 감독 시뮬레이터</p>
+            <p className="hero-sub">
+              월드컵 데이터로 전술을 짜고, 경기를 지휘하고, 기자회견까지 — 감독의 90분을 직접 플레이하세요.
+            </p>
+            <div className="hero-stats">
+              <div className="hero-stat">
+                <strong>{data.teams.length}</strong>
+                <span>참가국</span>
+              </div>
+              <div className="hero-stat">
+                <strong>{data.managers.length}</strong>
+                <span>감독 유형</span>
+              </div>
+              <div className="hero-stat">
+                <strong>{AVAILABLE_FORMATIONS.length}</strong>
+                <span>포메이션</span>
+              </div>
+              <div className="hero-stat">
+                <strong>3</strong>
+                <span>교체 기회</span>
+              </div>
+            </div>
+          </header>
 
-      {!started && (
-        <section className="rules-card">
-          <SectionHeading eyebrow="HOW TO PLAY" title="게임 진행 방식" />
-          <ol className="rules-list">
-            {RULES.map((rule, i) => (
-              <li key={rule.title} className="rule-item">
-                <span className="rule-number">{i + 1}</span>
-                <div>
-                  <div className="rule-title">{rule.title}</div>
-                  <p className="rule-desc">{rule.desc}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-          <button type="button" className="pill active rules-start" onClick={beginGame}>
-            시작하기
+          <section className="rules-card">
+            <SectionHeading eyebrow="HOW TO PLAY" title="게임 진행 방식" />
+            <ol className="rules-list">
+              {RULES.map((rule, i) => (
+                <li key={rule.title} className="rule-item">
+                  <span className="rule-number">{i + 1}</span>
+                  <div>
+                    <div className="rule-title">{rule.title}</div>
+                    <p className="rule-desc">{rule.desc}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <button type="button" className="pill active rules-start" onClick={beginGame}>
+              시작하기
+            </button>
+          </section>
+        </>
+      ) : (
+        <header className="app-topbar">
+          <button type="button" className="topbar-logo" onClick={() => setStarted(false)}>
+            <Logo size={26} />
+            <span>THIS IS FOOTBALL</span>
           </button>
-        </section>
+        </header>
       )}
 
       {started && (
@@ -345,10 +361,17 @@ function App() {
                 </div>
 
                 <div className="squad-stats">
-                  <h2 className="sub-heading">선수 스탯</h2>
+                  <h2 className="sub-heading">선발 라인업 ({filledLineup.length})</h2>
                   <div className="player-grid">
-                    {allSquadPlayers.map((p) => (
-                      <PlayerCard key={p.id} player={p} />
+                    {filledLineup.map((p) => (
+                      <PlayerCard key={p.id} player={p} badge="선발" />
+                    ))}
+                  </div>
+
+                  <h2 className="sub-heading">후보 ({bench.length})</h2>
+                  <div className="player-grid">
+                    {bench.map((p) => (
+                      <PlayerCard key={p.id} player={p} badge="후보" />
                     ))}
                   </div>
                 </div>
