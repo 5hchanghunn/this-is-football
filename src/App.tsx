@@ -255,6 +255,22 @@ function App() {
                   </button>
                 ))}
               </div>
+
+              <div className="trivia-card">
+                <div className="trivia-row">
+                  <span className="trivia-label">🍽️ 대표 음식</span>
+                  <span className="trivia-value">{team.trivia.food.join(' · ')}</span>
+                </div>
+                <div className="trivia-row">
+                  <span className="trivia-label">📍 가볼 만한 곳</span>
+                  <span className="trivia-value">{team.trivia.attractions.join(' · ')}</span>
+                </div>
+                <div className="trivia-row">
+                  <span className="trivia-label">💡 TMI</span>
+                  <span className="trivia-value">{team.trivia.tmi}</span>
+                </div>
+              </div>
+
               <div className="step-footer">
                 <span />
                 <button type="button" className="pill active" onClick={() => setStep(2)}>

@@ -275,6 +275,35 @@
 
 /* ---------- pills ---------- */
 
+.trivia-card {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  background: var(--accent-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trivia-row {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.trivia-label {
+  flex: none;
+  font-weight: 700;
+  color: var(--text-h);
+  white-space: nowrap;
+}
+
+.trivia-value {
+  color: var(--text);
+}
+
 .pill-row {
   display: flex;
   flex-wrap: wrap;

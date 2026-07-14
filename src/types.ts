@@ -15,11 +15,18 @@ export interface Player {
   condition: number;
 }
 
+export interface TeamTrivia {
+  food: string[];
+  attractions: string[];
+  tmi: string;
+}
+
 export interface Team {
   id: string;
   name: string;
   formation: string;
   players: Player[];
+  trivia: TeamTrivia;
 }
 
 export interface ManagerEffects {
