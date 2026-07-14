@@ -37,8 +37,10 @@ function pickAttacker(lineup: Player[]): Player {
 
 const CHANCE_TEXTS = ['좋은 기회를 만들었지만 빗나갔습니다', '슈팅이 골키퍼 선방에 막혔습니다', '크로스가 걷혔습니다']
 
-export function simulateMatch(homeLineup: Player[], awayLineup: Player[]): MatchResult {
+export function simulateMatch(homeLineup: Player[], awayLineup: Player[], homeModifier = 0): MatchResult {
   const home = computeRating(homeLineup)
+  home.attack += homeModifier
+  home.defense += homeModifier
   const away = computeRating(awayLineup)
 
   const events: MatchEvent[] = []

@@ -4,6 +4,7 @@ import type { GameData, MatchOutcome, Player } from './types'
 import PitchBoard from './PitchBoard'
 import MatchSimulator from './MatchSimulator'
 import PressConference from './PressConference'
+import { AVAILABLE_FORMATIONS } from './formations'
 import './App.css'
 
 const data = gameData as GameData
@@ -43,6 +44,7 @@ function App() {
   const [selectedManagerId, setSelectedManagerId] = useState(data.managers[0].id)
   const [lineup, setLineup] = useState<(Player | null)[]>([])
   const [bench, setBench] = useState<Player[]>([])
+  const [selectedFormation, setSelectedFormation] = useState(data.teams[0].formation)
 
   const [managerStats, setManagerStats] = useState({ fanSupport: 50, mediaRelation: 50, squadMorale: 50 })
   const [matchOutcome, setMatchOutcome] = useState<MatchOutcome | null>(null)
@@ -55,6 +57,7 @@ function App() {
   useEffect(() => {
     setLineup(team.players.slice(0, 11))
     setBench(team.players.slice(11))
+    setSelectedFormation(team.formation)
   }, [selectedTeamId])
 
   const allSquadPlayers = [...lineup.filter((p): p is Player => p !== null), ...bench]
@@ -62,6 +65,14 @@ function App() {
 
   const opponentIndex = (data.teams.findIndex((t) => t.id === selectedTeamId) + 1) % data.teams.length
   const opponent = data.teams[opponentIndex]
+
+  const isPreferredFormation = selectedFormation === team.formation
+  const homeModifier =
+    manager.id === 'stubborn'
+      ? isPreferredFormation
+        ? manager.effects.preferredFormationBonus ?? 0
+        : -(manager.effects.otherFormationPenalty ?? 0)
+      : 0
 
   function handleMatchEnd(outcome: MatchOutcome) {
     setMatchOutcome(outcome)
@@ -148,11 +159,24 @@ function App() {
       </section>
 
       <section className="squad">
-        <h2>{team.name} 전술 보드 ({team.formation})</h2>
+        <h2>{team.name} 전술 보드</h2>
+        <div className="pill-row">
+          {AVAILABLE_FORMATIONS.map((f) => (
+            <button
+              key={f}
+              type="button"
+              className={`pill ${f === selectedFormation ? 'active' : ''}`}
+              onClick={() => setSelectedFormation(f)}
+            >
+              {f}
+              {f === team.formation ? ' (선호)' : ''}
+            </button>
+          ))}
+        </div>
         <p className="squad-hint">선수를 드래그해서 포지션을 바꾸거나 벤치와 교체하세요.</p>
         {lineup.length > 0 && (
           <PitchBoard
-            formation={team.formation}
+            formation={selectedFormation}
             lineup={lineup}
             bench={bench}
             onChange={(nextLineup, nextBench) => {
@@ -181,8 +205,16 @@ function App() {
               homeLineup={filledLineup}
               awayTeamName={opponent.name}
               awayLineup={opponent.players.slice(0, 11)}
+              homeModifier={homeModifier}
               onMatchEnd={handleMatchEnd}
             />
+            {manager.id === 'stubborn' && (
+              <p className="squad-hint">
+                {isPreferredFormation
+                  ? `선호 포메이션(${team.formation}) 사용 중 — 능력치 보너스 적용`
+                  : `선호 포메이션(${team.formation})이 아님 — 능력치 페널티 적용`}
+              </p>
+            )}
             {matchOutcome && (
               <>
                 <PressConference
