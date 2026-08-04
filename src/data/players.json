@@ -47,11 +47,11 @@
           "position": "GK",
           "number": 18,
           "stats": {
-            "pace": 43,
+            "pace": 41,
             "shooting": 10,
-            "passing": 48,
-            "stamina": 62,
-            "defense": 82
+            "passing": 45,
+            "stamina": 59,
+            "defense": 78
           },
           "condition": 83
         },
@@ -61,11 +61,11 @@
           "position": "LB",
           "number": 28,
           "stats": {
-            "pace": 72,
-            "shooting": 43,
-            "passing": 61,
-            "stamina": 75,
-            "defense": 67
+            "pace": 68,
+            "shooting": 41,
+            "passing": 58,
+            "stamina": 71,
+            "defense": 64
           },
           "condition": 87
         },
@@ -75,11 +75,11 @@
           "position": "CB",
           "number": 76,
           "stats": {
-            "pace": 55,
-            "shooting": 26,
-            "passing": 63,
-            "stamina": 72,
-            "defense": 87
+            "pace": 52,
+            "shooting": 25,
+            "passing": 59,
+            "stamina": 68,
+            "defense": 83
           },
           "condition": 88
         },
@@ -89,11 +89,11 @@
           "position": "CB",
           "number": 20,
           "stats": {
-            "pace": 55,
-            "shooting": 25,
-            "passing": 63,
-            "stamina": 75,
-            "defense": 84
+            "pace": 52,
+            "shooting": 24,
+            "passing": 59,
+            "stamina": 71,
+            "defense": 80
           },
           "condition": 86
         },
@@ -103,11 +103,11 @@
           "position": "RB",
           "number": 46,
           "stats": {
-            "pace": 80,
-            "shooting": 33,
-            "passing": 62,
-            "stamina": 81,
-            "defense": 68
+            "pace": 76,
+            "shooting": 31,
+            "passing": 59,
+            "stamina": 77,
+            "defense": 65
           },
           "condition": 91
         },
@@ -117,11 +117,11 @@
           "position": "CDM",
           "number": 49,
           "stats": {
-            "pace": 68,
-            "shooting": 46,
-            "passing": 84,
-            "stamina": 86,
-            "defense": 73
+            "pace": 65,
+            "shooting": 43,
+            "passing": 80,
+            "stamina": 82,
+            "defense": 69
           },
           "condition": 82
         },
@@ -131,11 +131,11 @@
           "position": "CM",
           "number": 6,
           "stats": {
-            "pace": 74,
-            "shooting": 66,
-            "passing": 81,
-            "stamina": 86,
-            "defense": 57
+            "pace": 70,
+            "shooting": 63,
+            "passing": 77,
+            "stamina": 82,
+            "defense": 54
           },
           "condition": 87
         },
@@ -145,11 +145,11 @@
           "position": "CM",
           "number": 49,
           "stats": {
-            "pace": 74,
-            "shooting": 57,
-            "passing": 82,
-            "stamina": 88,
-            "defense": 58
+            "pace": 70,
+            "shooting": 54,
+            "passing": 78,
+            "stamina": 83,
+            "defense": 55
           },
           "condition": 88
         },
@@ -159,11 +159,11 @@
           "position": "LW",
           "number": 27,
           "stats": {
-            "pace": 89,
-            "shooting": 81,
-            "passing": 70,
-            "stamina": 75,
-            "defense": 36
+            "pace": 84,
+            "shooting": 77,
+            "passing": 67,
+            "stamina": 71,
+            "defense": 35
           },
           "condition": 88
         },
@@ -173,11 +173,11 @@
           "position": "ST",
           "number": 69,
           "stats": {
-            "pace": 89,
-            "shooting": 94,
-            "passing": 57,
-            "stamina": 77,
-            "defense": 20
+            "pace": 84,
+            "shooting": 90,
+            "passing": 54,
+            "stamina": 73,
+            "defense": 19
           },
           "condition": 87
         },
@@ -187,11 +187,11 @@
           "position": "RW",
           "number": 88,
           "stats": {
-            "pace": 84,
-            "shooting": 84,
-            "passing": 77,
-            "stamina": 74,
-            "defense": 32
+            "pace": 80,
+            "shooting": 80,
+            "passing": 73,
+            "stamina": 70,
+            "defense": 30
           },
           "condition": 90
         },
@@ -201,11 +201,11 @@
           "position": "RW",
           "number": 41,
           "stats": {
-            "pace": 95,
-            "shooting": 71,
-            "passing": 72,
-            "stamina": 83,
-            "defense": 26
+            "pace": 91,
+            "shooting": 67,
+            "passing": 68,
+            "stamina": 79,
+            "defense": 25
           },
           "condition": 92
         },
@@ -215,11 +215,11 @@
           "position": "CM",
           "number": 28,
           "stats": {
-            "pace": 73,
-            "shooting": 57,
-            "passing": 81,
-            "stamina": 84,
-            "defense": 65
+            "pace": 69,
+            "shooting": 54,
+            "passing": 77,
+            "stamina": 80,
+            "defense": 62
           },
           "condition": 100
         },
@@ -229,11 +229,11 @@
           "position": "ST",
           "number": 18,
           "stats": {
-            "pace": 85,
-            "shooting": 86,
-            "passing": 69,
-            "stamina": 70,
-            "defense": 23
+            "pace": 81,
+            "shooting": 82,
+            "passing": 66,
+            "stamina": 67,
+            "defense": 22
           },
           "condition": 87
         },
@@ -243,11 +243,11 @@
           "position": "LW",
           "number": 47,
           "stats": {
-            "pace": 93,
-            "shooting": 78,
-            "passing": 78,
-            "stamina": 84,
-            "defense": 37
+            "pace": 89,
+            "shooting": 74,
+            "passing": 74,
+            "stamina": 80,
+            "defense": 36
           },
           "condition": 87
         },
@@ -257,13 +257,153 @@
           "position": "GK",
           "number": 15,
           "stats": {
-            "pace": 44,
-            "shooting": 18,
-            "passing": 55,
-            "stamina": 57,
-            "defense": 76
+            "pace": 42,
+            "shooting": 17,
+            "passing": 52,
+            "stamina": 54,
+            "defense": 72
           },
           "condition": 84
+        },
+        {
+          "id": "kor-17",
+          "name": "이창근",
+          "position": "GK",
+          "number": 49,
+          "stats": {
+            "pace": 43,
+            "shooting": 19,
+            "passing": 51,
+            "stamina": 54,
+            "defense": 83
+          },
+          "condition": 99
+        },
+        {
+          "id": "kor-18",
+          "name": "김주성",
+          "position": "CB",
+          "number": 69,
+          "stats": {
+            "pace": 66,
+            "shooting": 27,
+            "passing": 48,
+            "stamina": 65,
+            "defense": 85
+          },
+          "condition": 88
+        },
+        {
+          "id": "kor-19",
+          "name": "박진섭",
+          "position": "CB",
+          "number": 59,
+          "stats": {
+            "pace": 62,
+            "shooting": 22,
+            "passing": 56,
+            "stamina": 74,
+            "defense": 78
+          },
+          "condition": 80
+        },
+        {
+          "id": "kor-20",
+          "name": "이기제",
+          "position": "LB",
+          "number": 82,
+          "stats": {
+            "pace": 74,
+            "shooting": 33,
+            "passing": 59,
+            "stamina": 83,
+            "defense": 70
+          },
+          "condition": 96
+        },
+        {
+          "id": "kor-21",
+          "name": "김태환",
+          "position": "RB",
+          "number": 70,
+          "stats": {
+            "pace": 72,
+            "shooting": 32,
+            "passing": 67,
+            "stamina": 83,
+            "defense": 67
+          },
+          "condition": 96
+        },
+        {
+          "id": "kor-22",
+          "name": "정승현",
+          "position": "CB",
+          "number": 47,
+          "stats": {
+            "pace": 52,
+            "shooting": 28,
+            "passing": 62,
+            "stamina": 62,
+            "defense": 77
+          },
+          "condition": 89
+        },
+        {
+          "id": "kor-23",
+          "name": "이순민",
+          "position": "CDM",
+          "number": 11,
+          "stats": {
+            "pace": 64,
+            "shooting": 43,
+            "passing": 73,
+            "stamina": 83,
+            "defense": 68
+          },
+          "condition": 95
+        },
+        {
+          "id": "kor-24",
+          "name": "원두재",
+          "position": "CDM",
+          "number": 71,
+          "stats": {
+            "pace": 59,
+            "shooting": 46,
+            "passing": 70,
+            "stamina": 83,
+            "defense": 81
+          },
+          "condition": 85
+        },
+        {
+          "id": "kor-25",
+          "name": "홍현석",
+          "position": "CM",
+          "number": 92,
+          "stats": {
+            "pace": 69,
+            "shooting": 65,
+            "passing": 77,
+            "stamina": 79,
+            "defense": 58
+          },
+          "condition": 89
+        },
+        {
+          "id": "kor-26",
+          "name": "주민규",
+          "position": "ST",
+          "number": 16,
+          "stats": {
+            "pace": 80,
+            "shooting": 85,
+            "passing": 63,
+            "stamina": 71,
+            "defense": 28
+          },
+          "condition": 87
         }
       ]
     },
@@ -302,7 +442,7 @@
             "caption": "도쿄타워"
           },
           {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Arashiyama_013.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Arashiyama_Bamboo_Grove.jpg/960px-Arashiyama_Bamboo_Grove.jpg",
             "caption": "아라시야마 대나무숲 (교토)"
           }
         ]
@@ -312,181 +452,181 @@
           "id": "jpn-01",
           "name": "곤다 슈이치",
           "position": "GK",
-          "number": 49,
+          "number": 76,
           "stats": {
             "pace": 45,
-            "shooting": 20,
-            "passing": 53,
-            "stamina": 57,
-            "defense": 87
+            "shooting": 10,
+            "passing": 48,
+            "stamina": 52,
+            "defense": 78
           },
-          "condition": 99
+          "condition": 87
         },
         {
           "id": "jpn-02",
           "name": "나가토모 유토",
           "position": "LB",
-          "number": 88,
+          "number": 5,
           "stats": {
-            "pace": 84,
-            "shooting": 38,
-            "passing": 60,
-            "stamina": 85,
-            "defense": 68
+            "pace": 66,
+            "shooting": 30,
+            "passing": 58,
+            "stamina": 74,
+            "defense": 64
           },
-          "condition": 97
+          "condition": 90
         },
         {
           "id": "jpn-03",
           "name": "이타쿠라 코",
           "position": "CB",
-          "number": 21,
+          "number": 70,
           "stats": {
-            "pace": 63,
-            "shooting": 30,
-            "passing": 53,
-            "stamina": 74,
-            "defense": 86
+            "pace": 54,
+            "shooting": 26,
+            "passing": 55,
+            "stamina": 76,
+            "defense": 79
           },
-          "condition": 94
+          "condition": 84
         },
         {
           "id": "jpn-04",
           "name": "도미야스 타케히로",
           "position": "CB",
-          "number": 39,
+          "number": 13,
           "stats": {
-            "pace": 55,
-            "shooting": 28,
-            "passing": 55,
-            "stamina": 68,
-            "defense": 90
+            "pace": 66,
+            "shooting": 26,
+            "passing": 62,
+            "stamina": 74,
+            "defense": 79
           },
-          "condition": 100
+          "condition": 83
         },
         {
           "id": "jpn-05",
           "name": "사카이 히로키",
           "position": "RB",
-          "number": 70,
+          "number": 94,
           "stats": {
-            "pace": 76,
-            "shooting": 34,
-            "passing": 71,
-            "stamina": 87,
-            "defense": 70
+            "pace": 79,
+            "shooting": 39,
+            "passing": 69,
+            "stamina": 77,
+            "defense": 75
           },
-          "condition": 96
+          "condition": 81
         },
         {
           "id": "jpn-06",
           "name": "엔도 와타루",
           "position": "CDM",
-          "number": 47,
+          "number": 14,
           "stats": {
             "pace": 60,
-            "shooting": 55,
-            "passing": 85,
-            "stamina": 78,
-            "defense": 73
+            "shooting": 44,
+            "passing": 78,
+            "stamina": 85,
+            "defense": 76
           },
-          "condition": 89
+          "condition": 87
         },
         {
           "id": "jpn-07",
           "name": "모리타 카오",
           "position": "CDM",
-          "number": 11,
+          "number": 24,
           "stats": {
-            "pace": 67,
-            "shooting": 46,
-            "passing": 77,
-            "stamina": 87,
-            "defense": 72
+            "pace": 63,
+            "shooting": 48,
+            "passing": 80,
+            "stamina": 76,
+            "defense": 79
           },
-          "condition": 95
+          "condition": 88
         },
         {
           "id": "jpn-08",
           "name": "구보 다케후사",
           "position": "CAM",
-          "number": 71,
+          "number": 57,
           "stats": {
-            "pace": 72,
-            "shooting": 69,
-            "passing": 80,
+            "pace": 80,
+            "shooting": 68,
+            "passing": 86,
             "stamina": 78,
-            "defense": 50
+            "defense": 35
           },
-          "condition": 85
+          "condition": 97
         },
         {
           "id": "jpn-09",
           "name": "미토마 카오루",
           "position": "LW",
-          "number": 92,
+          "number": 22,
           "stats": {
-            "pace": 86,
-            "shooting": 83,
-            "passing": 71,
-            "stamina": 84,
-            "defense": 31
+            "pace": 79,
+            "shooting": 67,
+            "passing": 62,
+            "stamina": 67,
+            "defense": 30
           },
-          "condition": 89
+          "condition": 93
         },
         {
           "id": "jpn-10",
           "name": "도안 리츠",
           "position": "RW",
-          "number": 16,
+          "number": 8,
           "stats": {
-            "pace": 88,
+            "pace": 85,
             "shooting": 81,
-            "passing": 79,
-            "stamina": 84,
-            "defense": 39
+            "passing": 67,
+            "stamina": 79,
+            "defense": 35
           },
-          "condition": 87
+          "condition": 85
         },
         {
           "id": "jpn-11",
           "name": "우에다 아야세",
           "position": "ST",
-          "number": 76,
+          "number": 37,
           "stats": {
-            "pace": 81,
-            "shooting": 81,
-            "passing": 65,
+            "pace": 80,
+            "shooting": 76,
+            "passing": 64,
             "stamina": 68,
-            "defense": 22
+            "defense": 28
           },
-          "condition": 87
+          "condition": 93
         },
         {
           "id": "jpn-12",
           "name": "가마다 다이치",
           "position": "CAM",
-          "number": 30,
+          "number": 8,
           "stats": {
-            "pace": 70,
-            "shooting": 67,
-            "passing": 89,
-            "stamina": 78,
-            "defense": 36
+            "pace": 81,
+            "shooting": 66,
+            "passing": 77,
+            "stamina": 68,
+            "defense": 39
           },
-          "condition": 82
+          "condition": 98
         },
         {
           "id": "jpn-13",
           "name": "미나미노 타쿠미",
           "position": "LW",
-          "number": 36,
+          "number": 75,
           "stats": {
-            "pace": 82,
-            "shooting": 80,
-            "passing": 67,
-            "stamina": 78,
-            "defense": 32
+            "pace": 88,
+            "shooting": 67,
+            "passing": 71,
+            "stamina": 66,
+            "defense": 25
           },
           "condition": 95
         },
@@ -494,43 +634,183 @@
           "id": "jpn-14",
           "name": "아사노 타쿠마",
           "position": "ST",
-          "number": 32,
+          "number": 24,
           "stats": {
-            "pace": 81,
-            "shooting": 88,
-            "passing": 59,
-            "stamina": 79,
-            "defense": 30
+            "pace": 82,
+            "shooting": 89,
+            "passing": 57,
+            "stamina": 65,
+            "defense": 16
           },
-          "condition": 95
+          "condition": 82
         },
         {
           "id": "jpn-15",
           "name": "이토 준야",
           "position": "RW",
-          "number": 85,
+          "number": 73,
           "stats": {
-            "pace": 94,
-            "shooting": 83,
-            "passing": 71,
-            "stamina": 71,
-            "defense": 28
+            "pace": 86,
+            "shooting": 68,
+            "passing": 68,
+            "stamina": 72,
+            "defense": 27
           },
-          "condition": 93
+          "condition": 87
         },
         {
           "id": "jpn-16",
           "name": "하라구치 겐키",
           "position": "CM",
-          "number": 87,
+          "number": 34,
           "stats": {
-            "pace": 76,
-            "shooting": 68,
-            "passing": 88,
-            "stamina": 82,
-            "defense": 56
+            "pace": 63,
+            "shooting": 54,
+            "passing": 84,
+            "stamina": 81,
+            "defense": 62
+          },
+          "condition": 86
+        },
+        {
+          "id": "jpn-17",
+          "name": "스즈키 자이온",
+          "position": "GK",
+          "number": 86,
+          "stats": {
+            "pace": 48,
+            "shooting": 12,
+            "passing": 46,
+            "stamina": 64,
+            "defense": 75
           },
           "condition": 100
+        },
+        {
+          "id": "jpn-18",
+          "name": "오사코 유야",
+          "position": "ST",
+          "number": 2,
+          "stats": {
+            "pace": 78,
+            "shooting": 83,
+            "passing": 62,
+            "stamina": 78,
+            "defense": 16
+          },
+          "condition": 94
+        },
+        {
+          "id": "jpn-19",
+          "name": "요시다 마야",
+          "position": "CB",
+          "number": 45,
+          "stats": {
+            "pace": 55,
+            "shooting": 21,
+            "passing": 53,
+            "stamina": 69,
+            "defense": 78
+          },
+          "condition": 82
+        },
+        {
+          "id": "jpn-20",
+          "name": "사노 카이시",
+          "position": "CDM",
+          "number": 70,
+          "stats": {
+            "pace": 64,
+            "shooting": 53,
+            "passing": 75,
+            "stamina": 76,
+            "defense": 80
+          },
+          "condition": 89
+        },
+        {
+          "id": "jpn-21",
+          "name": "나카야마 유타",
+          "position": "CB",
+          "number": 15,
+          "stats": {
+            "pace": 52,
+            "shooting": 28,
+            "passing": 50,
+            "stamina": 66,
+            "defense": 80
+          },
+          "condition": 83
+        },
+        {
+          "id": "jpn-22",
+          "name": "다니구치 쇼고",
+          "position": "RB",
+          "number": 92,
+          "stats": {
+            "pace": 70,
+            "shooting": 36,
+            "passing": 66,
+            "stamina": 80,
+            "defense": 67
+          },
+          "condition": 90
+        },
+        {
+          "id": "jpn-23",
+          "name": "세코 코키",
+          "position": "RW",
+          "number": 12,
+          "stats": {
+            "pace": 81,
+            "shooting": 74,
+            "passing": 76,
+            "stamina": 70,
+            "defense": 25
+          },
+          "condition": 100
+        },
+        {
+          "id": "jpn-24",
+          "name": "이토 히로키",
+          "position": "CB",
+          "number": 99,
+          "stats": {
+            "pace": 65,
+            "shooting": 27,
+            "passing": 48,
+            "stamina": 62,
+            "defense": 81
+          },
+          "condition": 84
+        },
+        {
+          "id": "jpn-25",
+          "name": "나카무라 케이토",
+          "position": "CM",
+          "number": 72,
+          "stats": {
+            "pace": 69,
+            "shooting": 57,
+            "passing": 85,
+            "stamina": 79,
+            "defense": 65
+          },
+          "condition": 80
+        },
+        {
+          "id": "jpn-26",
+          "name": "마치다 코키",
+          "position": "CB",
+          "number": 75,
+          "stats": {
+            "pace": 55,
+            "shooting": 21,
+            "passing": 51,
+            "stamina": 63,
+            "defense": 81
+          },
+          "condition": 97
         }
       ]
     },
@@ -579,223 +859,363 @@
           "id": "bra-01",
           "name": "알리송",
           "position": "GK",
-          "number": 32,
+          "number": 47,
           "stats": {
-            "pace": 43,
-            "shooting": 10,
-            "passing": 52,
-            "stamina": 65,
-            "defense": 78
+            "pace": 48,
+            "shooting": 17,
+            "passing": 48,
+            "stamina": 61,
+            "defense": 92
           },
-          "condition": 86
+          "condition": 81
         },
         {
           "id": "bra-02",
           "name": "알렉스 텔레스",
           "position": "LB",
-          "number": 36,
+          "number": 46,
           "stats": {
-            "pace": 76,
-            "shooting": 44,
-            "passing": 64,
-            "stamina": 81,
-            "defense": 70
+            "pace": 88,
+            "shooting": 39,
+            "passing": 73,
+            "stamina": 93,
+            "defense": 74
           },
-          "condition": 94
+          "condition": 97
         },
         {
           "id": "bra-03",
           "name": "마르키뉴스",
           "position": "CB",
-          "number": 84,
+          "number": 23,
           "stats": {
-            "pace": 62,
-            "shooting": 22,
-            "passing": 64,
-            "stamina": 68,
-            "defense": 80
+            "pace": 74,
+            "shooting": 26,
+            "passing": 62,
+            "stamina": 76,
+            "defense": 99
           },
-          "condition": 97
+          "condition": 93
         },
         {
           "id": "bra-04",
           "name": "가브리에우 마갈량이스",
           "position": "CB",
-          "number": 63,
+          "number": 86,
           "stats": {
-            "pace": 55,
-            "shooting": 22,
-            "passing": 57,
-            "stamina": 70,
-            "defense": 86
+            "pace": 60,
+            "shooting": 27,
+            "passing": 65,
+            "stamina": 85,
+            "defense": 99
           },
-          "condition": 95
+          "condition": 87
         },
         {
           "id": "bra-05",
           "name": "다닐루",
           "position": "RB",
-          "number": 1,
+          "number": 61,
           "stats": {
-            "pace": 76,
-            "shooting": 42,
-            "passing": 61,
-            "stamina": 77,
-            "defense": 77
+            "pace": 85,
+            "shooting": 38,
+            "passing": 69,
+            "stamina": 88,
+            "defense": 72
           },
-          "condition": 92
+          "condition": 87
         },
         {
           "id": "bra-06",
           "name": "카세미루",
           "position": "CDM",
-          "number": 20,
+          "number": 29,
           "stats": {
-            "pace": 68,
-            "shooting": 59,
-            "passing": 79,
-            "stamina": 84,
-            "defense": 85
+            "pace": 72,
+            "shooting": 64,
+            "passing": 88,
+            "stamina": 89,
+            "defense": 84
           },
-          "condition": 86
+          "condition": 80
         },
         {
           "id": "bra-07",
           "name": "브루누 기마랑이스",
           "position": "CM",
-          "number": 96,
+          "number": 99,
           "stats": {
-            "pace": 74,
-            "shooting": 61,
-            "passing": 76,
-            "stamina": 84,
-            "defense": 56
+            "pace": 77,
+            "shooting": 73,
+            "passing": 93,
+            "stamina": 86,
+            "defense": 62
           },
-          "condition": 90
+          "condition": 88
         },
         {
           "id": "bra-08",
           "name": "루카스 파케타",
           "position": "CM",
-          "number": 8,
+          "number": 34,
           "stats": {
-            "pace": 66,
-            "shooting": 56,
-            "passing": 90,
-            "stamina": 83,
-            "defense": 60
+            "pace": 83,
+            "shooting": 73,
+            "passing": 93,
+            "stamina": 82,
+            "defense": 63
           },
-          "condition": 96
+          "condition": 85
         },
         {
           "id": "bra-09",
           "name": "비니시우스 주니오르",
           "position": "LW",
-          "number": 87,
+          "number": 45,
           "stats": {
-            "pace": 83,
-            "shooting": 75,
-            "passing": 67,
-            "stamina": 79,
-            "defense": 27
+            "pace": 99,
+            "shooting": 85,
+            "passing": 72,
+            "stamina": 77,
+            "defense": 41
           },
-          "condition": 87
+          "condition": 90
         },
         {
           "id": "bra-10",
           "name": "엔드리크",
           "position": "ST",
-          "number": 80,
+          "number": 33,
           "stats": {
-            "pace": 84,
-            "shooting": 81,
-            "passing": 62,
-            "stamina": 77,
-            "defense": 16
+            "pace": 92,
+            "shooting": 97,
+            "passing": 63,
+            "stamina": 81,
+            "defense": 23
           },
-          "condition": 82
+          "condition": 81
         },
         {
           "id": "bra-11",
           "name": "호드리구",
           "position": "RW",
-          "number": 31,
+          "number": 47,
           "stats": {
-            "pace": 88,
-            "shooting": 80,
-            "passing": 73,
-            "stamina": 73,
-            "defense": 35
+            "pace": 99,
+            "shooting": 90,
+            "passing": 71,
+            "stamina": 85,
+            "defense": 34
           },
-          "condition": 88
+          "condition": 93
         },
         {
           "id": "bra-12",
           "name": "네이마르",
           "position": "CAM",
-          "number": 59,
+          "number": 93,
           "stats": {
-            "pace": 82,
-            "shooting": 69,
-            "passing": 88,
-            "stamina": 78,
-            "defense": 44
+            "pace": 78,
+            "shooting": 82,
+            "passing": 95,
+            "stamina": 80,
+            "defense": 41
           },
-          "condition": 90
+          "condition": 89
         },
         {
           "id": "bra-13",
           "name": "하파엘 레앙",
           "position": "LW",
-          "number": 10,
+          "number": 90,
           "stats": {
-            "pace": 94,
-            "shooting": 72,
-            "passing": 65,
-            "stamina": 77,
-            "defense": 28
+            "pace": 98,
+            "shooting": 86,
+            "passing": 85,
+            "stamina": 82,
+            "defense": 40
           },
-          "condition": 97
+          "condition": 89
         },
         {
           "id": "bra-14",
           "name": "안토니",
           "position": "RW",
-          "number": 9,
+          "number": 87,
           "stats": {
-            "pace": 85,
-            "shooting": 78,
-            "passing": 69,
-            "stamina": 84,
-            "defense": 36
+            "pace": 98,
+            "shooting": 81,
+            "passing": 77,
+            "stamina": 83,
+            "defense": 40
           },
-          "condition": 87
+          "condition": 85
         },
         {
           "id": "bra-15",
           "name": "가브리에우 제주스",
           "position": "ST",
-          "number": 79,
+          "number": 39,
           "stats": {
-            "pace": 83,
-            "shooting": 84,
-            "passing": 60,
-            "stamina": 75,
-            "defense": 24
+            "pace": 95,
+            "shooting": 97,
+            "passing": 70,
+            "stamina": 81,
+            "defense": 16
           },
-          "condition": 100
+          "condition": 89
         },
         {
           "id": "bra-16",
           "name": "에데르송",
           "position": "GK",
-          "number": 18,
+          "number": 57,
           "stats": {
-            "pace": 40,
+            "pace": 50,
+            "shooting": 17,
+            "passing": 63,
+            "stamina": 71,
+            "defense": 97
+          },
+          "condition": 94
+        },
+        {
+          "id": "bra-17",
+          "name": "웨베르톤",
+          "position": "GK",
+          "number": 37,
+          "stats": {
+            "pace": 50,
             "shooting": 20,
-            "passing": 57,
-            "stamina": 64,
-            "defense": 78
+            "passing": 60,
+            "stamina": 65,
+            "defense": 84
+          },
+          "condition": 96
+        },
+        {
+          "id": "bra-18",
+          "name": "에더 밀리탕",
+          "position": "CB",
+          "number": 26,
+          "stats": {
+            "pace": 71,
+            "shooting": 24,
+            "passing": 62,
+            "stamina": 81,
+            "defense": 90
+          },
+          "condition": 84
+        },
+        {
+          "id": "bra-19",
+          "name": "브레메르",
+          "position": "CB",
+          "number": 99,
+          "stats": {
+            "pace": 60,
+            "shooting": 23,
+            "passing": 62,
+            "stamina": 87,
+            "defense": 97
+          },
+          "condition": 82
+        },
+        {
+          "id": "bra-20",
+          "name": "기예르메 아라나",
+          "position": "LB",
+          "number": 64,
+          "stats": {
+            "pace": 92,
+            "shooting": 47,
+            "passing": 72,
+            "stamina": 94,
+            "defense": 84
+          },
+          "condition": 92
+        },
+        {
+          "id": "bra-21",
+          "name": "안드레",
+          "position": "CDM",
+          "number": 55,
+          "stats": {
+            "pace": 73,
+            "shooting": 53,
+            "passing": 76,
+            "stamina": 98,
+            "defense": 80
+          },
+          "condition": 87
+        },
+        {
+          "id": "bra-22",
+          "name": "조엘리뉴",
+          "position": "CM",
+          "number": 16,
+          "stats": {
+            "pace": 76,
+            "shooting": 75,
+            "passing": 83,
+            "stamina": 90,
+            "defense": 68
+          },
+          "condition": 94
+        },
+        {
+          "id": "bra-23",
+          "name": "가브리에우 마르치넬리",
+          "position": "LW",
+          "number": 79,
+          "stats": {
+            "pace": 92,
+            "shooting": 92,
+            "passing": 82,
+            "stamina": 89,
+            "defense": 43
+          },
+          "condition": 96
+        },
+        {
+          "id": "bra-24",
+          "name": "사비뉴",
+          "position": "RW",
+          "number": 58,
+          "stats": {
+            "pace": 96,
+            "shooting": 92,
+            "passing": 76,
+            "stamina": 88,
+            "defense": 44
+          },
+          "condition": 88
+        },
+        {
+          "id": "bra-25",
+          "name": "페드로",
+          "position": "ST",
+          "number": 81,
+          "stats": {
+            "pace": 98,
+            "shooting": 90,
+            "passing": 69,
+            "stamina": 87,
+            "defense": 33
+          },
+          "condition": 87
+        },
+        {
+          "id": "bra-26",
+          "name": "마테우스 쿠냐",
+          "position": "CAM",
+          "number": 31,
+          "stats": {
+            "pace": 85,
+            "shooting": 86,
+            "passing": 86,
+            "stamina": 86,
+            "defense": 48
           },
           "condition": 88
         }
@@ -846,225 +1266,5249 @@
           "id": "ger-01",
           "name": "마누엘 노이어",
           "position": "GK",
-          "number": 37,
+          "number": 20,
           "stats": {
-            "pace": 43,
-            "shooting": 11,
-            "passing": 57,
-            "stamina": 59,
-            "defense": 83
+            "pace": 51,
+            "shooting": 15,
+            "passing": 58,
+            "stamina": 58,
+            "defense": 81
           },
-          "condition": 99
+          "condition": 87
         },
         {
           "id": "ger-02",
           "name": "다비드 라움",
           "position": "LB",
-          "number": 65,
+          "number": 53,
           "stats": {
-            "pace": 76,
-            "shooting": 40,
-            "passing": 66,
-            "stamina": 85,
-            "defense": 73
+            "pace": 84,
+            "shooting": 35,
+            "passing": 67,
+            "stamina": 78,
+            "defense": 80
           },
-          "condition": 95
+          "condition": 90
         },
         {
           "id": "ger-03",
           "name": "요나탄 타",
           "position": "CB",
-          "number": 6,
+          "number": 50,
           "stats": {
-            "pace": 63,
-            "shooting": 21,
+            "pace": 70,
+            "shooting": 34,
             "passing": 52,
-            "stamina": 78,
-            "defense": 84
+            "stamina": 72,
+            "defense": 88
           },
-          "condition": 80
+          "condition": 98
         },
         {
           "id": "ger-04",
           "name": "니코 슐로터베크",
           "position": "CB",
-          "number": 57,
+          "number": 39,
           "stats": {
-            "pace": 65,
-            "shooting": 24,
-            "passing": 58,
-            "stamina": 70,
-            "defense": 91
+            "pace": 56,
+            "shooting": 33,
+            "passing": 66,
+            "stamina": 66,
+            "defense": 87
           },
-          "condition": 97
+          "condition": 92
         },
         {
           "id": "ger-05",
           "name": "요주아 키미히",
           "position": "RB",
-          "number": 70,
+          "number": 56,
           "stats": {
-            "pace": 83,
-            "shooting": 30,
-            "passing": 63,
-            "stamina": 76,
-            "defense": 69
+            "pace": 85,
+            "shooting": 38,
+            "passing": 76,
+            "stamina": 80,
+            "defense": 74
           },
-          "condition": 81
+          "condition": 95
         },
         {
           "id": "ger-06",
           "name": "로베르트 안드리히",
           "position": "CDM",
-          "number": 40,
+          "number": 93,
           "stats": {
-            "pace": 71,
-            "shooting": 49,
-            "passing": 83,
-            "stamina": 80,
-            "defense": 71
+            "pace": 61,
+            "shooting": 58,
+            "passing": 82,
+            "stamina": 90,
+            "defense": 84
           },
-          "condition": 91
+          "condition": 85
         },
         {
           "id": "ger-07",
           "name": "일카이 귄도안",
           "position": "CDM",
-          "number": 86,
+          "number": 11,
           "stats": {
-            "pace": 61,
-            "shooting": 56,
-            "passing": 76,
-            "stamina": 88,
-            "defense": 77
+            "pace": 75,
+            "shooting": 50,
+            "passing": 71,
+            "stamina": 86,
+            "defense": 71
           },
-          "condition": 83
+          "condition": 100
         },
         {
           "id": "ger-08",
           "name": "플로리안 비르츠",
           "position": "CAM",
-          "number": 31,
+          "number": 7,
           "stats": {
-            "pace": 81,
-            "shooting": 78,
-            "passing": 87,
-            "stamina": 79,
-            "defense": 39
+            "pace": 85,
+            "shooting": 70,
+            "passing": 93,
+            "stamina": 76,
+            "defense": 41
           },
-          "condition": 85
+          "condition": 88
         },
         {
           "id": "ger-09",
           "name": "레로이 사네",
           "position": "LW",
-          "number": 95,
+          "number": 44,
           "stats": {
-            "pace": 94,
-            "shooting": 75,
-            "passing": 78,
-            "stamina": 70,
-            "defense": 30
+            "pace": 90,
+            "shooting": 82,
+            "passing": 72,
+            "stamina": 79,
+            "defense": 36
           },
-          "condition": 90
+          "condition": 92
         },
         {
           "id": "ger-10",
           "name": "세르주 그나브리",
           "position": "RW",
-          "number": 90,
+          "number": 61,
           "stats": {
-            "pace": 94,
-            "shooting": 83,
-            "passing": 72,
-            "stamina": 74,
-            "defense": 30
+            "pace": 88,
+            "shooting": 85,
+            "passing": 74,
+            "stamina": 85,
+            "defense": 28
           },
-          "condition": 83
+          "condition": 80
         },
         {
           "id": "ger-11",
           "name": "카이 하버츠",
           "position": "ST",
-          "number": 29,
+          "number": 84,
           "stats": {
-            "pace": 84,
-            "shooting": 93,
-            "passing": 56,
-            "stamina": 81,
-            "defense": 30
+            "pace": 91,
+            "shooting": 90,
+            "passing": 57,
+            "stamina": 74,
+            "defense": 22
           },
-          "condition": 86
+          "condition": 82
         },
         {
           "id": "ger-12",
           "name": "자말 무시알라",
           "position": "CAM",
-          "number": 29,
+          "number": 80,
           "stats": {
-            "pace": 84,
-            "shooting": 76,
-            "passing": 82,
-            "stamina": 81,
-            "defense": 42
+            "pace": 72,
+            "shooting": 66,
+            "passing": 83,
+            "stamina": 72,
+            "defense": 36
           },
-          "condition": 80
+          "condition": 84
         },
         {
           "id": "ger-13",
           "name": "니클라스 퓔크루크",
           "position": "ST",
-          "number": 9,
+          "number": 73,
           "stats": {
-            "pace": 88,
-            "shooting": 83,
-            "passing": 67,
-            "stamina": 73,
-            "defense": 23
+            "pace": 83,
+            "shooting": 84,
+            "passing": 71,
+            "stamina": 80,
+            "defense": 18
           },
-          "condition": 88
+          "condition": 86
         },
         {
           "id": "ger-14",
           "name": "안토니오 뤼디거",
           "position": "CB",
-          "number": 34,
+          "number": 78,
           "stats": {
-            "pace": 66,
-            "shooting": 32,
-            "passing": 60,
-            "stamina": 65,
-            "defense": 81
+            "pace": 70,
+            "shooting": 29,
+            "passing": 62,
+            "stamina": 71,
+            "defense": 91
           },
-          "condition": 85
+          "condition": 83
         },
         {
           "id": "ger-15",
           "name": "파스칼 그로스",
           "position": "CM",
-          "number": 45,
+          "number": 40,
           "stats": {
-            "pace": 73,
-            "shooting": 56,
-            "passing": 78,
-            "stamina": 84,
-            "defense": 68
+            "pace": 71,
+            "shooting": 65,
+            "passing": 80,
+            "stamina": 86,
+            "defense": 56
           },
-          "condition": 90
+          "condition": 98
         },
         {
           "id": "ger-16",
           "name": "막시밀리안 미테슈테트",
           "position": "RW",
-          "number": 33,
+          "number": 10,
+          "stats": {
+            "pace": 94,
+            "shooting": 84,
+            "passing": 79,
+            "stamina": 83,
+            "defense": 32
+          },
+          "condition": 98
+        },
+        {
+          "id": "ger-17",
+          "name": "올리버 바우만",
+          "position": "GK",
+          "number": 45,
+          "stats": {
+            "pace": 48,
+            "shooting": 11,
+            "passing": 50,
+            "stamina": 59,
+            "defense": 78
+          },
+          "condition": 97
+        },
+        {
+          "id": "ger-18",
+          "name": "발데마르 안톤",
+          "position": "CB",
+          "number": 54,
+          "stats": {
+            "pace": 69,
+            "shooting": 32,
+            "passing": 53,
+            "stamina": 76,
+            "defense": 82
+          },
+          "condition": 95
+        },
+        {
+          "id": "ger-19",
+          "name": "로빈 콕",
+          "position": "CB",
+          "number": 20,
+          "stats": {
+            "pace": 59,
+            "shooting": 34,
+            "passing": 62,
+            "stamina": 81,
+            "defense": 93
+          },
+          "condition": 93
+        },
+        {
+          "id": "ger-20",
+          "name": "베냐민 헨릭스",
+          "position": "RB",
+          "number": 94,
+          "stats": {
+            "pace": 76,
+            "shooting": 39,
+            "passing": 76,
+            "stamina": 84,
+            "defense": 80
+          },
+          "condition": 98
+        },
+        {
+          "id": "ger-21",
+          "name": "앙겔로 슈틸러",
+          "position": "CDM",
+          "number": 58,
+          "stats": {
+            "pace": 69,
+            "shooting": 56,
+            "passing": 79,
+            "stamina": 81,
+            "defense": 80
+          },
+          "condition": 87
+        },
+        {
+          "id": "ger-22",
+          "name": "데니스 자카리아",
+          "position": "CDM",
+          "number": 42,
+          "stats": {
+            "pace": 75,
+            "shooting": 58,
+            "passing": 82,
+            "stamina": 80,
+            "defense": 87
+          },
+          "condition": 85
+        },
+        {
+          "id": "ger-23",
+          "name": "카림 아데예미",
+          "position": "LW",
+          "number": 44,
+          "stats": {
+            "pace": 91,
+            "shooting": 78,
+            "passing": 78,
+            "stamina": 84,
+            "defense": 34
+          },
+          "condition": 88
+        },
+        {
+          "id": "ger-24",
+          "name": "티모 베르너",
+          "position": "ST",
+          "number": 67,
+          "stats": {
+            "pace": 94,
+            "shooting": 91,
+            "passing": 64,
+            "stamina": 78,
+            "defense": 15
+          },
+          "condition": 86
+        },
+        {
+          "id": "ger-25",
+          "name": "요나스 호프만",
+          "position": "RW",
+          "number": 89,
+          "stats": {
+            "pace": 85,
+            "shooting": 79,
+            "passing": 80,
+            "stamina": 79,
+            "defense": 33
+          },
+          "condition": 95
+        },
+        {
+          "id": "ger-26",
+          "name": "토마스 뮐러",
+          "position": "CAM",
+          "number": 38,
+          "stats": {
+            "pace": 87,
+            "shooting": 81,
+            "passing": 92,
+            "stamina": 69,
+            "defense": 38
+          },
+          "condition": 87
+        }
+      ]
+    },
+    {
+      "id": "esp",
+      "name": "스페인",
+      "formation": "4-3-3",
+      "trivia": {
+        "flag": "🇪🇸",
+        "food": [
+          "빠에야",
+          "하몽",
+          "츄러스"
+        ],
+        "attractions": [
+          "사그라다 파밀리아",
+          "알함브라 궁전",
+          "이비사 해변"
+        ],
+        "tmi": "월드컵 통산 우승 1회(2010), 유로 우승 최다 기록 보유국 중 하나. 티키타카 축구의 발상지로 불린다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sagrada_Familia_01.jpg/960px-Sagrada_Familia_01.jpg",
+            "caption": "사그라다 파밀리아 (바르셀로나)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sevilla_Plaza_de_Espana_01.jpg/960px-Sevilla_Plaza_de_Espana_01.jpg",
+            "caption": "스페인 광장 (세비야)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Ibiza_City_Dalt_Vila_from_seaport_asv2023-04.jpg/960px-Ibiza_City_Dalt_Vila_from_seaport_asv2023-04.jpg",
+            "caption": "이비사 (발레아레스 제도)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Madrid_-_Puerta_Alcala_01.jpg/960px-Madrid_-_Puerta_Alcala_01.jpg",
+            "caption": "알칼라 문 (마드리드)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Alhambra_Granada_Mirador_san_Nicolas.jpg/960px-Alhambra_Granada_Mirador_san_Nicolas.jpg",
+            "caption": "알함브라 궁전 (그라나다)"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "esp-01",
+          "name": "우나이 시몬",
+          "position": "GK",
+          "number": 71,
+          "stats": {
+            "pace": 57,
+            "shooting": 14,
+            "passing": 53,
+            "stamina": 72,
+            "defense": 98
+          },
+          "condition": 96
+        },
+        {
+          "id": "esp-02",
+          "name": "마르크 쿠쿠레야",
+          "position": "LB",
+          "number": 35,
           "stats": {
             "pace": 88,
-            "shooting": 73,
-            "passing": 77,
+            "shooting": 47,
+            "passing": 76,
+            "stamina": 87,
+            "defense": 86
+          },
+          "condition": 89
+        },
+        {
+          "id": "esp-03",
+          "name": "에메릭 라포르트",
+          "position": "CB",
+          "number": 16,
+          "stats": {
+            "pace": 69,
+            "shooting": 29,
+            "passing": 58,
+            "stamina": 77,
+            "defense": 93
+          },
+          "condition": 97
+        },
+        {
+          "id": "esp-04",
+          "name": "로빈 르 노르망",
+          "position": "CB",
+          "number": 93,
+          "stats": {
+            "pace": 65,
+            "shooting": 28,
+            "passing": 61,
+            "stamina": 87,
+            "defense": 92
+          },
+          "condition": 98
+        },
+        {
+          "id": "esp-05",
+          "name": "다니 카르바할",
+          "position": "RB",
+          "number": 47,
+          "stats": {
+            "pace": 86,
+            "shooting": 36,
+            "passing": 72,
+            "stamina": 86,
+            "defense": 78
+          },
+          "condition": 85
+        },
+        {
+          "id": "esp-06",
+          "name": "로드리",
+          "position": "CDM",
+          "number": 7,
+          "stats": {
+            "pace": 75,
+            "shooting": 49,
+            "passing": 81,
+            "stamina": 89,
+            "defense": 77
+          },
+          "condition": 97
+        },
+        {
+          "id": "esp-07",
+          "name": "페드리",
+          "position": "CM",
+          "number": 74,
+          "stats": {
+            "pace": 81,
+            "shooting": 64,
+            "passing": 98,
+            "stamina": 83,
+            "defense": 60
+          },
+          "condition": 89
+        },
+        {
+          "id": "esp-08",
+          "name": "파비안 루이스",
+          "position": "CM",
+          "number": 7,
+          "stats": {
+            "pace": 87,
+            "shooting": 76,
+            "passing": 97,
+            "stamina": 87,
+            "defense": 65
+          },
+          "condition": 88
+        },
+        {
+          "id": "esp-09",
+          "name": "니코 윌리엄스",
+          "position": "LW",
+          "number": 52,
+          "stats": {
+            "pace": 99,
+            "shooting": 93,
+            "passing": 74,
+            "stamina": 90,
+            "defense": 29
+          },
+          "condition": 95
+        },
+        {
+          "id": "esp-10",
+          "name": "알바로 모라타",
+          "position": "ST",
+          "number": 73,
+          "stats": {
+            "pace": 86,
+            "shooting": 97,
+            "passing": 61,
+            "stamina": 76,
+            "defense": 21
+          },
+          "condition": 89
+        },
+        {
+          "id": "esp-11",
+          "name": "라민 야말",
+          "position": "RW",
+          "number": 78,
+          "stats": {
+            "pace": 90,
+            "shooting": 84,
+            "passing": 74,
+            "stamina": 85,
+            "defense": 41
+          },
+          "condition": 99
+        },
+        {
+          "id": "esp-12",
+          "name": "다비드 라야",
+          "position": "GK",
+          "number": 39,
+          "stats": {
+            "pace": 51,
+            "shooting": 20,
+            "passing": 57,
+            "stamina": 75,
+            "defense": 97
+          },
+          "condition": 98
+        },
+        {
+          "id": "esp-13",
+          "name": "알렉스 레미로",
+          "position": "GK",
+          "number": 98,
+          "stats": {
+            "pace": 58,
+            "shooting": 15,
+            "passing": 63,
+            "stamina": 61,
+            "defense": 85
+          },
+          "condition": 86
+        },
+        {
+          "id": "esp-14",
+          "name": "파우 쿠바르시",
+          "position": "CB",
+          "number": 23,
+          "stats": {
+            "pace": 66,
+            "shooting": 31,
+            "passing": 57,
+            "stamina": 76,
+            "defense": 90
+          },
+          "condition": 97
+        },
+        {
+          "id": "esp-15",
+          "name": "이니고 마르티네스",
+          "position": "CB",
+          "number": 89,
+          "stats": {
+            "pace": 62,
+            "shooting": 27,
+            "passing": 55,
+            "stamina": 85,
+            "defense": 95
+          },
+          "condition": 99
+        },
+        {
+          "id": "esp-16",
+          "name": "호세 가야",
+          "position": "LB",
+          "number": 91,
+          "stats": {
+            "pace": 93,
+            "shooting": 43,
+            "passing": 66,
+            "stamina": 85,
+            "defense": 81
+          },
+          "condition": 89
+        },
+        {
+          "id": "esp-17",
+          "name": "헤수스 나바스",
+          "position": "RB",
+          "number": 55,
+          "stats": {
+            "pace": 92,
+            "shooting": 35,
+            "passing": 73,
+            "stamina": 86,
+            "defense": 77
+          },
+          "condition": 83
+        },
+        {
+          "id": "esp-18",
+          "name": "마르틴 수비멘디",
+          "position": "CDM",
+          "number": 8,
+          "stats": {
+            "pace": 73,
+            "shooting": 53,
+            "passing": 85,
+            "stamina": 87,
+            "defense": 78
+          },
+          "condition": 85
+        },
+        {
+          "id": "esp-19",
+          "name": "미켈 메리노",
+          "position": "CM",
+          "number": 89,
+          "stats": {
+            "pace": 81,
+            "shooting": 70,
+            "passing": 97,
+            "stamina": 83,
+            "defense": 75
+          },
+          "condition": 89
+        },
+        {
+          "id": "esp-20",
+          "name": "다니 올모",
+          "position": "CAM",
+          "number": 57,
+          "stats": {
+            "pace": 89,
+            "shooting": 80,
+            "passing": 94,
+            "stamina": 83,
+            "defense": 55
+          },
+          "condition": 82
+        },
+        {
+          "id": "esp-21",
+          "name": "페르민 로페스",
+          "position": "CM",
+          "number": 4,
+          "stats": {
+            "pace": 72,
+            "shooting": 74,
+            "passing": 93,
+            "stamina": 92,
+            "defense": 69
+          },
+          "condition": 82
+        },
+        {
+          "id": "esp-22",
+          "name": "페란 토레스",
+          "position": "LW",
+          "number": 98,
+          "stats": {
+            "pace": 93,
+            "shooting": 76,
+            "passing": 80,
+            "stamina": 86,
+            "defense": 28
+          },
+          "condition": 85
+        },
+        {
+          "id": "esp-23",
+          "name": "미켈 오야르사발",
+          "position": "RW",
+          "number": 82,
+          "stats": {
+            "pace": 97,
+            "shooting": 92,
+            "passing": 80,
+            "stamina": 78,
+            "defense": 41
+          },
+          "condition": 95
+        },
+        {
+          "id": "esp-24",
+          "name": "호셀루",
+          "position": "ST",
+          "number": 42,
+          "stats": {
+            "pace": 86,
+            "shooting": 95,
+            "passing": 72,
+            "stamina": 81,
+            "defense": 27
+          },
+          "condition": 83
+        },
+        {
+          "id": "esp-25",
+          "name": "아요세 페레스",
+          "position": "ST",
+          "number": 37,
+          "stats": {
+            "pace": 99,
+            "shooting": 89,
+            "passing": 71,
+            "stamina": 81,
+            "defense": 33
+          },
+          "condition": 92
+        },
+        {
+          "id": "esp-26",
+          "name": "다니 세바요스",
+          "position": "CM",
+          "number": 42,
+          "stats": {
+            "pace": 72,
+            "shooting": 75,
+            "passing": 84,
+            "stamina": 87,
+            "defense": 69
+          },
+          "condition": 83
+        }
+      ]
+    },
+    {
+      "id": "fra",
+      "name": "프랑스",
+      "formation": "4-2-3-1",
+      "trivia": {
+        "flag": "🇫🇷",
+        "food": [
+          "크루아상",
+          "에스카르고",
+          "마카롱"
+        ],
+        "attractions": [
+          "에펠탑",
+          "루브르 박물관",
+          "몽생미셸"
+        ],
+        "tmi": "월드컵 2회 우승(1998, 2018). 국가대표팀 애칭은 '레 블뢰(Les Bleus, 푸른 군단)'.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+            "caption": "루브르 박물관 (파리)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg",
+            "caption": "에펠탑 (파리)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Mont_Saint_Michel_at_sunset%2C_April_2025.jpg/960px-Mont_Saint_Michel_at_sunset%2C_April_2025.jpg",
+            "caption": "몽생미셸"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Chambord_Castle_Northwest_facade.jpg/960px-Chambord_Castle_Northwest_facade.jpg",
+            "caption": "샹보르 성"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Nice-night-view-with-blurred-cars_1200x900.jpg/960px-Nice-night-view-with-blurred-cars_1200x900.jpg",
+            "caption": "니스 해안"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "fra-01",
+          "name": "마이크 메냥",
+          "position": "GK",
+          "number": 7,
+          "stats": {
+            "pace": 57,
+            "shooting": 20,
+            "passing": 44,
+            "stamina": 75,
+            "defense": 96
+          },
+          "condition": 86
+        },
+        {
+          "id": "fra-02",
+          "name": "테오 에르난데스",
+          "position": "LB",
+          "number": 27,
+          "stats": {
+            "pace": 88,
+            "shooting": 49,
+            "passing": 81,
+            "stamina": 95,
+            "defense": 72
+          },
+          "condition": 88
+        },
+        {
+          "id": "fra-03",
+          "name": "윌리앙 살리바",
+          "position": "CB",
+          "number": 4,
+          "stats": {
+            "pace": 64,
+            "shooting": 32,
+            "passing": 70,
+            "stamina": 87,
+            "defense": 88
+          },
+          "condition": 100
+        },
+        {
+          "id": "fra-04",
+          "name": "다요 우파메카노",
+          "position": "CB",
+          "number": 53,
+          "stats": {
+            "pace": 68,
+            "shooting": 27,
+            "passing": 64,
+            "stamina": 71,
+            "defense": 96
+          },
+          "condition": 82
+        },
+        {
+          "id": "fra-05",
+          "name": "주 쿠나테",
+          "position": "RB",
+          "number": 64,
+          "stats": {
+            "pace": 84,
+            "shooting": 36,
+            "passing": 81,
+            "stamina": 83,
+            "defense": 75
+          },
+          "condition": 89
+        },
+        {
+          "id": "fra-06",
+          "name": "오렐리앙 추아메니",
+          "position": "CDM",
+          "number": 59,
+          "stats": {
+            "pace": 74,
+            "shooting": 63,
+            "passing": 93,
+            "stamina": 93,
+            "defense": 84
+          },
+          "condition": 97
+        },
+        {
+          "id": "fra-07",
+          "name": "은골로 캉테",
+          "position": "CDM",
+          "number": 9,
+          "stats": {
+            "pace": 70,
+            "shooting": 62,
+            "passing": 83,
+            "stamina": 95,
+            "defense": 81
+          },
+          "condition": 88
+        },
+        {
+          "id": "fra-08",
+          "name": "앙투안 그리즈만",
+          "position": "CAM",
+          "number": 1,
+          "stats": {
+            "pace": 90,
+            "shooting": 82,
+            "passing": 99,
+            "stamina": 87,
+            "defense": 47
+          },
+          "condition": 89
+        },
+        {
+          "id": "fra-09",
+          "name": "우스만 뎀벨레",
+          "position": "LW",
+          "number": 58,
+          "stats": {
+            "pace": 99,
+            "shooting": 86,
+            "passing": 87,
+            "stamina": 90,
+            "defense": 32
+          },
+          "condition": 97
+        },
+        {
+          "id": "fra-10",
+          "name": "킬리안 음바페",
+          "position": "RW",
+          "number": 59,
+          "stats": {
+            "pace": 97,
+            "shooting": 88,
+            "passing": 82,
+            "stamina": 85,
+            "defense": 40
+          },
+          "condition": 90
+        },
+        {
+          "id": "fra-11",
+          "name": "올리비에 지루",
+          "position": "ST",
+          "number": 30,
+          "stats": {
+            "pace": 99,
+            "shooting": 90,
+            "passing": 68,
             "stamina": 84,
-            "defense": 31
+            "defense": 29
+          },
+          "condition": 93
+        },
+        {
+          "id": "fra-12",
+          "name": "브리스 삼바",
+          "position": "GK",
+          "number": 85,
+          "stats": {
+            "pace": 45,
+            "shooting": 16,
+            "passing": 60,
+            "stamina": 73,
+            "defense": 95
+          },
+          "condition": 100
+        },
+        {
+          "id": "fra-13",
+          "name": "알퐁스 아레올라",
+          "position": "GK",
+          "number": 13,
+          "stats": {
+            "pace": 48,
+            "shooting": 19,
+            "passing": 45,
+            "stamina": 64,
+            "defense": 93
+          },
+          "condition": 94
+        },
+        {
+          "id": "fra-14",
+          "name": "이브랑 코나테",
+          "position": "CB",
+          "number": 84,
+          "stats": {
+            "pace": 63,
+            "shooting": 37,
+            "passing": 55,
+            "stamina": 75,
+            "defense": 94
+          },
+          "condition": 84
+        },
+        {
+          "id": "fra-15",
+          "name": "벵자맹 파바르",
+          "position": "CB",
+          "number": 89,
+          "stats": {
+            "pace": 62,
+            "shooting": 38,
+            "passing": 63,
+            "stamina": 82,
+            "defense": 97
+          },
+          "condition": 92
+        },
+        {
+          "id": "fra-16",
+          "name": "페를랑 멘디",
+          "position": "LB",
+          "number": 70,
+          "stats": {
+            "pace": 78,
+            "shooting": 44,
+            "passing": 78,
+            "stamina": 87,
+            "defense": 87
           },
           "condition": 81
+        },
+        {
+          "id": "fra-17",
+          "name": "조나탕 클로스",
+          "position": "RB",
+          "number": 56,
+          "stats": {
+            "pace": 78,
+            "shooting": 40,
+            "passing": 75,
+            "stamina": 85,
+            "defense": 73
+          },
+          "condition": 83
+        },
+        {
+          "id": "fra-18",
+          "name": "유수프 포파나",
+          "position": "CDM",
+          "number": 4,
+          "stats": {
+            "pace": 69,
+            "shooting": 64,
+            "passing": 82,
+            "stamina": 97,
+            "defense": 86
+          },
+          "condition": 81
+        },
+        {
+          "id": "fra-19",
+          "name": "에두아르도 카마빙가",
+          "position": "CM",
+          "number": 56,
+          "stats": {
+            "pace": 82,
+            "shooting": 61,
+            "passing": 92,
+            "stamina": 87,
+            "defense": 72
+          },
+          "condition": 84
+        },
+        {
+          "id": "fra-20",
+          "name": "아드리앵 라비오",
+          "position": "CM",
+          "number": 11,
+          "stats": {
+            "pace": 78,
+            "shooting": 74,
+            "passing": 87,
+            "stamina": 84,
+            "defense": 65
+          },
+          "condition": 99
+        },
+        {
+          "id": "fra-21",
+          "name": "크리스토퍼 은쿤쿠",
+          "position": "CAM",
+          "number": 30,
+          "stats": {
+            "pace": 89,
+            "shooting": 78,
+            "passing": 93,
+            "stamina": 89,
+            "defense": 43
+          },
+          "condition": 94
+        },
+        {
+          "id": "fra-22",
+          "name": "브래들리 바르콜라",
+          "position": "LW",
+          "number": 60,
+          "stats": {
+            "pace": 99,
+            "shooting": 85,
+            "passing": 86,
+            "stamina": 81,
+            "defense": 27
+          },
+          "condition": 89
+        },
+        {
+          "id": "fra-23",
+          "name": "마티스 텔",
+          "position": "RW",
+          "number": 76,
+          "stats": {
+            "pace": 99,
+            "shooting": 82,
+            "passing": 73,
+            "stamina": 84,
+            "defense": 39
+          },
+          "condition": 89
+        },
+        {
+          "id": "fra-24",
+          "name": "마르퀴스 튀랑",
+          "position": "ST",
+          "number": 26,
+          "stats": {
+            "pace": 96,
+            "shooting": 94,
+            "passing": 69,
+            "stamina": 82,
+            "defense": 26
+          },
+          "condition": 92
+        },
+        {
+          "id": "fra-25",
+          "name": "랑달 콜로 무아니",
+          "position": "ST",
+          "number": 74,
+          "stats": {
+            "pace": 99,
+            "shooting": 95,
+            "passing": 63,
+            "stamina": 77,
+            "defense": 29
+          },
+          "condition": 91
+        },
+        {
+          "id": "fra-26",
+          "name": "워렌 자이르에메리",
+          "position": "CM",
+          "number": 36,
+          "stats": {
+            "pace": 81,
+            "shooting": 70,
+            "passing": 82,
+            "stamina": 96,
+            "defense": 73
+          },
+          "condition": 80
+        }
+      ]
+    },
+    {
+      "id": "arg",
+      "name": "아르헨티나",
+      "formation": "4-3-3",
+      "trivia": {
+        "flag": "🇦🇷",
+        "food": [
+          "아사도",
+          "엠파나다",
+          "둘세 데 레체"
+        ],
+        "attractions": [
+          "이과수 폭포",
+          "레콜레타 묘지",
+          "카미니토 거리"
+        ],
+        "tmi": "월드컵 3회 우승(1978, 1986, 2022). 리오넬 메시가 이끈 2022년 우승으로 오랜 염원을 이뤘다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Glaciar_Perito_Moreno.JPG/960px-Glaciar_Perito_Moreno.JPG",
+            "caption": "페리토 모레노 빙하"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/A_view_of_Iguazu_Falls_from_the_Argentina_side.jpg/960px-A_view_of_Iguazu_Falls_from_the_Argentina_side.jpg",
+            "caption": "이과수 폭포 (아르헨티나 쪽)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Recoleta_cemetery_in_Buenos_Aires_5082265.jpg/960px-Recoleta_cemetery_in_Buenos_Aires_5082265.jpg",
+            "caption": "레콜레타 묘지 (부에노스아이레스)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/193_-_Buenos_Aires_-_Puerto_Madero_-_Janvier_2010.jpg/960px-193_-_Buenos_Aires_-_Puerto_Madero_-_Janvier_2010.jpg",
+            "caption": "푸에르토 마데로 (부에노스아이레스)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Calle_Caminito_in_La_Boca%2C_Buenos_Aires-2.JPG/960px-Calle_Caminito_in_La_Boca%2C_Buenos_Aires-2.JPG",
+            "caption": "카미니토 거리 (부에노스아이레스)"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "arg-01",
+          "name": "에밀리아노 마르티네스",
+          "position": "GK",
+          "number": 78,
+          "stats": {
+            "pace": 45,
+            "shooting": 21,
+            "passing": 60,
+            "stamina": 70,
+            "defense": 89
+          },
+          "condition": 91
+        },
+        {
+          "id": "arg-02",
+          "name": "니콜라스 타글리아피코",
+          "position": "LB",
+          "number": 81,
+          "stats": {
+            "pace": 84,
+            "shooting": 39,
+            "passing": 74,
+            "stamina": 93,
+            "defense": 75
+          },
+          "condition": 83
+        },
+        {
+          "id": "arg-03",
+          "name": "크리스티안 로메로",
+          "position": "CB",
+          "number": 47,
+          "stats": {
+            "pace": 61,
+            "shooting": 32,
+            "passing": 70,
+            "stamina": 72,
+            "defense": 97
+          },
+          "condition": 84
+        },
+        {
+          "id": "arg-04",
+          "name": "리산드로 마르티네스",
+          "position": "CB",
+          "number": 26,
+          "stats": {
+            "pace": 62,
+            "shooting": 32,
+            "passing": 65,
+            "stamina": 85,
+            "defense": 89
+          },
+          "condition": 84
+        },
+        {
+          "id": "arg-05",
+          "name": "나우엘 몰리나",
+          "position": "RB",
+          "number": 38,
+          "stats": {
+            "pace": 88,
+            "shooting": 41,
+            "passing": 71,
+            "stamina": 86,
+            "defense": 87
+          },
+          "condition": 90
+        },
+        {
+          "id": "arg-06",
+          "name": "로드리고 데 파울",
+          "position": "CDM",
+          "number": 87,
+          "stats": {
+            "pace": 69,
+            "shooting": 64,
+            "passing": 78,
+            "stamina": 87,
+            "defense": 84
+          },
+          "condition": 92
+        },
+        {
+          "id": "arg-07",
+          "name": "엔소 페르난데스",
+          "position": "CM",
+          "number": 69,
+          "stats": {
+            "pace": 83,
+            "shooting": 62,
+            "passing": 95,
+            "stamina": 82,
+            "defense": 69
+          },
+          "condition": 83
+        },
+        {
+          "id": "arg-08",
+          "name": "알렉시스 마크 알리스터",
+          "position": "CM",
+          "number": 82,
+          "stats": {
+            "pace": 86,
+            "shooting": 72,
+            "passing": 90,
+            "stamina": 92,
+            "defense": 73
+          },
+          "condition": 91
+        },
+        {
+          "id": "arg-09",
+          "name": "앙헬 디 마리아",
+          "position": "LW",
+          "number": 79,
+          "stats": {
+            "pace": 90,
+            "shooting": 84,
+            "passing": 87,
+            "stamina": 76,
+            "defense": 38
+          },
+          "condition": 87
+        },
+        {
+          "id": "arg-10",
+          "name": "리오넬 메시",
+          "position": "ST",
+          "number": 84,
+          "stats": {
+            "pace": 96,
+            "shooting": 88,
+            "passing": 75,
+            "stamina": 89,
+            "defense": 26
+          },
+          "condition": 93
+        },
+        {
+          "id": "arg-11",
+          "name": "훌리안 알바레스",
+          "position": "RW",
+          "number": 64,
+          "stats": {
+            "pace": 90,
+            "shooting": 81,
+            "passing": 72,
+            "stamina": 76,
+            "defense": 37
+          },
+          "condition": 83
+        },
+        {
+          "id": "arg-12",
+          "name": "헤로니모 루요",
+          "position": "GK",
+          "number": 59,
+          "stats": {
+            "pace": 47,
+            "shooting": 14,
+            "passing": 62,
+            "stamina": 64,
+            "defense": 95
+          },
+          "condition": 91
+        },
+        {
+          "id": "arg-13",
+          "name": "프랑코 아르마니",
+          "position": "GK",
+          "number": 63,
+          "stats": {
+            "pace": 58,
+            "shooting": 21,
+            "passing": 48,
+            "stamina": 74,
+            "defense": 85
+          },
+          "condition": 99
+        },
+        {
+          "id": "arg-14",
+          "name": "헤르만 페솔라",
+          "position": "CB",
+          "number": 57,
+          "stats": {
+            "pace": 74,
+            "shooting": 31,
+            "passing": 56,
+            "stamina": 83,
+            "defense": 90
+          },
+          "condition": 94
+        },
+        {
+          "id": "arg-15",
+          "name": "니콜라스 오타멘디",
+          "position": "CB",
+          "number": 83,
+          "stats": {
+            "pace": 68,
+            "shooting": 34,
+            "passing": 58,
+            "stamina": 83,
+            "defense": 96
+          },
+          "condition": 91
+        },
+        {
+          "id": "arg-16",
+          "name": "마르코스 아쿠냐",
+          "position": "LB",
+          "number": 59,
+          "stats": {
+            "pace": 77,
+            "shooting": 46,
+            "passing": 74,
+            "stamina": 85,
+            "defense": 74
+          },
+          "condition": 82
+        },
+        {
+          "id": "arg-17",
+          "name": "곤살로 몬티엘",
+          "position": "RB",
+          "number": 32,
+          "stats": {
+            "pace": 83,
+            "shooting": 33,
+            "passing": 66,
+            "stamina": 95,
+            "defense": 82
+          },
+          "condition": 84
+        },
+        {
+          "id": "arg-18",
+          "name": "레안드로 파레데스",
+          "position": "CDM",
+          "number": 30,
+          "stats": {
+            "pace": 72,
+            "shooting": 51,
+            "passing": 83,
+            "stamina": 95,
+            "defense": 83
+          },
+          "condition": 90
+        },
+        {
+          "id": "arg-19",
+          "name": "기도 로드리게스",
+          "position": "CM",
+          "number": 17,
+          "stats": {
+            "pace": 75,
+            "shooting": 60,
+            "passing": 90,
+            "stamina": 96,
+            "defense": 64
+          },
+          "condition": 97
+        },
+        {
+          "id": "arg-20",
+          "name": "지오반니 로 셀소",
+          "position": "CAM",
+          "number": 17,
+          "stats": {
+            "pace": 85,
+            "shooting": 76,
+            "passing": 86,
+            "stamina": 85,
+            "defense": 38
+          },
+          "condition": 80
+        },
+        {
+          "id": "arg-21",
+          "name": "니콜라스 곤살레스",
+          "position": "LW",
+          "number": 34,
+          "stats": {
+            "pace": 95,
+            "shooting": 84,
+            "passing": 82,
+            "stamina": 76,
+            "defense": 33
+          },
+          "condition": 81
+        },
+        {
+          "id": "arg-22",
+          "name": "파쿤도 부오나노테",
+          "position": "RW",
+          "number": 61,
+          "stats": {
+            "pace": 92,
+            "shooting": 90,
+            "passing": 74,
+            "stamina": 88,
+            "defense": 29
+          },
+          "condition": 94
+        },
+        {
+          "id": "arg-23",
+          "name": "라우타로 마르티네스",
+          "position": "ST",
+          "number": 79,
+          "stats": {
+            "pace": 98,
+            "shooting": 93,
+            "passing": 63,
+            "stamina": 82,
+            "defense": 24
+          },
+          "condition": 81
+        },
+        {
+          "id": "arg-24",
+          "name": "파울로 디발라",
+          "position": "ST",
+          "number": 8,
+          "stats": {
+            "pace": 97,
+            "shooting": 99,
+            "passing": 70,
+            "stamina": 82,
+            "defense": 16
+          },
+          "condition": 95
+        },
+        {
+          "id": "arg-25",
+          "name": "티아고 알마다",
+          "position": "CM",
+          "number": 10,
+          "stats": {
+            "pace": 84,
+            "shooting": 74,
+            "passing": 85,
+            "stamina": 89,
+            "defense": 75
+          },
+          "condition": 82
+        },
+        {
+          "id": "arg-26",
+          "name": "발렌틴 카르보니",
+          "position": "LW",
+          "number": 80,
+          "stats": {
+            "pace": 95,
+            "shooting": 81,
+            "passing": 73,
+            "stamina": 78,
+            "defense": 36
+          },
+          "condition": 100
+        }
+      ]
+    },
+    {
+      "id": "por",
+      "name": "포르투갈",
+      "formation": "4-2-3-1",
+      "trivia": {
+        "flag": "🇵🇹",
+        "food": [
+          "에그타르트",
+          "바칼랴우",
+          "프란세지냐"
+        ],
+        "attractions": [
+          "제로니무스 수도원",
+          "포르투 리베이라 지구",
+          "벨렝탑"
+        ],
+        "tmi": "크리스티아누 호날두의 조국. 유로 2016 우승 경력이 있다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jer%C3%B3nimos_Monastery_Tower_and_Fa%C3%A7ade%2C_Bel%C3%A9m%2C_Lisbon_%2854697229117%29.jpg/960px-Jer%C3%B3nimos_Monastery_Tower_and_Fa%C3%A7ade%2C_Bel%C3%A9m%2C_Lisbon_%2854697229117%29.jpg",
+            "caption": "제로니무스 수도원 (리스본)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/View_of_Ribeira_from_Cais_de_Gaia%2C_20250605_1628_9890.jpg/960px-View_of_Ribeira_from_Cais_de_Gaia%2C_20250605_1628_9890.jpg",
+            "caption": "포르투 리베이라 지구"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg/960px-Torre_Bel%C3%A9m_April_2009-4a.jpg",
+            "caption": "벨렝탑 (리스본)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Yellow_Minaret_Tower_of_Pena_Palace%2C_Sintra%2C_Portugal_%2854882506234%29.jpg/960px-Yellow_Minaret_Tower_of_Pena_Palace%2C_Sintra%2C_Portugal_%2854882506234%29.jpg",
+            "caption": "페나 궁전 (신트라)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/960px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG",
+            "caption": "동 루이스 1세 다리 (포르투)"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "por-01",
+          "name": "디오구 코스타",
+          "position": "GK",
+          "number": 65,
+          "stats": {
+            "pace": 51,
+            "shooting": 16,
+            "passing": 60,
+            "stamina": 65,
+            "defense": 91
+          },
+          "condition": 99
+        },
+        {
+          "id": "por-02",
+          "name": "누누 멘드스",
+          "position": "LB",
+          "number": 56,
+          "stats": {
+            "pace": 85,
+            "shooting": 34,
+            "passing": 64,
+            "stamina": 90,
+            "defense": 72
+          },
+          "condition": 94
+        },
+        {
+          "id": "por-03",
+          "name": "후벤 디아스",
+          "position": "CB",
+          "number": 54,
+          "stats": {
+            "pace": 63,
+            "shooting": 34,
+            "passing": 61,
+            "stamina": 81,
+            "defense": 88
+          },
+          "condition": 83
+        },
+        {
+          "id": "por-04",
+          "name": "페페",
+          "position": "CB",
+          "number": 20,
+          "stats": {
+            "pace": 66,
+            "shooting": 34,
+            "passing": 61,
+            "stamina": 74,
+            "defense": 87
+          },
+          "condition": 95
+        },
+        {
+          "id": "por-05",
+          "name": "주앙 칸셀루",
+          "position": "RB",
+          "number": 13,
+          "stats": {
+            "pace": 73,
+            "shooting": 33,
+            "passing": 63,
+            "stamina": 78,
+            "defense": 80
+          },
+          "condition": 91
+        },
+        {
+          "id": "por-06",
+          "name": "후벤 네베스",
+          "position": "CDM",
+          "number": 53,
+          "stats": {
+            "pace": 65,
+            "shooting": 47,
+            "passing": 82,
+            "stamina": 90,
+            "defense": 74
+          },
+          "condition": 91
+        },
+        {
+          "id": "por-07",
+          "name": "비티냐",
+          "position": "CDM",
+          "number": 46,
+          "stats": {
+            "pace": 74,
+            "shooting": 47,
+            "passing": 81,
+            "stamina": 89,
+            "defense": 81
+          },
+          "condition": 83
+        },
+        {
+          "id": "por-08",
+          "name": "베르나르두 실바",
+          "position": "CAM",
+          "number": 14,
+          "stats": {
+            "pace": 78,
+            "shooting": 70,
+            "passing": 90,
+            "stamina": 76,
+            "defense": 43
+          },
+          "condition": 91
+        },
+        {
+          "id": "por-09",
+          "name": "하파엘 레앙",
+          "position": "LW",
+          "number": 74,
+          "stats": {
+            "pace": 97,
+            "shooting": 83,
+            "passing": 69,
+            "stamina": 84,
+            "defense": 34
+          },
+          "condition": 87
+        },
+        {
+          "id": "por-10",
+          "name": "페드루 네투",
+          "position": "RW",
+          "number": 4,
+          "stats": {
+            "pace": 96,
+            "shooting": 85,
+            "passing": 66,
+            "stamina": 81,
+            "defense": 34
+          },
+          "condition": 85
+        },
+        {
+          "id": "por-11",
+          "name": "곤살루 하무스",
+          "position": "ST",
+          "number": 45,
+          "stats": {
+            "pace": 84,
+            "shooting": 93,
+            "passing": 65,
+            "stamina": 84,
+            "defense": 26
+          },
+          "condition": 80
+        },
+        {
+          "id": "por-12",
+          "name": "조제 사",
+          "position": "GK",
+          "number": 19,
+          "stats": {
+            "pace": 46,
+            "shooting": 12,
+            "passing": 59,
+            "stamina": 68,
+            "defense": 79
+          },
+          "condition": 100
+        },
+        {
+          "id": "por-13",
+          "name": "루벤 파트리시우",
+          "position": "GK",
+          "number": 54,
+          "stats": {
+            "pace": 41,
+            "shooting": 11,
+            "passing": 57,
+            "stamina": 62,
+            "defense": 89
+          },
+          "condition": 94
+        },
+        {
+          "id": "por-14",
+          "name": "디오구 달로트",
+          "position": "RB",
+          "number": 73,
+          "stats": {
+            "pace": 82,
+            "shooting": 36,
+            "passing": 72,
+            "stamina": 81,
+            "defense": 76
+          },
+          "condition": 99
+        },
+        {
+          "id": "por-15",
+          "name": "안토니우 실바",
+          "position": "CB",
+          "number": 80,
+          "stats": {
+            "pace": 58,
+            "shooting": 21,
+            "passing": 55,
+            "stamina": 71,
+            "defense": 94
+          },
+          "condition": 81
+        },
+        {
+          "id": "por-16",
+          "name": "곤살루 이나시우",
+          "position": "CB",
+          "number": 78,
+          "stats": {
+            "pace": 58,
+            "shooting": 29,
+            "passing": 65,
+            "stamina": 80,
+            "defense": 89
+          },
+          "condition": 94
+        },
+        {
+          "id": "por-17",
+          "name": "라파엘 게헤이루",
+          "position": "LB",
+          "number": 45,
+          "stats": {
+            "pace": 85,
+            "shooting": 39,
+            "passing": 67,
+            "stamina": 89,
+            "defense": 69
+          },
+          "condition": 93
+        },
+        {
+          "id": "por-18",
+          "name": "조앙 팔리냐",
+          "position": "CDM",
+          "number": 6,
+          "stats": {
+            "pace": 64,
+            "shooting": 55,
+            "passing": 87,
+            "stamina": 88,
+            "defense": 81
+          },
+          "condition": 87
+        },
+        {
+          "id": "por-19",
+          "name": "마테우스 누네스",
+          "position": "CM",
+          "number": 28,
+          "stats": {
+            "pace": 79,
+            "shooting": 57,
+            "passing": 76,
+            "stamina": 80,
+            "defense": 65
+          },
+          "condition": 84
+        },
+        {
+          "id": "por-20",
+          "name": "오타비우",
+          "position": "CM",
+          "number": 64,
+          "stats": {
+            "pace": 74,
+            "shooting": 65,
+            "passing": 87,
+            "stamina": 78,
+            "defense": 56
+          },
+          "condition": 93
+        },
+        {
+          "id": "por-21",
+          "name": "프란시스코 콘세이상",
+          "position": "RW",
+          "number": 65,
+          "stats": {
+            "pace": 86,
+            "shooting": 75,
+            "passing": 79,
+            "stamina": 80,
+            "defense": 33
+          },
+          "condition": 97
+        },
+        {
+          "id": "por-22",
+          "name": "조앙 펠릭스",
+          "position": "CAM",
+          "number": 56,
+          "stats": {
+            "pace": 83,
+            "shooting": 68,
+            "passing": 86,
+            "stamina": 83,
+            "defense": 37
+          },
+          "condition": 80
+        },
+        {
+          "id": "por-23",
+          "name": "크리스티아누 호날두",
+          "position": "ST",
+          "number": 74,
+          "stats": {
+            "pace": 87,
+            "shooting": 96,
+            "passing": 58,
+            "stamina": 83,
+            "defense": 26
+          },
+          "condition": 93
+        },
+        {
+          "id": "por-24",
+          "name": "곤살루 게헤이스",
+          "position": "ST",
+          "number": 52,
+          "stats": {
+            "pace": 89,
+            "shooting": 88,
+            "passing": 69,
+            "stamina": 73,
+            "defense": 18
+          },
+          "condition": 80
+        },
+        {
+          "id": "por-25",
+          "name": "페드루 곤살베스",
+          "position": "CAM",
+          "number": 89,
+          "stats": {
+            "pace": 82,
+            "shooting": 71,
+            "passing": 92,
+            "stamina": 79,
+            "defense": 50
+          },
+          "condition": 91
+        },
+        {
+          "id": "por-26",
+          "name": "히카르두 오르타",
+          "position": "RW",
+          "number": 76,
+          "stats": {
+            "pace": 85,
+            "shooting": 85,
+            "passing": 69,
+            "stamina": 74,
+            "defense": 39
+          },
+          "condition": 92
+        }
+      ]
+    },
+    {
+      "id": "eng",
+      "name": "잉글랜드",
+      "formation": "4-3-3",
+      "trivia": {
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "food": [
+          "피시 앤 칩스",
+          "선데이 로스트",
+          "잉글리시 브렉퍼스트"
+        ],
+        "attractions": [
+          "빅벤",
+          "스톤헨지",
+          "타워브리지"
+        ],
+        "tmi": "축구 종주국으로 1966년 자국에서 열린 월드컵에서 유일한 우승을 차지했다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/960px-Stonehenge2007_07_30.jpg",
+            "caption": "스톤헨지"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Tower_Bridge_from_Shad_Thames.jpg/960px-Tower_Bridge_from_Shad_Thames.jpg",
+            "caption": "타워브리지 (런던)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/960px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+            "caption": "빅벤과 국회의사당 (런던)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/960px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg",
+            "caption": "래드클리프 카메라 (옥스퍼드)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Lake_District_Landscape_-_geograph.org.uk_-_5801375.jpg",
+            "caption": "레이크 디스트릭트"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "eng-01",
+          "name": "조던 픽포드",
+          "position": "GK",
+          "number": 43,
+          "stats": {
+            "pace": 46,
+            "shooting": 17,
+            "passing": 53,
+            "stamina": 71,
+            "defense": 89
+          },
+          "condition": 85
+        },
+        {
+          "id": "eng-02",
+          "name": "루크 쇼",
+          "position": "LB",
+          "number": 45,
+          "stats": {
+            "pace": 78,
+            "shooting": 36,
+            "passing": 72,
+            "stamina": 95,
+            "defense": 83
+          },
+          "condition": 100
+        },
+        {
+          "id": "eng-03",
+          "name": "존 스톤스",
+          "position": "CB",
+          "number": 26,
+          "stats": {
+            "pace": 64,
+            "shooting": 29,
+            "passing": 58,
+            "stamina": 75,
+            "defense": 92
+          },
+          "condition": 85
+        },
+        {
+          "id": "eng-04",
+          "name": "마르크 게히",
+          "position": "CB",
+          "number": 97,
+          "stats": {
+            "pace": 64,
+            "shooting": 24,
+            "passing": 60,
+            "stamina": 87,
+            "defense": 95
+          },
+          "condition": 98
+        },
+        {
+          "id": "eng-05",
+          "name": "카일 워커",
+          "position": "RB",
+          "number": 9,
+          "stats": {
+            "pace": 92,
+            "shooting": 44,
+            "passing": 76,
+            "stamina": 84,
+            "defense": 86
+          },
+          "condition": 95
+        },
+        {
+          "id": "eng-06",
+          "name": "데클란 라이스",
+          "position": "CDM",
+          "number": 46,
+          "stats": {
+            "pace": 81,
+            "shooting": 59,
+            "passing": 85,
+            "stamina": 95,
+            "defense": 77
+          },
+          "condition": 96
+        },
+        {
+          "id": "eng-07",
+          "name": "주드 벨링엄",
+          "position": "CM",
+          "number": 8,
+          "stats": {
+            "pace": 73,
+            "shooting": 70,
+            "passing": 97,
+            "stamina": 89,
+            "defense": 61
+          },
+          "condition": 91
+        },
+        {
+          "id": "eng-08",
+          "name": "코비 마이누",
+          "position": "CM",
+          "number": 60,
+          "stats": {
+            "pace": 81,
+            "shooting": 62,
+            "passing": 84,
+            "stamina": 92,
+            "defense": 73
+          },
+          "condition": 98
+        },
+        {
+          "id": "eng-09",
+          "name": "콜 파머",
+          "position": "LW",
+          "number": 42,
+          "stats": {
+            "pace": 98,
+            "shooting": 77,
+            "passing": 86,
+            "stamina": 92,
+            "defense": 34
+          },
+          "condition": 99
+        },
+        {
+          "id": "eng-10",
+          "name": "해리 케인",
+          "position": "ST",
+          "number": 14,
+          "stats": {
+            "pace": 93,
+            "shooting": 96,
+            "passing": 64,
+            "stamina": 74,
+            "defense": 32
+          },
+          "condition": 90
+        },
+        {
+          "id": "eng-11",
+          "name": "부카요 사카",
+          "position": "RW",
+          "number": 91,
+          "stats": {
+            "pace": 99,
+            "shooting": 78,
+            "passing": 76,
+            "stamina": 76,
+            "defense": 35
+          },
+          "condition": 94
+        },
+        {
+          "id": "eng-12",
+          "name": "아론 램스데일",
+          "position": "GK",
+          "number": 48,
+          "stats": {
+            "pace": 59,
+            "shooting": 20,
+            "passing": 61,
+            "stamina": 65,
+            "defense": 94
+          },
+          "condition": 89
+        },
+        {
+          "id": "eng-13",
+          "name": "딘 헨더슨",
+          "position": "GK",
+          "number": 9,
+          "stats": {
+            "pace": 57,
+            "shooting": 17,
+            "passing": 55,
+            "stamina": 61,
+            "defense": 93
+          },
+          "condition": 90
+        },
+        {
+          "id": "eng-14",
+          "name": "리바이 콜윌",
+          "position": "CB",
+          "number": 85,
+          "stats": {
+            "pace": 63,
+            "shooting": 35,
+            "passing": 64,
+            "stamina": 80,
+            "defense": 99
+          },
+          "condition": 99
+        },
+        {
+          "id": "eng-15",
+          "name": "조 고메즈",
+          "position": "CB",
+          "number": 40,
+          "stats": {
+            "pace": 64,
+            "shooting": 33,
+            "passing": 57,
+            "stamina": 75,
+            "defense": 93
+          },
+          "condition": 100
+        },
+        {
+          "id": "eng-16",
+          "name": "트렌트 알렉산더아놀드",
+          "position": "RB",
+          "number": 83,
+          "stats": {
+            "pace": 89,
+            "shooting": 37,
+            "passing": 68,
+            "stamina": 86,
+            "defense": 84
+          },
+          "condition": 90
+        },
+        {
+          "id": "eng-17",
+          "name": "아론 완비사카",
+          "position": "RB",
+          "number": 3,
+          "stats": {
+            "pace": 81,
+            "shooting": 35,
+            "passing": 80,
+            "stamina": 90,
+            "defense": 83
+          },
+          "condition": 91
+        },
+        {
+          "id": "eng-18",
+          "name": "코너 갤러거",
+          "position": "CM",
+          "number": 25,
+          "stats": {
+            "pace": 81,
+            "shooting": 65,
+            "passing": 88,
+            "stamina": 87,
+            "defense": 76
+          },
+          "condition": 87
+        },
+        {
+          "id": "eng-19",
+          "name": "커티스 존스",
+          "position": "CM",
+          "number": 65,
+          "stats": {
+            "pace": 75,
+            "shooting": 64,
+            "passing": 84,
+            "stamina": 86,
+            "defense": 63
+          },
+          "condition": 97
+        },
+        {
+          "id": "eng-20",
+          "name": "이브 비수마",
+          "position": "CDM",
+          "number": 20,
+          "stats": {
+            "pace": 66,
+            "shooting": 60,
+            "passing": 81,
+            "stamina": 95,
+            "defense": 89
+          },
+          "condition": 85
+        },
+        {
+          "id": "eng-21",
+          "name": "필 포든",
+          "position": "CAM",
+          "number": 53,
+          "stats": {
+            "pace": 82,
+            "shooting": 76,
+            "passing": 97,
+            "stamina": 82,
+            "defense": 39
+          },
+          "condition": 91
+        },
+        {
+          "id": "eng-22",
+          "name": "제이든 산초",
+          "position": "LW",
+          "number": 97,
+          "stats": {
+            "pace": 99,
+            "shooting": 84,
+            "passing": 86,
+            "stamina": 86,
+            "defense": 37
+          },
+          "condition": 94
+        },
+        {
+          "id": "eng-23",
+          "name": "마커스 래시포드",
+          "position": "LW",
+          "number": 25,
+          "stats": {
+            "pace": 93,
+            "shooting": 84,
+            "passing": 81,
+            "stamina": 89,
+            "defense": 44
+          },
+          "condition": 91
+        },
+        {
+          "id": "eng-24",
+          "name": "안소니 고든",
+          "position": "RW",
+          "number": 49,
+          "stats": {
+            "pace": 99,
+            "shooting": 92,
+            "passing": 86,
+            "stamina": 89,
+            "defense": 37
+          },
+          "condition": 96
+        },
+        {
+          "id": "eng-25",
+          "name": "이반 토니",
+          "position": "ST",
+          "number": 78,
+          "stats": {
+            "pace": 94,
+            "shooting": 94,
+            "passing": 65,
+            "stamina": 88,
+            "defense": 23
+          },
+          "condition": 84
+        },
+        {
+          "id": "eng-26",
+          "name": "도미닉 솔란케",
+          "position": "ST",
+          "number": 48,
+          "stats": {
+            "pace": 99,
+            "shooting": 92,
+            "passing": 61,
+            "stamina": 85,
+            "defense": 33
+          },
+          "condition": 97
+        }
+      ]
+    },
+    {
+      "id": "ned",
+      "name": "네덜란드",
+      "formation": "4-3-3",
+      "trivia": {
+        "flag": "🇳🇱",
+        "food": [
+          "스트룹와플",
+          "프리카델",
+          "하링(청어절임)"
+        ],
+        "attractions": [
+          "큐켄호프 공원",
+          "잔세스칸스 풍차마을",
+          "암스테르담 운하"
+        ],
+        "tmi": "월드컵 준우승만 3회(1974, 1978, 2010)에 그친 '무관의 제왕'. 오렌지색 유니폼으로 유명해 '오란여 군단'으로 불린다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Amsterdam_Canal.jpg/960px-Amsterdam_Canal.jpg",
+            "caption": "암스테르담 운하"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tulips_and_tree_at_Keukenhof_gardens.jpg/960px-Tulips_and_tree_at_Keukenhof_gardens.jpg",
+            "caption": "큐켄호프 공원"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/The_Windmills_of_Zaanse_Schans%2C_Netherlands.jpg/960px-The_Windmills_of_Zaanse_Schans%2C_Netherlands.jpg",
+            "caption": "잔세스칸스 풍차마을"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/The_windmills_of_Kinderdijk.JPG/960px-The_windmills_of_Kinderdijk.JPG",
+            "caption": "킨데르데이크 풍차"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg/960px-South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg",
+            "caption": "레이크스 박물관 (암스테르담)"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "ned-01",
+          "name": "바르트 페르브루헌",
+          "position": "GK",
+          "number": 98,
+          "stats": {
+            "pace": 44,
+            "shooting": 18,
+            "passing": 44,
+            "stamina": 65,
+            "defense": 79
+          },
+          "condition": 85
+        },
+        {
+          "id": "ned-02",
+          "name": "나탄 아케",
+          "position": "LB",
+          "number": 12,
+          "stats": {
+            "pace": 80,
+            "shooting": 45,
+            "passing": 65,
+            "stamina": 90,
+            "defense": 80
+          },
+          "condition": 87
+        },
+        {
+          "id": "ned-03",
+          "name": "버질 반다이크",
+          "position": "CB",
+          "number": 51,
+          "stats": {
+            "pace": 70,
+            "shooting": 32,
+            "passing": 51,
+            "stamina": 80,
+            "defense": 82
+          },
+          "condition": 96
+        },
+        {
+          "id": "ned-04",
+          "name": "스테판 더프레이",
+          "position": "CB",
+          "number": 29,
+          "stats": {
+            "pace": 67,
+            "shooting": 28,
+            "passing": 63,
+            "stamina": 68,
+            "defense": 87
+          },
+          "condition": 80
+        },
+        {
+          "id": "ned-05",
+          "name": "덴젤 뒴프리스",
+          "position": "RB",
+          "number": 18,
+          "stats": {
+            "pace": 82,
+            "shooting": 34,
+            "passing": 71,
+            "stamina": 89,
+            "defense": 70
+          },
+          "condition": 81
+        },
+        {
+          "id": "ned-06",
+          "name": "프렌키 더용",
+          "position": "CDM",
+          "number": 58,
+          "stats": {
+            "pace": 70,
+            "shooting": 61,
+            "passing": 75,
+            "stamina": 92,
+            "defense": 87
+          },
+          "condition": 99
+        },
+        {
+          "id": "ned-07",
+          "name": "티아니 레인더스",
+          "position": "CM",
+          "number": 20,
+          "stats": {
+            "pace": 66,
+            "shooting": 58,
+            "passing": 76,
+            "stamina": 81,
+            "defense": 62
+          },
+          "condition": 97
+        },
+        {
+          "id": "ned-08",
+          "name": "자비 시몬스",
+          "position": "CM",
+          "number": 16,
+          "stats": {
+            "pace": 80,
+            "shooting": 59,
+            "passing": 86,
+            "stamina": 80,
+            "defense": 65
+          },
+          "condition": 81
+        },
+        {
+          "id": "ned-09",
+          "name": "코디 각포",
+          "position": "LW",
+          "number": 64,
+          "stats": {
+            "pace": 87,
+            "shooting": 85,
+            "passing": 81,
+            "stamina": 72,
+            "defense": 29
+          },
+          "condition": 99
+        },
+        {
+          "id": "ned-10",
+          "name": "멤피스 데파이",
+          "position": "ST",
+          "number": 38,
+          "stats": {
+            "pace": 88,
+            "shooting": 82,
+            "passing": 63,
+            "stamina": 81,
+            "defense": 19
+          },
+          "condition": 93
+        },
+        {
+          "id": "ned-11",
+          "name": "스티븐 베르바인",
+          "position": "RW",
+          "number": 24,
+          "stats": {
+            "pace": 84,
+            "shooting": 83,
+            "passing": 73,
+            "stamina": 81,
+            "defense": 39
+          },
+          "condition": 82
+        },
+        {
+          "id": "ned-12",
+          "name": "유스틴 베일로우",
+          "position": "GK",
+          "number": 61,
+          "stats": {
+            "pace": 52,
+            "shooting": 11,
+            "passing": 57,
+            "stamina": 56,
+            "defense": 89
+          },
+          "condition": 81
+        },
+        {
+          "id": "ned-13",
+          "name": "마르텐 스테켈렌뷔르흐",
+          "position": "GK",
+          "number": 9,
+          "stats": {
+            "pace": 53,
+            "shooting": 15,
+            "passing": 49,
+            "stamina": 56,
+            "defense": 88
+          },
+          "condition": 91
+        },
+        {
+          "id": "ned-14",
+          "name": "유리앙 팀버",
+          "position": "CB",
+          "number": 46,
+          "stats": {
+            "pace": 63,
+            "shooting": 23,
+            "passing": 61,
+            "stamina": 70,
+            "defense": 82
+          },
+          "condition": 97
+        },
+        {
+          "id": "ned-15",
+          "name": "마타이스 더리흐트",
+          "position": "CB",
+          "number": 24,
+          "stats": {
+            "pace": 66,
+            "shooting": 26,
+            "passing": 65,
+            "stamina": 82,
+            "defense": 92
+          },
+          "condition": 84
+        },
+        {
+          "id": "ned-16",
+          "name": "미키 판더벤",
+          "position": "CB",
+          "number": 6,
+          "stats": {
+            "pace": 58,
+            "shooting": 35,
+            "passing": 52,
+            "stamina": 75,
+            "defense": 85
+          },
+          "condition": 86
+        },
+        {
+          "id": "ned-17",
+          "name": "이안 마트선",
+          "position": "LB",
+          "number": 70,
+          "stats": {
+            "pace": 72,
+            "shooting": 41,
+            "passing": 70,
+            "stamina": 85,
+            "defense": 79
+          },
+          "condition": 95
+        },
+        {
+          "id": "ned-18",
+          "name": "예레미 프림퐁",
+          "position": "RB",
+          "number": 7,
+          "stats": {
+            "pace": 80,
+            "shooting": 32,
+            "passing": 67,
+            "stamina": 81,
+            "defense": 78
+          },
+          "condition": 100
+        },
+        {
+          "id": "ned-19",
+          "name": "마르텐 더로온",
+          "position": "CDM",
+          "number": 56,
+          "stats": {
+            "pace": 71,
+            "shooting": 54,
+            "passing": 74,
+            "stamina": 92,
+            "defense": 83
+          },
+          "condition": 92
+        },
+        {
+          "id": "ned-20",
+          "name": "요르디 클라시",
+          "position": "CM",
+          "number": 89,
+          "stats": {
+            "pace": 81,
+            "shooting": 68,
+            "passing": 87,
+            "stamina": 79,
+            "defense": 71
+          },
+          "condition": 95
+        },
+        {
+          "id": "ned-21",
+          "name": "테윈 코프마이너르스",
+          "position": "CM",
+          "number": 11,
+          "stats": {
+            "pace": 78,
+            "shooting": 64,
+            "passing": 79,
+            "stamina": 88,
+            "defense": 69
+          },
+          "condition": 93
+        },
+        {
+          "id": "ned-22",
+          "name": "브라이언 브로베이",
+          "position": "ST",
+          "number": 42,
+          "stats": {
+            "pace": 89,
+            "shooting": 95,
+            "passing": 61,
+            "stamina": 78,
+            "defense": 24
+          },
+          "condition": 83
+        },
+        {
+          "id": "ned-23",
+          "name": "도니엘 말런",
+          "position": "ST",
+          "number": 78,
+          "stats": {
+            "pace": 81,
+            "shooting": 87,
+            "passing": 65,
+            "stamina": 73,
+            "defense": 30
+          },
+          "condition": 93
+        },
+        {
+          "id": "ned-24",
+          "name": "노아 랑",
+          "position": "RW",
+          "number": 94,
+          "stats": {
+            "pace": 86,
+            "shooting": 86,
+            "passing": 78,
+            "stamina": 79,
+            "defense": 27
+          },
+          "condition": 91
+        },
+        {
+          "id": "ned-25",
+          "name": "요슈아 지르크지",
+          "position": "ST",
+          "number": 10,
+          "stats": {
+            "pace": 89,
+            "shooting": 88,
+            "passing": 64,
+            "stamina": 80,
+            "defense": 16
+          },
+          "condition": 100
+        },
+        {
+          "id": "ned-26",
+          "name": "칼빈 스텐헤이스",
+          "position": "CM",
+          "number": 78,
+          "stats": {
+            "pace": 79,
+            "shooting": 67,
+            "passing": 82,
+            "stamina": 76,
+            "defense": 60
+          },
+          "condition": 94
+        }
+      ]
+    },
+    {
+      "id": "ita",
+      "name": "이탈리아",
+      "formation": "4-3-3",
+      "trivia": {
+        "flag": "🇮🇹",
+        "food": [
+          "피자",
+          "파스타",
+          "젤라토"
+        ],
+        "attractions": [
+          "콜로세움",
+          "베네치아 운하",
+          "피사의 사탑"
+        ],
+        "tmi": "월드컵 4회 우승으로 브라질 다음으로 많은 우승 기록을 보유. 특유의 수비 전술 '카테나치오'로 유명하다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+            "caption": "콜로세움 (로마)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Venice_awakes_%2820618763815%29.jpg/960px-Venice_awakes_%2820618763815%29.jpg",
+            "caption": "베네치아 대운하"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg/960px-The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
+            "caption": "피사의 사탑"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Florence_Duomo_from_Michelangelo_hill.jpg/960px-Florence_Duomo_from_Michelangelo_hill.jpg",
+            "caption": "피렌체 두오모"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Amalfi_Coast_%28247891353%29.jpeg/960px-Amalfi_Coast_%28247891353%29.jpeg",
+            "caption": "아말피 해안"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "ita-01",
+          "name": "잔루이지 돈나룸마",
+          "position": "GK",
+          "number": 47,
+          "stats": {
+            "pace": 42,
+            "shooting": 12,
+            "passing": 43,
+            "stamina": 63,
+            "defense": 88
+          },
+          "condition": 92
+        },
+        {
+          "id": "ita-02",
+          "name": "페데리코 디마르코",
+          "position": "LB",
+          "number": 57,
+          "stats": {
+            "pace": 72,
+            "shooting": 35,
+            "passing": 75,
+            "stamina": 82,
+            "defense": 78
+          },
+          "condition": 82
+        },
+        {
+          "id": "ita-03",
+          "name": "알레산드로 바스토니",
+          "position": "CB",
+          "number": 36,
+          "stats": {
+            "pace": 60,
+            "shooting": 32,
+            "passing": 63,
+            "stamina": 76,
+            "defense": 92
+          },
+          "condition": 87
+        },
+        {
+          "id": "ita-04",
+          "name": "리카르도 칼라피오리",
+          "position": "CB",
+          "number": 50,
+          "stats": {
+            "pace": 59,
+            "shooting": 20,
+            "passing": 56,
+            "stamina": 82,
+            "defense": 90
+          },
+          "condition": 97
+        },
+        {
+          "id": "ita-05",
+          "name": "지오반니 디로렌초",
+          "position": "RB",
+          "number": 28,
+          "stats": {
+            "pace": 74,
+            "shooting": 39,
+            "passing": 69,
+            "stamina": 88,
+            "defense": 81
+          },
+          "condition": 99
+        },
+        {
+          "id": "ita-06",
+          "name": "니콜로 바렐라",
+          "position": "CDM",
+          "number": 10,
+          "stats": {
+            "pace": 70,
+            "shooting": 61,
+            "passing": 78,
+            "stamina": 81,
+            "defense": 75
+          },
+          "condition": 94
+        },
+        {
+          "id": "ita-07",
+          "name": "산드로 토날리",
+          "position": "CM",
+          "number": 86,
+          "stats": {
+            "pace": 71,
+            "shooting": 70,
+            "passing": 79,
+            "stamina": 89,
+            "defense": 66
+          },
+          "condition": 91
+        },
+        {
+          "id": "ita-08",
+          "name": "다비데 프라텔시",
+          "position": "CM",
+          "number": 92,
+          "stats": {
+            "pace": 68,
+            "shooting": 65,
+            "passing": 86,
+            "stamina": 90,
+            "defense": 61
+          },
+          "condition": 100
+        },
+        {
+          "id": "ita-09",
+          "name": "페데리코 키에사",
+          "position": "LW",
+          "number": 18,
+          "stats": {
+            "pace": 86,
+            "shooting": 83,
+            "passing": 73,
+            "stamina": 72,
+            "defense": 32
+          },
+          "condition": 87
+        },
+        {
+          "id": "ita-10",
+          "name": "모이세 킨",
+          "position": "ST",
+          "number": 60,
+          "stats": {
+            "pace": 92,
+            "shooting": 89,
+            "passing": 56,
+            "stamina": 74,
+            "defense": 27
+          },
+          "condition": 97
+        },
+        {
+          "id": "ita-11",
+          "name": "마테오 폴리타노",
+          "position": "RW",
+          "number": 92,
+          "stats": {
+            "pace": 86,
+            "shooting": 73,
+            "passing": 68,
+            "stamina": 75,
+            "defense": 38
+          },
+          "condition": 95
+        },
+        {
+          "id": "ita-12",
+          "name": "알렉스 메렛",
+          "position": "GK",
+          "number": 41,
+          "stats": {
+            "pace": 54,
+            "shooting": 16,
+            "passing": 59,
+            "stamina": 58,
+            "defense": 81
+          },
+          "condition": 100
+        },
+        {
+          "id": "ita-13",
+          "name": "미켈레 디그레고리오",
+          "position": "GK",
+          "number": 71,
+          "stats": {
+            "pace": 43,
+            "shooting": 17,
+            "passing": 55,
+            "stamina": 67,
+            "defense": 81
+          },
+          "condition": 100
+        },
+        {
+          "id": "ita-14",
+          "name": "알레산드로 부온지오르노",
+          "position": "CB",
+          "number": 67,
+          "stats": {
+            "pace": 61,
+            "shooting": 24,
+            "passing": 64,
+            "stamina": 67,
+            "defense": 83
+          },
+          "condition": 84
+        },
+        {
+          "id": "ita-15",
+          "name": "잔루카 만치니",
+          "position": "CB",
+          "number": 29,
+          "stats": {
+            "pace": 65,
+            "shooting": 26,
+            "passing": 56,
+            "stamina": 76,
+            "defense": 93
+          },
+          "condition": 91
+        },
+        {
+          "id": "ita-16",
+          "name": "마테오 다르미안",
+          "position": "RB",
+          "number": 17,
+          "stats": {
+            "pace": 81,
+            "shooting": 33,
+            "passing": 69,
+            "stamina": 80,
+            "defense": 74
+          },
+          "condition": 100
+        },
+        {
+          "id": "ita-17",
+          "name": "에메르손 팔미에리",
+          "position": "LB",
+          "number": 22,
+          "stats": {
+            "pace": 81,
+            "shooting": 33,
+            "passing": 66,
+            "stamina": 86,
+            "defense": 70
+          },
+          "condition": 99
+        },
+        {
+          "id": "ita-18",
+          "name": "브라이언 크리스탄테",
+          "position": "CDM",
+          "number": 83,
+          "stats": {
+            "pace": 71,
+            "shooting": 47,
+            "passing": 71,
+            "stamina": 81,
+            "defense": 72
+          },
+          "condition": 98
+        },
+        {
+          "id": "ita-19",
+          "name": "마누엘 로카텔리",
+          "position": "CM",
+          "number": 64,
+          "stats": {
+            "pace": 74,
+            "shooting": 62,
+            "passing": 90,
+            "stamina": 86,
+            "defense": 56
+          },
+          "condition": 100
+        },
+        {
+          "id": "ita-20",
+          "name": "니콜로 로벨라",
+          "position": "CM",
+          "number": 39,
+          "stats": {
+            "pace": 75,
+            "shooting": 65,
+            "passing": 92,
+            "stamina": 80,
+            "defense": 68
+          },
+          "condition": 94
+        },
+        {
+          "id": "ita-21",
+          "name": "지아코모 라스파도리",
+          "position": "ST",
+          "number": 54,
+          "stats": {
+            "pace": 81,
+            "shooting": 93,
+            "passing": 57,
+            "stamina": 71,
+            "defense": 30
+          },
+          "condition": 95
+        },
+        {
+          "id": "ita-22",
+          "name": "마테오 레테갈로",
+          "position": "ST",
+          "number": 41,
+          "stats": {
+            "pace": 87,
+            "shooting": 85,
+            "passing": 66,
+            "stamina": 79,
+            "defense": 19
+          },
+          "condition": 90
+        },
+        {
+          "id": "ita-23",
+          "name": "니콜로 자니올로",
+          "position": "RW",
+          "number": 66,
+          "stats": {
+            "pace": 95,
+            "shooting": 83,
+            "passing": 79,
+            "stamina": 73,
+            "defense": 37
+          },
+          "condition": 97
+        },
+        {
+          "id": "ita-24",
+          "name": "리카르도 오르솔리니",
+          "position": "RW",
+          "number": 35,
+          "stats": {
+            "pace": 85,
+            "shooting": 82,
+            "passing": 73,
+            "stamina": 79,
+            "defense": 29
+          },
+          "condition": 94
+        },
+        {
+          "id": "ita-25",
+          "name": "스테파노 센시",
+          "position": "CAM",
+          "number": 50,
+          "stats": {
+            "pace": 79,
+            "shooting": 70,
+            "passing": 81,
+            "stamina": 69,
+            "defense": 45
+          },
+          "condition": 99
+        },
+        {
+          "id": "ita-26",
+          "name": "로렌초 펠레그리니",
+          "position": "CAM",
+          "number": 42,
+          "stats": {
+            "pace": 85,
+            "shooting": 73,
+            "passing": 93,
+            "stamina": 84,
+            "defense": 41
+          },
+          "condition": 98
+        }
+      ]
+    },
+    {
+      "id": "bel",
+      "name": "벨기에",
+      "formation": "3-4-3",
+      "trivia": {
+        "flag": "🇧🇪",
+        "food": [
+          "와플",
+          "초콜릿",
+          "감자튀김(프리트)"
+        ],
+        "attractions": [
+          "그랑 플라스",
+          "아토미움",
+          "브뤼헤 운하 마을"
+        ],
+        "tmi": "2018 월드컵에서 '골든 제너레이션'으로 불리며 3위를 차지, 역대 최고 성적을 냈다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Atomium_Brussel.jpg/960px-Atomium_Brussel.jpg",
+            "caption": "아토미움 (브뤼셀)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bruges_canal.jpg/960px-Bruges_canal.jpg",
+            "caption": "브뤼헤 운하 마을"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Edificios_en_la_Grand-Place%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_184-186_HDR.jpg/960px-Edificios_en_la_Grand-Place%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_184-186_HDR.jpg",
+            "caption": "그랑 플라스 (브뤼셀)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cathedral_Antwerp_July_2015-1.jpg/960px-Cathedral_Antwerp_July_2015-1.jpg",
+            "caption": "안트베르펜 성모 대성당"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/1007_Graslei%2C_Clock_tower_of_the_Post_Office%2C_Church_of_Saint-Nicolas_in_Ghent_and_Belfry_of_Ghent_Photo_by_Giles_Laurent.jpg/960px-1007_Graslei%2C_Clock_tower_of_the_Post_Office%2C_Church_of_Saint-Nicolas_in_Ghent_and_Belfry_of_Ghent_Photo_by_Giles_Laurent.jpg",
+            "caption": "겐트 종탑"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "bel-01",
+          "name": "코엔 카스텔스",
+          "position": "GK",
+          "number": 64,
+          "stats": {
+            "pace": 51,
+            "shooting": 13,
+            "passing": 46,
+            "stamina": 71,
+            "defense": 91
+          },
+          "condition": 89
+        },
+        {
+          "id": "bel-02",
+          "name": "얀 베르통언",
+          "position": "CB",
+          "number": 59,
+          "stats": {
+            "pace": 71,
+            "shooting": 20,
+            "passing": 53,
+            "stamina": 79,
+            "defense": 90
+          },
+          "condition": 87
+        },
+        {
+          "id": "bel-03",
+          "name": "웃 파스",
+          "position": "CB",
+          "number": 64,
+          "stats": {
+            "pace": 62,
+            "shooting": 32,
+            "passing": 52,
+            "stamina": 67,
+            "defense": 86
+          },
+          "condition": 99
+        },
+        {
+          "id": "bel-04",
+          "name": "아르튀르 테아테",
+          "position": "CB",
+          "number": 18,
+          "stats": {
+            "pace": 71,
+            "shooting": 30,
+            "passing": 51,
+            "stamina": 69,
+            "defense": 88
+          },
+          "condition": 88
+        },
+        {
+          "id": "bel-05",
+          "name": "티모시 카스타뉴",
+          "position": "LB",
+          "number": 7,
+          "stats": {
+            "pace": 83,
+            "shooting": 43,
+            "passing": 72,
+            "stamina": 76,
+            "defense": 79
+          },
+          "condition": 98
+        },
+        {
+          "id": "bel-06",
+          "name": "토마스 뮈니에",
+          "position": "RB",
+          "number": 65,
+          "stats": {
+            "pace": 78,
+            "shooting": 42,
+            "passing": 70,
+            "stamina": 78,
+            "defense": 79
+          },
+          "condition": 94
+        },
+        {
+          "id": "bel-07",
+          "name": "아마두 오나나",
+          "position": "CDM",
+          "number": 48,
+          "stats": {
+            "pace": 69,
+            "shooting": 49,
+            "passing": 75,
+            "stamina": 81,
+            "defense": 84
+          },
+          "condition": 90
+        },
+        {
+          "id": "bel-08",
+          "name": "유리 틸레만스",
+          "position": "CM",
+          "number": 65,
+          "stats": {
+            "pace": 78,
+            "shooting": 60,
+            "passing": 83,
+            "stamina": 86,
+            "defense": 68
+          },
+          "condition": 81
+        },
+        {
+          "id": "bel-09",
+          "name": "야닉 카라스코",
+          "position": "LW",
+          "number": 61,
+          "stats": {
+            "pace": 84,
+            "shooting": 72,
+            "passing": 70,
+            "stamina": 83,
+            "defense": 36
+          },
+          "condition": 96
+        },
+        {
+          "id": "bel-10",
+          "name": "로멜루 루카쿠",
+          "position": "ST",
+          "number": 21,
+          "stats": {
+            "pace": 87,
+            "shooting": 84,
+            "passing": 60,
+            "stamina": 74,
+            "defense": 26
+          },
+          "condition": 92
+        },
+        {
+          "id": "bel-11",
+          "name": "케빈 더브라위너",
+          "position": "RW",
+          "number": 91,
+          "stats": {
+            "pace": 93,
+            "shooting": 81,
+            "passing": 76,
+            "stamina": 80,
+            "defense": 41
+          },
+          "condition": 98
+        },
+        {
+          "id": "bel-12",
+          "name": "시몽 미뇰레",
+          "position": "GK",
+          "number": 87,
+          "stats": {
+            "pace": 50,
+            "shooting": 17,
+            "passing": 41,
+            "stamina": 67,
+            "defense": 87
+          },
+          "condition": 83
+        },
+        {
+          "id": "bel-13",
+          "name": "마츠 셀스",
+          "position": "GK",
+          "number": 34,
+          "stats": {
+            "pace": 54,
+            "shooting": 19,
+            "passing": 50,
+            "stamina": 56,
+            "defense": 92
+          },
+          "condition": 100
+        },
+        {
+          "id": "bel-14",
+          "name": "제노 드바스트",
+          "position": "CB",
+          "number": 81,
+          "stats": {
+            "pace": 63,
+            "shooting": 21,
+            "passing": 66,
+            "stamina": 71,
+            "defense": 90
+          },
+          "condition": 99
+        },
+        {
+          "id": "bel-15",
+          "name": "한너스 델크루아",
+          "position": "CB",
+          "number": 90,
+          "stats": {
+            "pace": 68,
+            "shooting": 24,
+            "passing": 58,
+            "stamina": 67,
+            "defense": 91
+          },
+          "condition": 83
+        },
+        {
+          "id": "bel-16",
+          "name": "세바스티안 보르나우",
+          "position": "CB",
+          "number": 20,
+          "stats": {
+            "pace": 62,
+            "shooting": 20,
+            "passing": 65,
+            "stamina": 76,
+            "defense": 88
+          },
+          "condition": 93
+        },
+        {
+          "id": "bel-17",
+          "name": "레안더르 덴돈커르",
+          "position": "CDM",
+          "number": 91,
+          "stats": {
+            "pace": 67,
+            "shooting": 59,
+            "passing": 87,
+            "stamina": 91,
+            "defense": 72
+          },
+          "condition": 84
+        },
+        {
+          "id": "bel-18",
+          "name": "아르너 엥엘스",
+          "position": "CM",
+          "number": 41,
+          "stats": {
+            "pace": 72,
+            "shooting": 66,
+            "passing": 92,
+            "stamina": 85,
+            "defense": 68
+          },
+          "condition": 85
+        },
+        {
+          "id": "bel-19",
+          "name": "샤를 더케텔라러",
+          "position": "RW",
+          "number": 79,
+          "stats": {
+            "pace": 91,
+            "shooting": 82,
+            "passing": 78,
+            "stamina": 82,
+            "defense": 34
+          },
+          "condition": 95
+        },
+        {
+          "id": "bel-20",
+          "name": "로이스 오펜다",
+          "position": "ST",
+          "number": 29,
+          "stats": {
+            "pace": 83,
+            "shooting": 85,
+            "passing": 64,
+            "stamina": 78,
+            "defense": 24
+          },
+          "condition": 89
+        },
+        {
+          "id": "bel-21",
+          "name": "아드난 야누자이",
+          "position": "RW",
+          "number": 41,
+          "stats": {
+            "pace": 96,
+            "shooting": 81,
+            "passing": 72,
+            "stamina": 83,
+            "defense": 41
+          },
+          "condition": 95
+        },
+        {
+          "id": "bel-22",
+          "name": "알렉시스 사엘레만스",
+          "position": "RW",
+          "number": 51,
+          "stats": {
+            "pace": 89,
+            "shooting": 80,
+            "passing": 75,
+            "stamina": 72,
+            "defense": 38
+          },
+          "condition": 91
+        },
+        {
+          "id": "bel-23",
+          "name": "크리스티안 벤테케",
+          "position": "ST",
+          "number": 37,
+          "stats": {
+            "pace": 92,
+            "shooting": 94,
+            "passing": 60,
+            "stamina": 73,
+            "defense": 16
+          },
+          "condition": 82
+        },
+        {
+          "id": "bel-24",
+          "name": "드리스 메르턴스",
+          "position": "CAM",
+          "number": 28,
+          "stats": {
+            "pace": 83,
+            "shooting": 81,
+            "passing": 90,
+            "stamina": 73,
+            "defense": 51
+          },
+          "condition": 86
+        },
+        {
+          "id": "bel-25",
+          "name": "나체르 샤들리",
+          "position": "RB",
+          "number": 32,
+          "stats": {
+            "pace": 80,
+            "shooting": 39,
+            "passing": 65,
+            "stamina": 78,
+            "defense": 73
+          },
+          "condition": 81
+        },
+        {
+          "id": "bel-26",
+          "name": "조르단 루카쿠",
+          "position": "LB",
+          "number": 43,
+          "stats": {
+            "pace": 79,
+            "shooting": 38,
+            "passing": 62,
+            "stamina": 78,
+            "defense": 80
+          },
+          "condition": 95
+        }
+      ]
+    },
+    {
+      "id": "cro",
+      "name": "크로아티아",
+      "formation": "4-2-3-1",
+      "trivia": {
+        "flag": "🇭🇷",
+        "food": [
+          "체바피",
+          "슈트루클리",
+          "파슈티차다"
+        ],
+        "attractions": [
+          "두브로브니크 성벽",
+          "플리트비체 호수",
+          "디오클레티아누스 궁전"
+        ],
+        "tmi": "2018 월드컵 준우승, 2022 월드컵 3위. 인구 400만의 작은 나라지만 세계적인 축구 강국이다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Rovinj_Old_Town.jpg/960px-Rovinj_Old_Town.jpg",
+            "caption": "로비니 구시가지"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tram_Ban_Josip_Jelacic_Square_in_Zagreb%2C_Croatia.jpg/960px-Tram_Ban_Josip_Jelacic_Square_in_Zagreb%2C_Croatia.jpg",
+            "caption": "반 옐라치치 광장 (자그레브)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/View_of_Diocletian%27s_Palace%2C_Split_01.jpg/960px-View_of_Diocletian%27s_Palace%2C_Split_01.jpg",
+            "caption": "디오클레티아누스 궁전 (스플리트)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Steep_coast_near_the_city_wall_in_the_Old_Town_of_Dubrovnik%2C_Croatia_%2848613191222%29.jpg/960px-Steep_coast_near_the_city_wall_in_the_Old_Town_of_Dubrovnik%2C_Croatia_%2848613191222%29.jpg",
+            "caption": "두브로브니크 성벽 도시"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Waterfall_everywhere_%28740491032%29.jpg/960px-Waterfall_everywhere_%28740491032%29.jpg",
+            "caption": "플리트비체 호수 국립공원"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "cro-01",
+          "name": "도미니크 리바코비치",
+          "position": "GK",
+          "number": 53,
+          "stats": {
+            "pace": 44,
+            "shooting": 20,
+            "passing": 45,
+            "stamina": 56,
+            "defense": 82
+          },
+          "condition": 100
+        },
+        {
+          "id": "cro-02",
+          "name": "보르나 소사",
+          "position": "LB",
+          "number": 42,
+          "stats": {
+            "pace": 87,
+            "shooting": 46,
+            "passing": 67,
+            "stamina": 89,
+            "defense": 75
+          },
+          "condition": 89
+        },
+        {
+          "id": "cro-03",
+          "name": "요슈코 그바르디올",
+          "position": "CB",
+          "number": 54,
+          "stats": {
+            "pace": 57,
+            "shooting": 22,
+            "passing": 58,
+            "stamina": 67,
+            "defense": 84
+          },
+          "condition": 85
+        },
+        {
+          "id": "cro-04",
+          "name": "요시프 슈탈로",
+          "position": "CB",
+          "number": 38,
+          "stats": {
+            "pace": 57,
+            "shooting": 33,
+            "passing": 66,
+            "stamina": 71,
+            "defense": 93
+          },
+          "condition": 81
+        },
+        {
+          "id": "cro-05",
+          "name": "요시프 유라노비치",
+          "position": "RB",
+          "number": 59,
+          "stats": {
+            "pace": 71,
+            "shooting": 40,
+            "passing": 64,
+            "stamina": 82,
+            "defense": 75
+          },
+          "condition": 100
+        },
+        {
+          "id": "cro-06",
+          "name": "마르셀로 브로조비치",
+          "position": "CDM",
+          "number": 15,
+          "stats": {
+            "pace": 76,
+            "shooting": 50,
+            "passing": 86,
+            "stamina": 84,
+            "defense": 78
+          },
+          "condition": 90
+        },
+        {
+          "id": "cro-07",
+          "name": "마테오 코바치치",
+          "position": "CDM",
+          "number": 2,
+          "stats": {
+            "pace": 66,
+            "shooting": 60,
+            "passing": 80,
+            "stamina": 91,
+            "defense": 76
+          },
+          "condition": 90
+        },
+        {
+          "id": "cro-08",
+          "name": "루카 모드리치",
+          "position": "CAM",
+          "number": 55,
+          "stats": {
+            "pace": 81,
+            "shooting": 72,
+            "passing": 82,
+            "stamina": 79,
+            "defense": 48
+          },
+          "condition": 96
+        },
+        {
+          "id": "cro-09",
+          "name": "이반 페리시치",
+          "position": "LW",
+          "number": 24,
+          "stats": {
+            "pace": 89,
+            "shooting": 73,
+            "passing": 79,
+            "stamina": 82,
+            "defense": 29
+          },
+          "condition": 84
+        },
+        {
+          "id": "cro-10",
+          "name": "안드레이 크라마리치",
+          "position": "ST",
+          "number": 50,
+          "stats": {
+            "pace": 87,
+            "shooting": 87,
+            "passing": 63,
+            "stamina": 69,
+            "defense": 23
+          },
+          "condition": 87
+        },
+        {
+          "id": "cro-11",
+          "name": "니콜라 블라시치",
+          "position": "RW",
+          "number": 34,
+          "stats": {
+            "pace": 91,
+            "shooting": 80,
+            "passing": 76,
+            "stamina": 75,
+            "defense": 26
+          },
+          "condition": 100
+        },
+        {
+          "id": "cro-12",
+          "name": "이비차 이비치",
+          "position": "GK",
+          "number": 40,
+          "stats": {
+            "pace": 52,
+            "shooting": 13,
+            "passing": 42,
+            "stamina": 59,
+            "defense": 91
+          },
+          "condition": 85
+        },
+        {
+          "id": "cro-13",
+          "name": "다리요 스르나",
+          "position": "RB",
+          "number": 48,
+          "stats": {
+            "pace": 84,
+            "shooting": 40,
+            "passing": 64,
+            "stamina": 87,
+            "defense": 75
+          },
+          "condition": 99
+        },
+        {
+          "id": "cro-14",
+          "name": "베드란 초를루카",
+          "position": "CB",
+          "number": 59,
+          "stats": {
+            "pace": 63,
+            "shooting": 28,
+            "passing": 55,
+            "stamina": 82,
+            "defense": 84
+          },
+          "condition": 99
+        },
+        {
+          "id": "cro-15",
+          "name": "도마고이 비다",
+          "position": "CB",
+          "number": 32,
+          "stats": {
+            "pace": 67,
+            "shooting": 34,
+            "passing": 66,
+            "stamina": 72,
+            "defense": 94
+          },
+          "condition": 99
+        },
+        {
+          "id": "cro-16",
+          "name": "시메 브르살랴코",
+          "position": "RB",
+          "number": 8,
+          "stats": {
+            "pace": 73,
+            "shooting": 45,
+            "passing": 72,
+            "stamina": 78,
+            "defense": 69
+          },
+          "condition": 97
+        },
+        {
+          "id": "cro-17",
+          "name": "이반 라키티치",
+          "position": "CM",
+          "number": 15,
+          "stats": {
+            "pace": 72,
+            "shooting": 60,
+            "passing": 82,
+            "stamina": 82,
+            "defense": 70
+          },
+          "condition": 86
+        },
+        {
+          "id": "cro-18",
+          "name": "미슬라브 오르시치",
+          "position": "RW",
+          "number": 8,
+          "stats": {
+            "pace": 95,
+            "shooting": 87,
+            "passing": 68,
+            "stamina": 86,
+            "defense": 40
+          },
+          "condition": 94
+        },
+        {
+          "id": "cro-19",
+          "name": "브루노 페트코비치",
+          "position": "ST",
+          "number": 72,
+          "stats": {
+            "pace": 82,
+            "shooting": 90,
+            "passing": 69,
+            "stamina": 76,
+            "defense": 16
+          },
+          "condition": 94
+        },
+        {
+          "id": "cro-20",
+          "name": "마리오 만주키치",
+          "position": "ST",
+          "number": 51,
+          "stats": {
+            "pace": 90,
+            "shooting": 94,
+            "passing": 65,
+            "stamina": 81,
+            "defense": 15
+          },
+          "condition": 88
+        },
+        {
+          "id": "cro-21",
+          "name": "로브로 즈보나레크",
+          "position": "CAM",
+          "number": 55,
+          "stats": {
+            "pace": 71,
+            "shooting": 72,
+            "passing": 89,
+            "stamina": 70,
+            "defense": 37
+          },
+          "condition": 91
+        },
+        {
+          "id": "cro-22",
+          "name": "마르틴 에를리치",
+          "position": "CB",
+          "number": 37,
+          "stats": {
+            "pace": 58,
+            "shooting": 21,
+            "passing": 53,
+            "stamina": 82,
+            "defense": 82
+          },
+          "condition": 93
+        },
+        {
+          "id": "cro-23",
+          "name": "요시프 스타니시치",
+          "position": "RB",
+          "number": 58,
+          "stats": {
+            "pace": 76,
+            "shooting": 35,
+            "passing": 74,
+            "stamina": 82,
+            "defense": 79
+          },
+          "condition": 92
+        },
+        {
+          "id": "cro-24",
+          "name": "안테 레비치",
+          "position": "ST",
+          "number": 16,
+          "stats": {
+            "pace": 86,
+            "shooting": 83,
+            "passing": 60,
+            "stamina": 80,
+            "defense": 27
+          },
+          "condition": 85
+        },
+        {
+          "id": "cro-25",
+          "name": "데얀 로브렌",
+          "position": "CB",
+          "number": 3,
+          "stats": {
+            "pace": 68,
+            "shooting": 24,
+            "passing": 58,
+            "stamina": 66,
+            "defense": 94
+          },
+          "condition": 89
+        },
+        {
+          "id": "cro-26",
+          "name": "안테 부디미르",
+          "position": "ST",
+          "number": 30,
+          "stats": {
+            "pace": 87,
+            "shooting": 92,
+            "passing": 69,
+            "stamina": 78,
+            "defense": 28
+          },
+          "condition": 87
+        }
+      ]
+    },
+    {
+      "id": "uru",
+      "name": "우루과이",
+      "formation": "4-4-2",
+      "trivia": {
+        "flag": "🇺🇾",
+        "food": [
+          "아사도",
+          "초리판",
+          "둘세 데 레체"
+        ],
+        "attractions": [
+          "몬테비데오 구시가지",
+          "푼타델에스테 해변",
+          "센테나리오 경기장"
+        ],
+        "tmi": "1930년 제1회 월드컵 개최국이자 초대 우승국. 인구는 340만 명에 불과하지만 월드컵 2회 우승을 자랑한다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Colonia_del_Sacramento_Uruguay.jpg/960px-Colonia_del_Sacramento_Uruguay.jpg",
+            "caption": "콜로니아 델 사크라멘토"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/960px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+            "caption": "센테나리오 경기장 (몬테비데오)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/La_mano_de_Punta_del_Este.JPG/960px-La_mano_de_Punta_del_Este.JPG",
+            "caption": "라 마노 조각상 (푼타델에스테)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Montevideo_aerial.jpg/960px-Montevideo_aerial.jpg",
+            "caption": "몬테비데오 전경"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Punta_del_Este%2C_Uruguay.jpg/960px-Punta_del_Este%2C_Uruguay.jpg",
+            "caption": "푼타델에스테 해변"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "uru-01",
+          "name": "세르히오 로체트",
+          "position": "GK",
+          "number": 93,
+          "stats": {
+            "pace": 51,
+            "shooting": 14,
+            "passing": 42,
+            "stamina": 60,
+            "defense": 77
+          },
+          "condition": 83
+        },
+        {
+          "id": "uru-02",
+          "name": "마티아스 올리베라",
+          "position": "LB",
+          "number": 9,
+          "stats": {
+            "pace": 67,
+            "shooting": 41,
+            "passing": 57,
+            "stamina": 74,
+            "defense": 67
+          },
+          "condition": 83
+        },
+        {
+          "id": "uru-03",
+          "name": "호세 히메네스",
+          "position": "CB",
+          "number": 6,
+          "stats": {
+            "pace": 53,
+            "shooting": 32,
+            "passing": 48,
+            "stamina": 68,
+            "defense": 86
+          },
+          "condition": 92
+        },
+        {
+          "id": "uru-04",
+          "name": "로날드 아라우호",
+          "position": "CB",
+          "number": 65,
+          "stats": {
+            "pace": 66,
+            "shooting": 26,
+            "passing": 53,
+            "stamina": 63,
+            "defense": 78
+          },
+          "condition": 89
+        },
+        {
+          "id": "uru-05",
+          "name": "마티아스 비냐",
+          "position": "RB",
+          "number": 19,
+          "stats": {
+            "pace": 73,
+            "shooting": 38,
+            "passing": 66,
+            "stamina": 74,
+            "defense": 70
+          },
+          "condition": 96
+        },
+        {
+          "id": "uru-06",
+          "name": "로드리고 벤탄쿠르",
+          "position": "CM",
+          "number": 72,
+          "stats": {
+            "pace": 68,
+            "shooting": 65,
+            "passing": 80,
+            "stamina": 75,
+            "defense": 53
+          },
+          "condition": 98
+        },
+        {
+          "id": "uru-07",
+          "name": "페데리코 발베르데",
+          "position": "CM",
+          "number": 83,
+          "stats": {
+            "pace": 66,
+            "shooting": 65,
+            "passing": 86,
+            "stamina": 71,
+            "defense": 63
+          },
+          "condition": 92
+        },
+        {
+          "id": "uru-08",
+          "name": "니콜라스 데 라 크루스",
+          "position": "LW",
+          "number": 39,
+          "stats": {
+            "pace": 89,
+            "shooting": 76,
+            "passing": 74,
+            "stamina": 72,
+            "defense": 28
+          },
+          "condition": 92
+        },
+        {
+          "id": "uru-09",
+          "name": "파쿤도 펠리스트리",
+          "position": "RW",
+          "number": 39,
+          "stats": {
+            "pace": 80,
+            "shooting": 81,
+            "passing": 68,
+            "stamina": 79,
+            "defense": 30
+          },
+          "condition": 84
+        },
+        {
+          "id": "uru-10",
+          "name": "다르윈 누녜스",
+          "position": "ST",
+          "number": 54,
+          "stats": {
+            "pace": 86,
+            "shooting": 83,
+            "passing": 53,
+            "stamina": 72,
+            "defense": 27
+          },
+          "condition": 97
+        },
+        {
+          "id": "uru-11",
+          "name": "루이스 수아레스",
+          "position": "ST",
+          "number": 27,
+          "stats": {
+            "pace": 82,
+            "shooting": 78,
+            "passing": 64,
+            "stamina": 67,
+            "defense": 22
+          },
+          "condition": 90
+        },
+        {
+          "id": "uru-12",
+          "name": "마르틴 캄파냐",
+          "position": "GK",
+          "number": 7,
+          "stats": {
+            "pace": 40,
+            "shooting": 16,
+            "passing": 48,
+            "stamina": 54,
+            "defense": 77
+          },
+          "condition": 88
+        },
+        {
+          "id": "uru-13",
+          "name": "세바스티안 소사",
+          "position": "GK",
+          "number": 25,
+          "stats": {
+            "pace": 49,
+            "shooting": 19,
+            "passing": 56,
+            "stamina": 53,
+            "defense": 73
+          },
+          "condition": 98
+        },
+        {
+          "id": "uru-14",
+          "name": "디에고 고딘",
+          "position": "CB",
+          "number": 2,
+          "stats": {
+            "pace": 58,
+            "shooting": 33,
+            "passing": 53,
+            "stamina": 71,
+            "defense": 80
+          },
+          "condition": 86
+        },
+        {
+          "id": "uru-15",
+          "name": "세바스티안 코아테스",
+          "position": "CB",
+          "number": 78,
+          "stats": {
+            "pace": 58,
+            "shooting": 22,
+            "passing": 62,
+            "stamina": 68,
+            "defense": 86
+          },
+          "condition": 86
+        },
+        {
+          "id": "uru-16",
+          "name": "루카스 토레이라",
+          "position": "CDM",
+          "number": 49,
+          "stats": {
+            "pace": 68,
+            "shooting": 49,
+            "passing": 76,
+            "stamina": 86,
+            "defense": 75
+          },
+          "condition": 94
+        },
+        {
+          "id": "uru-17",
+          "name": "마누엘 우가르테",
+          "position": "CDM",
+          "number": 60,
+          "stats": {
+            "pace": 67,
+            "shooting": 51,
+            "passing": 74,
+            "stamina": 79,
+            "defense": 81
+          },
+          "condition": 83
+        },
+        {
+          "id": "uru-18",
+          "name": "조나탄 로드리게스",
+          "position": "ST",
+          "number": 27,
+          "stats": {
+            "pace": 86,
+            "shooting": 86,
+            "passing": 66,
+            "stamina": 76,
+            "defense": 24
+          },
+          "condition": 91
+        },
+        {
+          "id": "uru-19",
+          "name": "크리스티안 스투아니",
+          "position": "ST",
+          "number": 95,
+          "stats": {
+            "pace": 79,
+            "shooting": 82,
+            "passing": 53,
+            "stamina": 73,
+            "defense": 21
+          },
+          "condition": 84
+        },
+        {
+          "id": "uru-20",
+          "name": "브라이안 로드리게스",
+          "position": "LW",
+          "number": 26,
+          "stats": {
+            "pace": 78,
+            "shooting": 74,
+            "passing": 74,
+            "stamina": 70,
+            "defense": 28
+          },
+          "condition": 90
+        },
+        {
+          "id": "uru-21",
+          "name": "아구스틴 카노비아",
+          "position": "RW",
+          "number": 33,
+          "stats": {
+            "pace": 81,
+            "shooting": 78,
+            "passing": 68,
+            "stamina": 73,
+            "defense": 33
+          },
+          "condition": 95
+        },
+        {
+          "id": "uru-22",
+          "name": "막시 고메스",
+          "position": "ST",
+          "number": 94,
+          "stats": {
+            "pace": 85,
+            "shooting": 86,
+            "passing": 66,
+            "stamina": 71,
+            "defense": 19
+          },
+          "condition": 91
+        },
+        {
+          "id": "uru-23",
+          "name": "마르틴 카세레스",
+          "position": "RB",
+          "number": 68,
+          "stats": {
+            "pace": 71,
+            "shooting": 32,
+            "passing": 71,
+            "stamina": 73,
+            "defense": 63
+          },
+          "condition": 81
+        },
+        {
+          "id": "uru-24",
+          "name": "지오르지안 데 아라스카에타",
+          "position": "CAM",
+          "number": 18,
+          "stats": {
+            "pace": 68,
+            "shooting": 63,
+            "passing": 86,
+            "stamina": 65,
+            "defense": 46
+          },
+          "condition": 100
+        },
+        {
+          "id": "uru-25",
+          "name": "알바로 페레이라",
+          "position": "LB",
+          "number": 65,
+          "stats": {
+            "pace": 73,
+            "shooting": 30,
+            "passing": 61,
+            "stamina": 71,
+            "defense": 67
+          },
+          "condition": 94
+        },
+        {
+          "id": "uru-26",
+          "name": "기예르모 바레아",
+          "position": "RB",
+          "number": 3,
+          "stats": {
+            "pace": 77,
+            "shooting": 29,
+            "passing": 71,
+            "stamina": 81,
+            "defense": 76
+          },
+          "condition": 80
+        }
+      ]
+    },
+    {
+      "id": "mar",
+      "name": "모로코",
+      "formation": "4-2-3-1",
+      "trivia": {
+        "flag": "🇲🇦",
+        "food": [
+          "타진",
+          "쿠스쿠스",
+          "민트차"
+        ],
+        "attractions": [
+          "마라케시 구시가지",
+          "사하라 사막",
+          "하산 2세 모스크"
+        ],
+        "tmi": "2022 월드컵에서 아프리카 국가 최초로 4강에 진출한 '아틀라스의 사자들'.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Chefchaouen_Medina.jpg/960px-Chefchaouen_Medina.jpg",
+            "caption": "셰프샤우엔 블루시티"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Fes-el-Bali_%28Old_Medina%29%2C_Fes_%286218464334%29.jpg",
+            "caption": "페스 구시가지"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/JEMAA_EL_FNA_SQUARE_MARRAKECH_MOROCCO_APRIL_2013_%288752598863%29.jpg/960px-JEMAA_EL_FNA_SQUARE_MARRAKECH_MOROCCO_APRIL_2013_%288752598863%29.jpg",
+            "caption": "마라케시 제마 엘프나 광장"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Hassan_II_Mosque_-_general_framing%2C_Casablanca%2C_Morocco.jpg/960px-Hassan_II_Mosque_-_general_framing%2C_Casablanca%2C_Morocco.jpg",
+            "caption": "하산 2세 모스크 (카사블랑카)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Sahara_Desert%2C_Morocco_-_51830427381.jpg/960px-Sahara_Desert%2C_Morocco_-_51830427381.jpg",
+            "caption": "사하라 사막"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "mar-01",
+          "name": "야신 부누",
+          "position": "GK",
+          "number": 3,
+          "stats": {
+            "pace": 50,
+            "shooting": 10,
+            "passing": 38,
+            "stamina": 60,
+            "defense": 80
+          },
+          "condition": 96
+        },
+        {
+          "id": "mar-02",
+          "name": "누사이르 마즈라위",
+          "position": "LB",
+          "number": 31,
+          "stats": {
+            "pace": 79,
+            "shooting": 33,
+            "passing": 60,
+            "stamina": 72,
+            "defense": 66
+          },
+          "condition": 86
+        },
+        {
+          "id": "mar-03",
+          "name": "로맹 사이스",
+          "position": "CB",
+          "number": 48,
+          "stats": {
+            "pace": 60,
+            "shooting": 29,
+            "passing": 55,
+            "stamina": 73,
+            "defense": 77
+          },
+          "condition": 92
+        },
+        {
+          "id": "mar-04",
+          "name": "나예프 아게르드",
+          "position": "CB",
+          "number": 11,
+          "stats": {
+            "pace": 66,
+            "shooting": 26,
+            "passing": 54,
+            "stamina": 70,
+            "defense": 86
+          },
+          "condition": 100
+        },
+        {
+          "id": "mar-05",
+          "name": "아슈라프 하키미",
+          "position": "RB",
+          "number": 71,
+          "stats": {
+            "pace": 67,
+            "shooting": 30,
+            "passing": 68,
+            "stamina": 77,
+            "defense": 73
+          },
+          "condition": 95
+        },
+        {
+          "id": "mar-06",
+          "name": "아즈딘 우나히",
+          "position": "CDM",
+          "number": 56,
+          "stats": {
+            "pace": 58,
+            "shooting": 43,
+            "passing": 71,
+            "stamina": 75,
+            "defense": 81
+          },
+          "condition": 100
+        },
+        {
+          "id": "mar-07",
+          "name": "소피안 암라바트",
+          "position": "CDM",
+          "number": 89,
+          "stats": {
+            "pace": 66,
+            "shooting": 46,
+            "passing": 67,
+            "stamina": 77,
+            "defense": 72
+          },
+          "condition": 98
+        },
+        {
+          "id": "mar-08",
+          "name": "하킴 지예시",
+          "position": "CAM",
+          "number": 88,
+          "stats": {
+            "pace": 81,
+            "shooting": 69,
+            "passing": 74,
+            "stamina": 78,
+            "defense": 35
+          },
+          "condition": 88
+        },
+        {
+          "id": "mar-09",
+          "name": "소피안 부프알",
+          "position": "LW",
+          "number": 3,
+          "stats": {
+            "pace": 86,
+            "shooting": 67,
+            "passing": 66,
+            "stamina": 80,
+            "defense": 33
+          },
+          "condition": 86
+        },
+        {
+          "id": "mar-10",
+          "name": "유세프 엔네시리",
+          "position": "ST",
+          "number": 39,
+          "stats": {
+            "pace": 83,
+            "shooting": 78,
+            "passing": 64,
+            "stamina": 78,
+            "defense": 16
+          },
+          "condition": 85
+        },
+        {
+          "id": "mar-11",
+          "name": "자카리아 아부흘랄",
+          "position": "RW",
+          "number": 50,
+          "stats": {
+            "pace": 86,
+            "shooting": 73,
+            "passing": 73,
+            "stamina": 76,
+            "defense": 33
+          },
+          "condition": 84
+        },
+        {
+          "id": "mar-12",
+          "name": "무닐 모하메디",
+          "position": "GK",
+          "number": 56,
+          "stats": {
+            "pace": 40,
+            "shooting": 17,
+            "passing": 48,
+            "stamina": 53,
+            "defense": 74
+          },
+          "condition": 87
+        },
+        {
+          "id": "mar-13",
+          "name": "아흐메드 레다 타그나우티",
+          "position": "GK",
+          "number": 4,
+          "stats": {
+            "pace": 40,
+            "shooting": 14,
+            "passing": 56,
+            "stamina": 64,
+            "defense": 81
+          },
+          "condition": 100
+        },
+        {
+          "id": "mar-14",
+          "name": "자와드 엘 야미크",
+          "position": "CB",
+          "number": 71,
+          "stats": {
+            "pace": 60,
+            "shooting": 32,
+            "passing": 62,
+            "stamina": 68,
+            "defense": 81
+          },
+          "condition": 92
+        },
+        {
+          "id": "mar-15",
+          "name": "아슈라프 다리",
+          "position": "CB",
+          "number": 80,
+          "stats": {
+            "pace": 65,
+            "shooting": 24,
+            "passing": 59,
+            "stamina": 64,
+            "defense": 87
+          },
+          "condition": 89
+        },
+        {
+          "id": "mar-16",
+          "name": "야히아 아티야트알라",
+          "position": "LB",
+          "number": 49,
+          "stats": {
+            "pace": 73,
+            "shooting": 30,
+            "passing": 59,
+            "stamina": 75,
+            "defense": 66
+          },
+          "condition": 100
+        },
+        {
+          "id": "mar-17",
+          "name": "셀림 아말라",
+          "position": "CM",
+          "number": 12,
+          "stats": {
+            "pace": 66,
+            "shooting": 64,
+            "passing": 81,
+            "stamina": 76,
+            "defense": 55
+          },
+          "condition": 80
+        },
+        {
+          "id": "mar-18",
+          "name": "빌랄 엘 카누스",
+          "position": "RW",
+          "number": 14,
+          "stats": {
+            "pace": 82,
+            "shooting": 80,
+            "passing": 72,
+            "stamina": 78,
+            "defense": 31
+          },
+          "condition": 84
+        },
+        {
+          "id": "mar-19",
+          "name": "압데라자크 함달라",
+          "position": "ST",
+          "number": 14,
+          "stats": {
+            "pace": 75,
+            "shooting": 78,
+            "passing": 65,
+            "stamina": 71,
+            "defense": 27
+          },
+          "condition": 80
+        },
+        {
+          "id": "mar-20",
+          "name": "압델하미드 사비리",
+          "position": "CAM",
+          "number": 50,
+          "stats": {
+            "pace": 68,
+            "shooting": 72,
+            "passing": 82,
+            "stamina": 66,
+            "defense": 43
+          },
+          "condition": 80
+        },
+        {
+          "id": "mar-21",
+          "name": "이스마일 사이바리",
+          "position": "RW",
+          "number": 93,
+          "stats": {
+            "pace": 82,
+            "shooting": 79,
+            "passing": 73,
+            "stamina": 78,
+            "defense": 26
+          },
+          "condition": 97
+        },
+        {
+          "id": "mar-22",
+          "name": "아민 아들리",
+          "position": "LW",
+          "number": 35,
+          "stats": {
+            "pace": 81,
+            "shooting": 71,
+            "passing": 73,
+            "stamina": 68,
+            "defense": 28
+          },
+          "condition": 89
+        },
+        {
+          "id": "mar-23",
+          "name": "오사마 이드리시",
+          "position": "ST",
+          "number": 56,
+          "stats": {
+            "pace": 78,
+            "shooting": 83,
+            "passing": 56,
+            "stamina": 66,
+            "defense": 19
+          },
+          "condition": 88
+        },
+        {
+          "id": "mar-24",
+          "name": "일리아스 셰이르",
+          "position": "CM",
+          "number": 47,
+          "stats": {
+            "pace": 74,
+            "shooting": 61,
+            "passing": 86,
+            "stamina": 83,
+            "defense": 54
+          },
+          "condition": 88
+        },
+        {
+          "id": "mar-25",
+          "name": "메흐디 베나티아",
+          "position": "CB",
+          "number": 18,
+          "stats": {
+            "pace": 59,
+            "shooting": 33,
+            "passing": 53,
+            "stamina": 75,
+            "defense": 77
+          },
+          "condition": 89
+        },
+        {
+          "id": "mar-26",
+          "name": "카림 엘 아흐마디",
+          "position": "CDM",
+          "number": 43,
+          "stats": {
+            "pace": 57,
+            "shooting": 54,
+            "passing": 76,
+            "stamina": 83,
+            "defense": 78
+          },
+          "condition": 94
+        }
+      ]
+    },
+    {
+      "id": "usa",
+      "name": "미국",
+      "formation": "4-3-3",
+      "trivia": {
+        "flag": "🇺🇸",
+        "food": [
+          "햄버거",
+          "핫도그",
+          "바비큐"
+        ],
+        "attractions": [
+          "자유의 여신상",
+          "그랜드 캐니언",
+          "골든게이트교"
+        ],
+        "tmi": "2026년 캐나다, 멕시코와 함께 월드컵을 공동 개최한다. 여자 대표팀은 월드컵 4회 우승의 강호다.",
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/GoldenGateBridge-001.jpg/960px-GoldenGateBridge-001.jpg",
+            "caption": "골든게이트교 (샌프란시스코)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Grand_Canyon_view.jpg/960px-Grand_Canyon_view.jpg",
+            "caption": "그랜드 캐니언"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Las_Vegas_Strip.jpg/960px-Las_Vegas_Strip.jpg",
+            "caption": "라스베이거스 스트립"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Manhattan_skyline.jpg/960px-Manhattan_skyline.jpg",
+            "caption": "맨해튼 스카이라인 (뉴욕)"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Statue_of_Liberty_7.jpg/960px-Statue_of_Liberty_7.jpg",
+            "caption": "자유의 여신상 (뉴욕)"
+          }
+        ]
+      },
+      "players": [
+        {
+          "id": "usa-01",
+          "name": "맷 터너",
+          "position": "GK",
+          "number": 42,
+          "stats": {
+            "pace": 48,
+            "shooting": 15,
+            "passing": 57,
+            "stamina": 56,
+            "defense": 80
+          },
+          "condition": 99
+        },
+        {
+          "id": "usa-02",
+          "name": "안토니 로빈슨",
+          "position": "LB",
+          "number": 41,
+          "stats": {
+            "pace": 72,
+            "shooting": 43,
+            "passing": 66,
+            "stamina": 73,
+            "defense": 73
+          },
+          "condition": 89
+        },
+        {
+          "id": "usa-03",
+          "name": "팀 림",
+          "position": "CB",
+          "number": 51,
+          "stats": {
+            "pace": 66,
+            "shooting": 26,
+            "passing": 57,
+            "stamina": 73,
+            "defense": 80
+          },
+          "condition": 91
+        },
+        {
+          "id": "usa-04",
+          "name": "카메론 카터빅커스",
+          "position": "CB",
+          "number": 60,
+          "stats": {
+            "pace": 55,
+            "shooting": 25,
+            "passing": 52,
+            "stamina": 62,
+            "defense": 86
+          },
+          "condition": 86
+        },
+        {
+          "id": "usa-05",
+          "name": "세르히뇨 데스트",
+          "position": "RB",
+          "number": 87,
+          "stats": {
+            "pace": 80,
+            "shooting": 37,
+            "passing": 59,
+            "stamina": 84,
+            "defense": 74
+          },
+          "condition": 95
+        },
+        {
+          "id": "usa-06",
+          "name": "타일러 애덤스",
+          "position": "CDM",
+          "number": 92,
+          "stats": {
+            "pace": 61,
+            "shooting": 51,
+            "passing": 73,
+            "stamina": 78,
+            "defense": 70
+          },
+          "condition": 93
+        },
+        {
+          "id": "usa-07",
+          "name": "웨스턴 매케니",
+          "position": "CM",
+          "number": 75,
+          "stats": {
+            "pace": 73,
+            "shooting": 54,
+            "passing": 85,
+            "stamina": 80,
+            "defense": 66
+          },
+          "condition": 92
+        },
+        {
+          "id": "usa-08",
+          "name": "유누스 무사",
+          "position": "CM",
+          "number": 14,
+          "stats": {
+            "pace": 74,
+            "shooting": 53,
+            "passing": 82,
+            "stamina": 82,
+            "defense": 54
+          },
+          "condition": 87
+        },
+        {
+          "id": "usa-09",
+          "name": "크리스티안 풀리시치",
+          "position": "LW",
+          "number": 73,
+          "stats": {
+            "pace": 87,
+            "shooting": 77,
+            "passing": 66,
+            "stamina": 76,
+            "defense": 25
+          },
+          "condition": 100
+        },
+        {
+          "id": "usa-10",
+          "name": "폴라린 발로군",
+          "position": "ST",
+          "number": 56,
+          "stats": {
+            "pace": 84,
+            "shooting": 86,
+            "passing": 64,
+            "stamina": 76,
+            "defense": 24
+          },
+          "condition": 83
+        },
+        {
+          "id": "usa-11",
+          "name": "지오반니 레이나",
+          "position": "RW",
+          "number": 58,
+          "stats": {
+            "pace": 78,
+            "shooting": 69,
+            "passing": 69,
+            "stamina": 69,
+            "defense": 30
+          },
+          "condition": 91
+        },
+        {
+          "id": "usa-12",
+          "name": "숀 존슨",
+          "position": "GK",
+          "number": 4,
+          "stats": {
+            "pace": 49,
+            "shooting": 16,
+            "passing": 55,
+            "stamina": 56,
+            "defense": 82
+          },
+          "condition": 95
+        },
+        {
+          "id": "usa-13",
+          "name": "월커 짐머만",
+          "position": "CB",
+          "number": 94,
+          "stats": {
+            "pace": 55,
+            "shooting": 28,
+            "passing": 60,
+            "stamina": 64,
+            "defense": 77
+          },
+          "condition": 84
+        },
+        {
+          "id": "usa-14",
+          "name": "존 브룩스",
+          "position": "CB",
+          "number": 27,
+          "stats": {
+            "pace": 63,
+            "shooting": 28,
+            "passing": 57,
+            "stamina": 75,
+            "defense": 87
+          },
+          "condition": 96
+        },
+        {
+          "id": "usa-15",
+          "name": "데안드레 예딘",
+          "position": "RB",
+          "number": 93,
+          "stats": {
+            "pace": 81,
+            "shooting": 39,
+            "passing": 71,
+            "stamina": 72,
+            "defense": 75
+          },
+          "condition": 94
+        },
+        {
+          "id": "usa-16",
+          "name": "마일스 로빈슨",
+          "position": "CB",
+          "number": 91,
+          "stats": {
+            "pace": 62,
+            "shooting": 21,
+            "passing": 56,
+            "stamina": 63,
+            "defense": 87
+          },
+          "condition": 83
+        },
+        {
+          "id": "usa-17",
+          "name": "루카 데라토레",
+          "position": "CM",
+          "number": 95,
+          "stats": {
+            "pace": 62,
+            "shooting": 62,
+            "passing": 74,
+            "stamina": 81,
+            "defense": 57
+          },
+          "condition": 87
+        },
+        {
+          "id": "usa-18",
+          "name": "브렌든 애런슨",
+          "position": "RW",
+          "number": 60,
+          "stats": {
+            "pace": 86,
+            "shooting": 71,
+            "passing": 66,
+            "stamina": 71,
+            "defense": 36
+          },
+          "condition": 87
+        },
+        {
+          "id": "usa-19",
+          "name": "조던 모리스",
+          "position": "LW",
+          "number": 51,
+          "stats": {
+            "pace": 89,
+            "shooting": 78,
+            "passing": 66,
+            "stamina": 68,
+            "defense": 36
+          },
+          "condition": 80
+        },
+        {
+          "id": "usa-20",
+          "name": "조시 사전트",
+          "position": "ST",
+          "number": 50,
+          "stats": {
+            "pace": 85,
+            "shooting": 85,
+            "passing": 58,
+            "stamina": 71,
+            "defense": 27
+          },
+          "condition": 80
+        },
+        {
+          "id": "usa-21",
+          "name": "폴 아리올라",
+          "position": "RW",
+          "number": 74,
+          "stats": {
+            "pace": 88,
+            "shooting": 72,
+            "passing": 67,
+            "stamina": 70,
+            "defense": 26
+          },
+          "condition": 83
+        },
+        {
+          "id": "usa-22",
+          "name": "마이클 브래들리",
+          "position": "CM",
+          "number": 15,
+          "stats": {
+            "pace": 66,
+            "shooting": 63,
+            "passing": 81,
+            "stamina": 74,
+            "defense": 66
+          },
+          "condition": 88
+        },
+        {
+          "id": "usa-23",
+          "name": "콘라드 데라푸엔테",
+          "position": "LW",
+          "number": 79,
+          "stats": {
+            "pace": 87,
+            "shooting": 81,
+            "passing": 71,
+            "stamina": 75,
+            "defense": 35
+          },
+          "condition": 92
+        },
+        {
+          "id": "usa-24",
+          "name": "티모시 위아",
+          "position": "RW",
+          "number": 80,
+          "stats": {
+            "pace": 86,
+            "shooting": 69,
+            "passing": 72,
+            "stamina": 71,
+            "defense": 37
+          },
+          "condition": 85
+        },
+        {
+          "id": "usa-25",
+          "name": "클린트 뎀시",
+          "position": "ST",
+          "number": 87,
+          "stats": {
+            "pace": 86,
+            "shooting": 86,
+            "passing": 61,
+            "stamina": 78,
+            "defense": 16
+          },
+          "condition": 84
+        },
+        {
+          "id": "usa-26",
+          "name": "랜던 도노반",
+          "position": "RW",
+          "number": 24,
+          "stats": {
+            "pace": 83,
+            "shooting": 69,
+            "passing": 68,
+            "stamina": 70,
+            "defense": 27
+          },
+          "condition": 91
         }
       ]
     }
@@ -1102,9 +6546,9 @@
     {
       "id": "analyst",
       "name": "데이터분석형",
-      "description": "상대 팀 스탯을 미리 열람할 수 있다",
+      "description": "경기마다 선수단 사기를 꾸준히 끌어올린다",
       "effects": {
-        "scoutingUnlocked": true
+        "squadMoraleBonus": 2
       },
       "interviewStyle": "friendly"
     }

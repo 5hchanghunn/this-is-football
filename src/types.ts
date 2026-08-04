@@ -45,7 +45,6 @@ export interface ManagerEffects {
   preferredFormationBonus?: number;
   otherFormationPenalty?: number;
   lineupVariance?: number;
-  scoutingUnlocked?: boolean;
 }
 
 export type InterviewStyle = "limited" | "standard" | "friendly";

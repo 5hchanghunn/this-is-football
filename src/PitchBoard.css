@@ -66,6 +66,111 @@
   border-radius: 6px 6px 0 0;
 }
 
+.tactic-arrow-overlay {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 130px;
+  height: 130px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border-radius: 50%;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 2;
+}
+
+.tactic-arrow-overlay.up {
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.4) 0%, rgba(251, 191, 36, 0) 70%);
+}
+
+.tactic-arrow-overlay.down {
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.4) 0%, rgba(239, 68, 68, 0) 70%);
+  flex-direction: column-reverse;
+}
+
+.tactic-arrow-chevron {
+  width: 0;
+  height: 0;
+  border-left: 13px solid transparent;
+  border-right: 13px solid transparent;
+  opacity: 0;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45));
+}
+
+.tactic-arrow-overlay.up .tactic-arrow-chevron {
+  border-bottom: 19px solid #fbbf24;
+  animation: tactic-arrow-march-up 1.3s ease-in-out infinite;
+}
+
+.tactic-arrow-overlay.down .tactic-arrow-chevron {
+  border-top: 19px solid #ef4444;
+  animation: tactic-arrow-march-down 1.3s ease-in-out infinite;
+}
+
+@keyframes tactic-arrow-march-up {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.85);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-8px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.85);
+  }
+}
+
+@keyframes tactic-arrow-march-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-14px) scale(0.85);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(8px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.85);
+  }
+}
+
+.tactic-arrow-label {
+  margin-top: 0.3rem;
+  font-family: var(--sans);
+  font-size: 0.66rem;
+  font-weight: 800;
+  color: #fff;
+  background: rgba(15, 23, 42, 0.75);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.tactic-arrow-overlay.up .tactic-arrow-label {
+  border: 1px solid #fbbf24;
+}
+
+.tactic-arrow-overlay.down .tactic-arrow-label {
+  border: 1px solid #ef4444;
+}
+
 .pitch-slot {
   position: absolute;
   transform: translate(-50%, -50%);
@@ -95,6 +200,21 @@
   justify-content: center;
 }
 
+.pitch-hint {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.6rem;
+  background: rgba(15, 23, 42, 0.55);
+  color: #fff;
+  font-size: 0.72rem;
+  text-align: center;
+  pointer-events: none;
+}
+
 .player-token {
   width: 56px;
   height: 56px;
@@ -105,14 +225,38 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  cursor: grab;
+  cursor: pointer;
   border: 2px solid #fff;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
   font-family: var(--sans);
   font-size: 0.6rem;
   text-align: center;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
   line-height: 1.1;
   padding: 2px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pitch-slot:hover .player-token,
+  .bench-list > div:hover .player-token {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  }
+}
+
+.player-token:active {
+  transform: scale(0.96);
+}
+
+.player-token.selected {
+  box-shadow: 0 0 0 3px var(--accent), 0 4px 12px rgba(0, 0, 0, 0.45);
+  transform: scale(1.08);
+}
+
+.player-token.compact.selected {
+  box-shadow: 0 0 0 2px var(--accent);
+  transform: none;
 }
 
 .player-token .token-number {

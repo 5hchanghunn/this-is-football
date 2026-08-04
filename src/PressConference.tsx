@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import gameData from './data/players.json'
 import type { AnswerTone, GameData, Manager, MatchOutcome, PressQuestion } from './types'
 import './PressConference.css'
@@ -9,6 +9,9 @@ interface PressConferenceProps {
   manager: Manager
   outcome: MatchOutcome
   onComplete: (totals: { fanSupport: number; mediaRelation: number; squadMorale: number }) => void
+  /** Fires while an answer's transition text is showing, so the parent can hide
+   * the "다음 경기" button and avoid a premature/accidental skip mid-answer. */
+  onBusyChange?: (busy: boolean) => void
 }
 
 const TONE_LABELS: Record<AnswerTone, string> = {
@@ -26,7 +29,7 @@ function pickRandomQuestions(pool: PressQuestion[], count: number): PressQuestio
   return shuffled.slice(0, Math.min(count, shuffled.length))
 }
 
-export default function PressConference({ manager, outcome, onComplete }: PressConferenceProps) {
+export default function PressConference({ manager, outcome, onComplete, onBusyChange }: PressConferenceProps) {
   const questions = useMemo(
     () => pickRandomQuestions(data.pressQuestions[outcome], QUESTIONS_PER_CONFERENCE),
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -40,6 +43,11 @@ export default function PressConference({ manager, outcome, onComplete }: PressC
   const [done, setDone] = useState(false)
   const [freeText, setFreeText] = useState('')
   const [freeTextMode, setFreeTextMode] = useState(false)
+
+  useEffect(() => {
+    onBusyChange?.(chosenText !== null)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [chosenText])
 
   const question = questions[qIndex]
 
